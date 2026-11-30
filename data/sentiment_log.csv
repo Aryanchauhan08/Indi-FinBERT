@@ -10927,3 +10927,106 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-11-30 08:21:26,TITAN.NS,HDFC AMC (NSE:HDFCAMC) Announces Investor Meetings Scheduled for December 2026 in Mumbai,Kalkine Media,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
 2026-11-30 08:21:27,ULTRACEMCO.NS,"Shipping Corporation of India fined ₹12.20 lakh by BSE, NSE",scanx.trade,negative,0.7279,AUTO_ACCEPTED,indi-finbert
 2026-11-30 08:21:27,ULTRACEMCO.NS,STC India fined ₹12.18 lakh by BSE and NSE for governance lapses,scanx.trade,negative,0.7288,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:56,ADANIENT.NS,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains",India Infoline,positive,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:56,ADANIENT.NS,"Devyani gets NSE, BSE no-objection for Sapphire Foods merger",scanx.trade,positive,0.6778,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:56,ADANIENT.NS,Nalco fined ₹12.6 lakh by BSE and NSE for SEBI LODR non-compliance,scanx.trade,negative,0.7368,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:56,ADANIENT.NS,Bharat Dynamics fined ₹10.45 lakh each by BSE and NSE,scanx.trade,negative,0.69,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:56,ADANIENT.NS,"Shipping Corporation of India fined ₹12.20 lakh by BSE, NSE",scanx.trade,negative,0.7279,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:24:57,ADANIENT.NS,"Defence Stocks Rally: HAL, BDL, Paras Defence, Astra Microwave Shares Surge Up to 7%; What Is Driving the Gains?",India Infoline,positive,0.748,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:00,APOLLOHOSP.NS,5 Hospital Stocks India 2026: Strong Future Roadmaps,Univest,neutral,0.6941,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:00,ASIANPAINT.NS,Shalimar Paints 2.0: An Integrated platform from construction materials to paints,Investing.com India,neutral,0.3975,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:00,ASIANPAINT.NS,"Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares",bfsi.economictimes.indiatimes.com,positive,0.747,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:00,ASIANPAINT.NS,"Shipping Corporation of India fined ₹12.20 lakh by BSE, NSE",scanx.trade,negative,0.7279,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:00,ASIANPAINT.NS,"200 EMA breakout stocks: Wipro, Bajaj Finserv, Asian Paints, HDFC Life and other are in focus; check full list",Upstox,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:00,ASIANPAINT.NS,STC India fined ₹12.18 lakh by BSE and NSE for governance lapses,scanx.trade,negative,0.7288,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:02,AXISBANK.NS,Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%,HDFC Sky,positive,0.7253,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:02,AXISBANK.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:02,AXISBANK.NS,"CSB Bank (NSE:CSBBANK) Reports Virtual One-on-One Meeting with First Water Capital on November 30, 2026",Kalkine Media,neutral,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:03,BAJAJ-AUTO.NS,India stocks higher at close of trade; Nifty 50 up 2.12%,Investing.com,positive,0.7472,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:03,BAJAJ-AUTO.NS,STC India fined ₹12.18 lakh by BSE and NSE for governance lapses,scanx.trade,negative,0.7288,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:05,BAJFINANCE.NS,Bajaj Finance Appoints Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer,Kalkine Media,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:05,BAJFINANCE.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:05,BAJFINANCE.NS,"Top stocks to buy: Stock recommendations for November 30, 2026 week - check list",The Times of India,neutral,0.7211,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:05,BAJFINANCE.NS,"ICICI Bank, Axis Bank, Havells, Shree Cement: Citi Picks 10 Stocks With Attractive Risk-Reward",NDTV Profit,positive,0.5839,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:06,BAJAJFINSV.NS,Bajaj Finance BAJFINANCE Appoints New Group CISO,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:06,BAJAJFINSV.NS,Bajaj Finance Appoints Shri Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer,Kalkine Media,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:06,BAJAJFINSV.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:08,BPCL.NS,Bharat Petroleum (NSE: BPCL): Ramayapatnam Refinery and Petrochemical Expansion,Kalkine India,positive,0.7251,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:09,BHARTIARTL.NS,Bharat Dynamics fined ₹10.45 lakh each by BSE and NSE,scanx.trade,negative,0.69,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:09,BHARTIARTL.NS,STC India fined ₹12.18 lakh by BSE and NSE for governance lapses,scanx.trade,negative,0.7288,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:09,BHARTIARTL.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:14,COALINDIA.NS,Coal India Subsidiary Listing And Dividends,Kalkine India,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:14,COALINDIA.NS,BEML NSE:BEML Wins Rs 320 Cr Order From Coal India,Kalkine India,positive,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:17,DRREDDY.NS,"Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain",Kotak Neo,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:17,DRREDDY.NS,"Closing Bell, 30 November 2026: Bulls Power Their Way Back as Sensex and Nifty Close on a High",Kotak Neo,positive,0.7416,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:17,DRREDDY.NS,Dr. Reddy's Laboratories resumes semaglutide commercial supply after resolving API issue,Business Upturn,positive,0.6642,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:17,DRREDDY.NS,"Marine Electricals receives ₹3,94,000 penalty notice from NSE for compliance delay",Business Upturn,negative,0.7409,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:17,DRREDDY.NS,"RailTel Corporation faces fines from NSE and BSE totaling Rs 19,54,080",Business Upturn,negative,0.7146,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:19,EICHERMOT.NS,"Shipping Corporation of India fined ₹12.20 lakh by BSE, NSE",scanx.trade,negative,0.7279,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:19,EICHERMOT.NS,"Mastek fined ₹1.53 lakh each by BSE, NSE for board non-compliance",scanx.trade,negative,0.7238,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:20,GRASIM.NS,Tobacco Manufacturers India exits ITC Hotels; Citigroup sells Rs 799 crore Aditya Birla Capital shares to...,Moneycontrol.com,negative,0.8242,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:20,GRASIM.NS,Grasim Industries acquires 0.71% additional stake in Aditya Birla Capital in Rs 799 crore-block deal,Moneycontrol.com,positive,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:20,GRASIM.NS,"Devyani gets NSE, BSE no-objection for Sapphire Foods merger",scanx.trade,positive,0.6778,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:20,GRASIM.NS,NSE to host investor meet in Singapore on December 4,scanx.trade,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:20,GRASIM.NS,BEML receives ₹11.70 lakh fine from BSE and NSE for board non-compliance,scanx.trade,negative,0.7161,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:24,HDFCBANK.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:24,HDFCBANK.NS,My Mudra Fincorp Limited Files H1 Transcript After 10.22% Revenue Rise,Multibagg AI,positive,0.7146,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:24,HDFCBANK.NS,"Google Trends: PNB to Tata Steel, HDFC Bank, 5 stocks among most searched by readers",The Financial Express,neutral,0.7411,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:25,HDFCLIFE.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:27,HEROMOTOCO.NS,Why are APL Apollo shares up over 4% today? Here's what's driving the stock,Business Upturn,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:30,HINDUNILVR.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:30,HINDUNILVR.NS,"Aditya Vision (NSE:AVL) Launches Three New Showrooms in Jhansi, Bhopal, and Raipur",Kalkine Media,neutral,0.7278,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:30,HINDUNILVR.NS,Indian Hume Pipe (NSE:INDIANHUME) Announces New IT Head Following Senior Manager's Retirement,Kalkine Media,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:31,ICICIBANK.NS,India's Nifty 50 turns positive for 2026 after best month in over six years,Reuters,positive,0.9147,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:31,ICICIBANK.NS,India stocks higher at close of trade; Nifty 50 up 2.12%,Investing.com,positive,0.7472,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:31,ICICIBANK.NS,"Closing Bell, 30 November 2026: Bulls Power Their Way Back as Sensex and Nifty Close on a High",Kotak Neo,positive,0.7416,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:31,ICICIBANK.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:31,ICICIBANK.NS,"CSB Bank (NSE:CSBBANK) Reports Virtual One-on-One Meeting with First Water Capital on November 30, 2026",Kalkine Media,neutral,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:32,ICICIBANK.NS,"Sensex rises 1,682 points",JournalArta,positive,0.7465,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:36,INFY.NS,Infosys (NSE: INFY): US Employment Approvals and the Technology Delivery Model,Kalkine India,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:39,KOTAKBANK.NS,"Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday’s Rally",Kotak Neo,positive,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:39,KOTAKBANK.NS,"Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares",The New Indian Express,positive,0.747,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:39,KOTAKBANK.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:39,KOTAKBANK.NS,"CSB Bank (NSE:CSBBANK) Reports Virtual One-on-One Meeting with First Water Capital on November 30, 2026",Kalkine Media,neutral,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:39,KOTAKBANK.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:42,LT.NS,Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation,Zero Carbon Analytics,positive,0.7374,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:42,LT.NS,Lamborghini Day Japan marks the Asia Pacific premiere of the Temerario Spyder,Lamborghini.com,neutral,0.5177,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:42,LT.NS,La Directrice générala exhorte les Membres à transformer l'engagement en résultats avant la prochaine Conférence ministérielle,World Trade Organization,neutral,0.7293,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:42,LT.NS,"WCC, L’Œuvre d’Orient Suisse discuss Christian presence and witness in the Middle East",World Council of Churches,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:42,LT.NS,"BPCL to build 1.3L-crore refinery in Andhra, may partner Aramco",The Times of India,neutral,0.4885,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:44,M&M.NS,"ITAT Delhi Bench Upholds Nil Tax Demand for Bharat Seats in FY15, Dismissing Revenue Appeal",Kalkine Media,positive,0.447,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:44,M&M.NS,Tech Mahindra Shares Near ₹907 After 1:1 Bonus Issue: Why the 50% Fall Is Optical,NiftyTrader,negative,0.4701,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:44,M&M.NS,Sensex set for best November-month rally since 1993; will the gains last?,Business Standard,positive,0.8911,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:45,M&M.NS,"‘Operation Chennai’ fails to sway DMK on delimitation, CPI(M) blames Congress",The Indian Express,negative,0.7215,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:45,M&M.NS,"Johnny Depp lost $650M over his career and once spent $2M a month, new biography reveals",Fox News,neutral,0.6098,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:25:45,M&M.NS,'I'm not someone who is going to give up' - Maharaj on Test axing,Cricinfo,neutral,0.7074,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:45,M&M.NS,UAE-based fintech Ziina raises $52m,Finextra Research,positive,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:53,POWERGRID.NS,Power Grid Corporation of India ED Bipin Kishor Mundu ceases role,scanx.trade,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:53,POWERGRID.NS,Power Grid Corporation POWERGRID ED Retirement Nov 2026,Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:53,POWERGRID.NS,Power Grid Corporation announces cessation of Executive Director Bipin Kishor Mundu,Business Upturn,neutral,0.743,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:54,POWERGRID.NS,"KEC International Wins Rs 1,407 Crore in Orders",Wisevoter,positive,0.7308,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:54,RELIANCE.NS,Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL,Kalkine Media,neutral,0.73,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:54,RELIANCE.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:54,RELIANCE.NS,MTNL Faces Rs 14.23 Lakh Penalty from NSE for Board Compliance Breaches,Kalkine Media,negative,0.7259,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:54,RELIANCE.NS,"Aditya Vision (NSE:AVL) Launches Three New Showrooms in Jhansi, Bhopal, and Raipur",Kalkine Media,neutral,0.7278,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:56,SBILIFE.NS,SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore settled on the spot,TheWire.in,neutral,0.7377,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:56,SBILIFE.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:58,SBIN.NS,India's Nifty 50 turns positive for 2026 after best month in over six years,Reuters,positive,0.9147,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:58,SBIN.NS,India stocks higher at close of trade; Nifty 50 up 2.12%,Investing.com,positive,0.7472,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:58,SBIN.NS,December 2026 bank holidays: Banks to stay closed on these dates this month,Business Standard,neutral,0.8942,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:58,SBIN.NS,Top 10 Best Finance Stocks In India 2026,Nubia Magazine!,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:59,SUNPHARMA.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:59,SUNPHARMA.NS,"CSB Bank (NSE:CSBBANK) Reports Virtual One-on-One Meeting with First Water Capital on November 30, 2026",Kalkine Media,neutral,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:59,SUNPHARMA.NS,"Aditya Vision (NSE:AVL) Launches Three New Showrooms in Jhansi, Bhopal, and Raipur",Kalkine Media,neutral,0.7278,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:59,SUNPHARMA.NS,MTNL Faces Rs 14.23 Lakh Penalty from NSE for Board Compliance Breaches,Kalkine Media,negative,0.7259,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:25:59,SUNPHARMA.NS,Puravankara Limited (NSE:PURVA) Announces Launch of Purva Horizon Residential Project in Bengaluru,Kalkine Media,neutral,0.4692,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:26:03,TATASTEEL.NS,Tata Steel (NSE: TATASTEEL): Open Offer Process and the Board Meeting,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:03,TATASTEEL.NS,Institutional dissent at Nifty 50 firms falls sharply in April-September,Business Standard,negative,0.8909,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:03,TATASTEEL.NS,"‘APL Apollo deal is earnings dilutive’: HSBC downgrades Tata Steel to ‘Hold’, slashes target price by 29%",TradingView,negative,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:06,TCS.NS,TCS December 2026 Analyst and Investor Meeting Schedule,Kalkine India,neutral,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:08,TECHM.NS,Tech Mahindra Shares Near ₹907 After 1:1 Bonus Issue: Why the 50% Fall Is Optical,NiftyTrader,negative,0.4701,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-11-30 23:26:08,TECHM.NS,Tech Mahindra TECHM: Irish Subsidiary Merger Explained,Kalkine India,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:10,TITAN.NS,State Bank of India (NSE:SBIN) Announces Relocation of KFin Technologies' Corporate Office,Kalkine Media,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:10,TITAN.NS,Zee Business. . Tata Sons की अहम बोर्ड बैठक क्या है बोर्ड बैठक का अहम एजेंडा? क्या Tata Sons के IPO को मिलेगी मंजूरी? #TataSons #TataSonsIPO #TataGroup #BoardMeeting #StockMarket #IPOUpdate,Facebook,neutral,0.7409,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:10,TITAN.NS,PSP Projects (NSE: PSPPROJECT) Seeks Shareholder Approval for Changes in Adani-Related Party Transactions,Kalkine Media,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-11-30 23:26:14,WIPRO.NS,"200 EMA breakout stocks: Wipro, Bajaj Finserv, Asian Paints, HDFC Life and other are in focus; check full list",Upstox,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
