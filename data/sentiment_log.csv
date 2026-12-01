@@ -11030,3 +11030,123 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-11-30 23:26:10,TITAN.NS,Zee Business. . Tata Sons की अहम बोर्ड बैठक क्या है बोर्ड बैठक का अहम एजेंडा? क्या Tata Sons के IPO को मिलेगी मंजूरी? #TataSons #TataSonsIPO #TataGroup #BoardMeeting #StockMarket #IPOUpdate,Facebook,neutral,0.7409,AUTO_ACCEPTED,indi-finbert
 2026-11-30 23:26:10,TITAN.NS,PSP Projects (NSE: PSPPROJECT) Seeks Shareholder Approval for Changes in Adani-Related Party Transactions,Kalkine Media,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
 2026-11-30 23:26:14,WIPRO.NS,"200 EMA breakout stocks: Wipro, Bajaj Finserv, Asian Paints, HDFC Life and other are in focus; check full list",Upstox,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,HEROMOTOCO.NS,"Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to 5%",moneycontrol,negative,0.9441,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,INFY.NS,"Nifty IT falls over 1% as Tech Mahindra, Persistent, Infosys slide; Indian IT stocks buck global AI rally",moneycontrol,negative,0.9415,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,TECHM.NS,"Nifty IT falls over 1% as Tech Mahindra, Persistent, Infosys slide; Indian IT stocks buck global AI rally",moneycontrol,negative,0.9415,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,JSWSTEEL.NS,"Steel prices hover near four-year highs, margins improve; why Nomura remains bullish on Tata Steel, JSW Steel and Jindal Steel",moneycontrol,positive,0.9465,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,TATASTEEL.NS,"Steel prices hover near four-year highs, margins improve; why Nomura remains bullish on Tata Steel, JSW Steel and Jindal Steel",moneycontrol,positive,0.9465,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,DRREDDY.NS,Price Action: Power Grid sheds 3% on borrowing plan; Dr Reddy’s Laboratories gains 2%,moneycontrol,negative,0.9409,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:07,POWERGRID.NS,Price Action: Power Grid sheds 3% on borrowing plan; Dr Reddy’s Laboratories gains 2%,moneycontrol,negative,0.9409,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:10,ADANIPORTS.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:10,ADANIPORTS.NS,"Kirloskar Oil Engines (NSE:KIRLOSENG) Postpones Prabhudas Liladhar Virtual Meeting to December 4, 2026",Kalkine Media,neutral,0.4615,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:14,AXISBANK.NS,Axis Bank shares rise 2% despite weak market mood; what's driving gains?,Business Standard,positive,0.8946,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:14,AXISBANK.NS,Axis Bank Strategy for Deposits and Profitability,Kalkine India,neutral,0.6874,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:14,AXISBANK.NS,"Axis Bank Share Price Target Rs 1,710 by Jefferies",Univest,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:16,BAJAJ-AUTO.NS,India stocks lower at close of trade; Nifty 50 down 0.98%,Investing.com,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:16,BAJAJ-AUTO.NS,India shares lower at close of trade; Nifty 50 down 0.98%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:16,BAJAJ-AUTO.NS,"November auto sales: M&M, Tata Motors PV, TVS and Maruti all miss estimates; only Tata Motors CV beats",Business Upturn,negative,0.7371,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:16,BAJAJ-AUTO.NS,Live: Smallcaps outperform in a tepid market; Auto stocks tumble post Nov sales | Closing Bell,Moneycontrol.com,negative,0.8765,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:17,BAJFINANCE.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:17,BAJFINANCE.NS,"Bajaj Finance’s Rs 12,000 crore QIP signals growing ambition",The Morning Context,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:17,BAJFINANCE.NS,"Devyani gets NSE, BSE no-objection for Sapphire Foods merger",scanx.trade,positive,0.6778,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:17,BAJFINANCE.NS,"Kirloskar Oil Engines (NSE:KIRLOSENG) Postpones Prabhudas Liladhar Virtual Meeting to December 4, 2026",Kalkine Media,neutral,0.4615,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:17,BAJFINANCE.NS,Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL,Kalkine Media,neutral,0.73,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:19,BAJAJFINSV.NS,"Bajaj Finance’s Rs 12,000 crore QIP signals growing ambition",The Morning Context,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:19,BAJAJFINSV.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:19,BAJAJFINSV.NS,"Kirloskar Oil Engines (NSE:KIRLOSENG) Postpones Prabhudas Liladhar Virtual Meeting to December 4, 2026",Kalkine Media,neutral,0.4615,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:19,BAJAJFINSV.NS,Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL,Kalkine Media,neutral,0.73,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:19,BAJAJFINSV.NS,Fedfina issues auction notices after margin breaches,The Financial Express,neutral,0.6983,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:20,BPCL.NS,BPCL dips 2% on ₹1.27-trn refinery project: What does it mean for PSU firm?,Business Standard,negative,0.8935,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:20,BPCL.NS,Bharat Petroleum ED Pankaj Kumar superannuates on Nov 30,scanx.trade,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:20,BPCL.NS,BPCL Senior Management Change: ED Corporate Finance Retires,Kalkine India,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:20,BPCL.NS,BPCL Board Approves Ramayapatnam Refinery and Petrochemical Complex,Kalkine India,positive,0.5613,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:20,BPCL.NS,Bharat Petroleum Corporation announces changes in senior management,Business Upturn,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:21,BPCL.NS,BPCL says ₹1.27 lakh crore refinery project won't impact 30% dividend payout,CNBC TV18,neutral,0.5824,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:21,BPCL.NS,"BPCL explores sale of up to 40% stake in Andhra refinery, in talks with Saudi Aramco to sell 20% stake",The Economic Times,neutral,0.8471,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:28,DIVISLAB.NS,Lyka Labs pays ₹1.62 lakh fine to NSE for FY26 annual report delay,scanx.trade,negative,0.5842,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:28,DIVISLAB.NS,"Stock Market Today: ₹2.3 lakh crore wiped out! Sensex down 789 pts, Nifty below 26,000 after Nov rally | 5 reasons",Livemint,negative,0.8443,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:29,DRREDDY.NS,Indian shares drop after November rally; most Tata stocks rise,Reuters,negative,0.9142,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:30,EICHERMOT.NS,Eicher Motors EICHERMOT VECV November 2026 Sales Volume Update,Kalkine India,neutral,0.7358,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:32,GRASIM.NS,Lyka Labs pays ₹1.62 lakh fine to NSE for FY26 annual report delay,scanx.trade,negative,0.5842,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:32,GRASIM.NS,Vikran Engineering gets NSE in-principle approval for private placement NCDs,scanx.trade,positive,0.7264,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:32,GRASIM.NS,"Coal India Nov production up 4.7%, offtake rises 8.9% YoY",scanx.trade,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:33,HCLTECH.NS,HCL Technologies (NSE:HCLTECH): Why Is It Joining Two Investor Conferences in December 2026?,Kalkine India,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:33,HCLTECH.NS,Hyundai Motor India assigned ESG rating of 72 by NSE Sustainability Ratings,Business Upturn,neutral,0.598,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:33,HCLTECH.NS,HCL Technologies to participate in investor conferences in December 2026,Business Upturn,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:33,HCLTECH.NS,Indian Energy Exchange announces change in corporate office address of KFIN Technologies,Business Upturn,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:33,HCLTECH.NS,Maharashtra Seamless receives ESG score of 59 from NSE Sustainability,Business Upturn,positive,0.4421,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:39,HEROMOTOCO.NS,Hero MotoCorp: Scooter Growth and Demand Mix,Kalkine India,neutral,0.7293,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:42,HINDALCO.NS,Hindalco outlines $11 billion expansion plan,Aluminium International Today,neutral,0.4571,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:42,HINDUNILVR.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:44,ICICIBANK.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:44,ICICIBANK.NS,"Kirloskar Oil Engines (NSE:KIRLOSENG) Postpones Prabhudas Liladhar Virtual Meeting to December 4, 2026",Kalkine Media,neutral,0.4615,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:44,ICICIBANK.NS,"NSE, Groww, BSE, MCX shares: Jefferies raises targets on four stocks; here's why",Business Today,positive,0.5993,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:45,ITC.NS,"ITC Hotels block deal: British American Tobacco exits company, sells entire remaining 6.3% stake for ₹2,340 crore",Dailyhunt,negative,0.7121,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:47,INDUSINDBK.NS,IndusInd Bank ESG Rating 68 by NSE Sustainability FY2026,Kalkine India,positive,0.5097,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:47,INDUSINDBK.NS,IndusInd Bank receives ESG rating of 68 from NSE Sustainability Ratings and Analytics,Business Upturn,positive,0.7385,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:50,JSWSTEEL.NS,JSW Steel JSWSTEEL: KFin Technologies New Office Address,Kalkine India,neutral,0.7433,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:52,KOTAKBANK.NS,India shares lower at close of trade; Nifty 50 down 0.98%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:52,KOTAKBANK.NS,Kotak Mahindra Bank Pays ₹114.45 Crore Interest on 7.63% Bonds; Shares Hit 52-Week High,PSU Connect,positive,0.7035,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:52,KOTAKBANK.NS,"Banking sector stocks today, December 1: Federal Bank falls 3.18%, SBI down 2.24%, HDFC Bank declines 1.31%",Business Upturn,negative,0.7287,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,Larsen & Toubro Limited (NSE:LT) Secures Mega Orders for Two Naval Corvettes,Kalkine India,positive,0.7407,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,TN Trains 35 L Adults Under Literacy Programme,BW Education,neutral,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,The Generation Essentials Group (TGE) Adds L'Officiel Editions in the UK and Taiwan,TradingView,neutral,0.6783,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,L’Oréal Gains Five-Year Lead With Multimillion-Dollar AI Investment,Modaes,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,Fred L. Bookstein (1947–2026),Nature,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:54,LT.NS,"Telangana: 73.39L on ASDD list, only 450 take pains to respond",The New Indian Express,negative,0.6495,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:57,M&M.NS,"Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to 5%",Moneycontrol.com,negative,0.9441,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,India stocks lower at close of trade; Nifty 50 down 0.98%,Investing.com,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,India shares lower at close of trade; Nifty 50 down 0.98%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,"Auto sector stocks today, December 1: Sharda Motor jumps 5.72%, Tata Motors PV gains 4.01%, SML Mahindra falls 3.28%",Business Upturn,positive,0.6615,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,India leads Soket’s $27M round after VCs balked at its AI model ambitions,TechCrunch,positive,0.6289,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:57,M&M.NS,AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst,TechCrunch,positive,0.738,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome,TechCrunch,positive,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,SoftBank arm to sell 5.2% of Meesho in $160M block deal,Dealroom,negative,0.6713,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:57,M&M.NS,CPI(M) cites absence of elected local bodies to criticise Puducherry government for dengue deaths,The Hindu,negative,0.6122,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:04:58,MARUTI.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:58,MARUTI.NS,"Maruti Suzuki November Sales: Domestic Volumes Rise 11%, But Exports Crash 23%",NDTV Profit,negative,0.8447,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:58,MARUTI.NS,"Maruti Suzuki reports production volume of 205,826 units in November 2026",Business Upturn,neutral,0.7143,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:04:58,MARUTI.NS,"Maruti Suzuki reports total sales of 235,478 units in November 2026",Business Upturn,neutral,0.562,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:02,NTPC.NS,NTPC receives ESG rating score of 61 from NSE Sustainability Ratings & Analytics,Business Upturn,positive,0.6666,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:03,ONGC.NS,ONGC Discloses BSE and NSE Fines for September 2026 Quarter,Kalkine India,neutral,0.6638,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:03,ONGC.NS,ONGC Names Director (Production) as Key Managerial Personnel,Kalkine India,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:04,ONGC.NS,India woos global oil companies with revised deepwater auction rules; drops revenue sharing,www.daily-sun.com,negative,0.5819,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:05,POWERGRID.NS,POWERGRID Seeks Waiver of BSE and NSE Fines for September Quarter,Kalkine India,neutral,0.5884,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:05,POWERGRID.NS,Power Grid Borrowing Plan and Overseas Loan Approvals,Kalkine India,neutral,0.4834,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:05,POWERGRID.NS,Power Grid Corporation announces change in directorship upon superannuation,Business Upturn,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:09,SBILIFE.NS,Jefferies raises India allocation to 17% citing vibrant markets,NewsBytes,positive,0.734,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:10,SBIN.NS,India stocks lower at close of trade; Nifty 50 down 0.98%,Investing.com,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:10,SBIN.NS,India shares lower at close of trade; Nifty 50 down 0.98%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:10,SBIN.NS,"Hotel shares extend rally; Indian Hotels, ITC, EIH, Chalet surge up to 5%",Business Standard,positive,0.8969,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:10,SBIN.NS,"+59%, +36%, +33%: Indian AI winners keep compounding as December list nears",Investing.com India,neutral,0.7509,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:10,SBIN.NS,"Banking sector stocks today, December 1: Federal Bank falls 3.18%, SBI down 2.24%, HDFC Bank declines 1.31%",Business Upturn,negative,0.7287,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:11,SUNPHARMA.NS,Sun Pharmaceutical Industries announces resignation of senior executive Mr. S. Damodharan,Business Upturn,neutral,0.732,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:11,SUNPHARMA.NS,Stock markets decline in early trade amid profit-taking after registering sharp rally in Nov,DT Next,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:11,SUNPHARMA.NS,Tejas Networks denies negotiations for capital infusion by Tata Sons,Business Upturn,negative,0.7001,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:11,SUNPHARMA.NS,Dabur India announces effective date for amalgamation with Sesa Care,Business Upturn,neutral,0.7393,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:13,TATAMOTORS.NS,"Tata Motors registers 18% growth with sales of 42,028 commercial vehicles in November 2026",Business Upturn,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:13,TATAMOTORS.NS,"Tata Motors Passenger Vehicles surpasses 4,00,000 cumulative EV sales in major milestone",Business Upturn,positive,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:13,TATAMOTORS.NS,"Tata Investment, Tata Chemicals, Tata Motors shares rally up to 13% as Tata Sons board approves listing pl",The Economic Times,positive,0.8974,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:13,TATAMOTORS.NS,"Tata Motors commercial vehicle sales rise 18% YoY to 42,028 units in November 2026, exports jump 128%",Business Upturn,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:13,TATAMOTORS.NS,"November auto sales: M&M, Tata Motors PV, TVS and Maruti all miss estimates; only Tata Motors CV beats",Business Upturn,negative,0.7371,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:14,TATASTEEL.NS,Tata Steel Reviews APL Apollo Transaction Terms,Kalkine India,neutral,0.7371,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:15,TATASTEEL.NS,"Tata Steel Ends ₹28,000 Crore APL Apollo Deal, Cuts Stake Purchase From 26.38% To 16.47%",Sahi,negative,0.7238,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:15,TATASTEEL.NS,Looking for steady compounders? 14 largecap stocks clocked 50% profit growth for two straight quarters,The Economic Times,positive,0.8966,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:16,TATACONSUM.NS,"Sensex falls 538 points, Nifty slips below 25,900; Tata stocks, Afcons and MTAR buck trend",Fortune India,negative,0.7419,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:16,TATACONSUM.NS,"Tata Investment shares surge 11%, Tata Chemicals jumps 7% as Tata Sons board approves listing plan",Moneycontrol.com,positive,0.9464,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:16,TATACONSUM.NS,India stocks lower at close of trade; Nifty 50 down 0.98%,Investing.com,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:16,TATACONSUM.NS,India shares lower at close of trade; Nifty 50 down 0.98%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:16,TATACONSUM.NS,Tata Consumer Products receives income-tax appeal decision allowing major claims worth Rs 790.10 crore,Business Upturn,positive,0.5365,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:18,TCS.NS,IIFCL provides initial price guidance for debut dollar debt sale: Report,The Economic Times,neutral,0.8926,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:19,TECHM.NS,Tech Mahindra Bonus Issue: Record Date and Allotment,Kalkine India,positive,0.6211,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:19,TECHM.NS,"Tech Mahindra allocates ₹4,90,32,76,780 as bonus equity shares in 1:1 ratio",Business Upturn,neutral,0.6822,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:19,TECHM.NS,Equitas Small Finance Bank receives ESG score of 69 from NSE Sustainability Ratings,Business Upturn,positive,0.7233,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TECHM.NS,Zscaler Stock Price Surges Nearly 9% to $260.46 Following Quarterly Results and CrowdStrike Acquisition Deal,Kotak Neo,positive,0.7481,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TECHM.NS,"Stock Market Today: Sensex Settles Over 500 Lower, Nifty Down Nearly 1%; Bajaj Auto Leads Losses",NDTV Profit,negative,0.8736,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TECHM.NS,$150 oil could knock more than a percentage point off India’s growth: BlackRock,The Economic Times,negative,0.8816,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TECHM.NS,"Why Markets Are Falling Today? Sensex Sheds 800 Points, Nifty 50 Below 25,900 On December's First Trading Day; Five Reasons",NDTV Profit,negative,0.8739,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TITAN.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:20,TITAN.NS,"Kirloskar Oil Engines (NSE:KIRLOSENG) Postpones Prabhudas Liladhar Virtual Meeting to December 4, 2026",Kalkine Media,neutral,0.4615,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-01 16:05:20,TITAN.NS,Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL,Kalkine Media,neutral,0.73,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:22,ULTRACEMCO.NS,UltraTech Cement ULTRACEMCO Q3 FY27 Board Meeting Date,Kalkine India,neutral,0.746,AUTO_ACCEPTED,indi-finbert
+2026-12-01 16:05:24,UPL.NS,"UPL Limited Completes Hytech Egypt Deal, 3.32% Stake Pending",Multibagg AI,positive,0.4944,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
