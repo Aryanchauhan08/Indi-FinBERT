@@ -11150,3 +11150,55 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-01 16:05:20,TITAN.NS,Sterling and Wilson Renewable Energy (NSE:SWSOLAR) Updates on Rs 128.08 Crore Indemnity Payment by SPCPL,Kalkine Media,neutral,0.73,AUTO_ACCEPTED,indi-finbert
 2026-12-01 16:05:22,ULTRACEMCO.NS,UltraTech Cement ULTRACEMCO Q3 FY27 Board Meeting Date,Kalkine India,neutral,0.746,AUTO_ACCEPTED,indi-finbert
 2026-12-01 16:05:24,UPL.NS,"UPL Limited Completes Hytech Egypt Deal, 3.32% Stake Pending",Multibagg AI,positive,0.4944,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:00:20,ASIANPAINT.NS,"IndiGo, Asian Paints fall 2% as crude oil surges; oil marketing, aviation and tyre stocks slide",moneycontrol,negative,0.9437,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:20,BPCL.NS,"Momentum Stocks: Capital Trust, Rapid Fleet Management, BPCL under pressure, down 3-5%",moneycontrol,negative,0.9431,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:20,TATASTEEL.NS,Tata Steel fixes the APL Apollo deal at a heavy price,moneycontrol,positive,0.7913,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:20,TATASTEEL.NS,"APL Apollo Tubes shares rise 4%, Tata Steel flat after Rs 28,000 cr asset sale scrapped, acquisition scaled back",moneycontrol,positive,0.7898,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:20,TATASTEEL.NS,Accumulate Tata Steel; target of Rs 186: Prabhudas Lilladher,moneycontrol,neutral,0.9205,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:21,TATASTEEL.NS,"Nuvama upgrades APL Apollo to 'Buy' as Tata Steel scales back deal; EPS dilution, debt worries fade",moneycontrol,positive,0.9288,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:23,ADANIPORTS.NS,Adani Ports ADANIPORTS: Shahzad Athar Named CEO International Ports,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:23,ADANIPORTS.NS,Adani Ports and Special Economic Zone achieves 22% YoY growth with 50 MMT cargo in November 2026,Business Upturn,positive,0.7472,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:25,ASIANPAINT.NS,Sensex drops over 740 points as crude prices surge,Awaz The Voice,negative,0.744,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:25,ASIANPAINT.NS,Stock markets tumble in early trade; Sensex dives 725 points,The New Indian Express,negative,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:25,ASIANPAINT.NS,"Sensex falls over 500 points, Nifty slips below 25,900 amid profit-booking",ANI News,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:25,ASIANPAINT.NS,"Stock Market Today, December 2: Sensex Falls 740 Points, Nifty Slips Below 25,750; IT and FMCG Stocks Drag",theopenpress.in,negative,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:26,AXISBANK.NS,GRT Jewellers deposits Rs 431.10 crore for TBZ open offer,Multibagg AI,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:26,AXISBANK.NS,"Vesuvius India, RHI Magnesita shares rally up to 8% on proposed acquisition",Business Standard,positive,0.8978,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:26,AXISBANK.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:26,AXISBANK.NS,Steel Exchange India (NSE:STEELXIND) Promoter Group Acquires 2.80 Crore Shares in Bulk Market Deal,Kalkine Media,positive,0.6439,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:00:26,AXISBANK.NS,Foseco India (NSE:FOSECOIND): Understanding the Implications of the RHI Magnesita Mandatory Open Offer,Kalkine Media,neutral,0.7379,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:28,BAJAJ-AUTO.NS,"December opens with a market correction, some lock in November gains",The Economic Times,neutral,0.813,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:28,BAJAJ-AUTO.NS,"November Auto Sales: Who Sold The Most Vehicles? Maruti, Tata, M&M, Bajaj Auto To Eicher Motors, Here's The List",NDTV Profit,neutral,0.8712,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:31,BAJAJFINSV.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:31,BAJAJFINSV.NS,Bajaj Finserv shares: Nomura reiterates Buy on the multi-segment lender case,Business Upturn,positive,0.7083,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:31,BAJAJFINSV.NS,APL Apollo shares jump nearly 5% after Elara Capital's two-notch upgrade,Business Upturn,positive,0.748,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:32,BPCL.NS,"Crude Oil Price Crosses $95 per Barrel as HPCL, BPCL, Indian Oil and IndiGo Shares Come Under Pressure",Kotak Neo,negative,0.7392,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:32,BPCL.NS,BPCL approves $13.7bn refinery project in India's Andhra Pradesh,TradingView,positive,0.7308,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:35,BRITANNIA.NS,Britannia Industries Postal Ballot Notice Dispatch December 2026,Kalkine India,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:35,BRITANNIA.NS,Britannia Industries (NSE:BRITANNIA) Postal Ballot Notice Dispatch: Key Details and Investor Implications,Kalkine Media,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:36,CIPLA.NS,"Pharma sector stocks today, December 2: Aarti Drugs jumps 3.66%, Ipca Labs gains 2.38%, Alembic Pharma up 1.67%",Business Upturn,positive,0.742,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:40,DRREDDY.NS,Glenmark stock: company declares 40% interim dividend,ad-hoc-news.de,neutral,0.4787,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:00:41,EICHERMOT.NS,"Hero MotoCorp misses November estimates by 14%, the biggest shortfall of the month's auto sales",Business Upturn,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:41,EICHERMOT.NS,"December opens with a market correction, some lock in November gains",The Economic Times,neutral,0.813,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:42,GRASIM.NS,"Emkay Global gets trading approval for 3,00,000 promoter shares",scanx.trade,positive,0.5712,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:00:42,GRASIM.NS,"Grasim and Aditya Birla Capital shares in focus on Wednesday after ₹799 crore block deal | Check details, stock returns",Livemint,neutral,0.6003,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:00:42,GRASIM.NS,Grasim stock raises Aditya Birla Capital stake via block deal,ad-hoc-news.de,positive,0.6657,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:47,HDFCLIFE.NS,HDFC Life stock: NSE lists new 8.54% bond for Dec. 2,ad-hoc-news.de,neutral,0.7148,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:50,HINDALCO.NS,"Sensex Falls 896 Points, Nifty Slips Below 25,700",HDFC Sky,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:53,ICICIBANK.NS,"BEL To Eternal: Motilal Oswal's Top 25 Ideas For December Across Nifty, Non-Nifty Stocks — Full List Inside",NDTV Profit,neutral,0.8738,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:53,ICICIBANK.NS,"Eternal, Adani Ports, ICICI Bank lead Nifty pack with up to 33% gains. Will 2027 be bigger and better for",The Economic Times,positive,0.8949,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:57,JSWSTEEL.NS,JSW Steel JSWSTEEL Investor Meetings Singapore December 2026,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:00:57,JSWSTEEL.NS,JSW Steel (NSE:JSWSTEEL) Announces Analyst and Investor Meetings Scheduled in Singapore for December 2026,Kalkine Media,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:00,M&M.NS,"Asian Markets Rally as Chip Stocks, AI Plays Find Bottom",RealMoney Pro,positive,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:01,MARUTI.NS,Maruti Suzuki Gujarat Manufacturing Training Expansion,Kalkine India,neutral,0.6718,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:01,MARUTI.NS,"Maruti Suzuki November 2026 Sales of 235,478 Units and Production Update",Kalkine India,neutral,0.6685,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:09,SBIN.NS,"December opens with a market correction, some lock in November gains",The Economic Times,neutral,0.813,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:12,TATAMOTORS.NS,"Tata Motors Reports 42,028 Units in November 2026 With 18% YoY Growth Across Domestic and International Markets",Telugu Times,positive,0.7466,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:12,TATAMOTORS.NS,"Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to 5%",Moneycontrol.com,negative,0.9441,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:12,TATAMOTORS.NS,"Sensex falls 538 points, Nifty slips below 25,900; Tata stocks, Afcons and MTAR buck trend",Fortune India,negative,0.7419,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:12,TATAMOTORS.NS,Tata group stocks rally as Tata Sons board gives nod to listing plan,Business Standard,positive,0.8964,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:13,TATASTEEL.NS,"Indian shares drop as high crude, US yields dampen sentiment",Reuters,negative,0.9134,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:13,TATASTEEL.NS,APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock?,Business Standard,positive,0.8919,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:13,TATASTEEL.NS,Tata group stocks rally as Tata Sons board gives nod to listing plan,Business Standard,positive,0.8964,AUTO_ACCEPTED,indi-finbert
+2026-12-02 08:01:13,TATASTEEL.NS,Steel Exchange India (NSE:STEELXIND) Promoter Group Acquires 2.80 Crore Shares in Bulk Market Deal,Kalkine Media,positive,0.6439,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 08:01:16,ULTRACEMCO.NS,Cement stocks: CLSA says November demand tapered but third quarter profits will beat its estimates,Business Upturn,neutral,0.4343,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
