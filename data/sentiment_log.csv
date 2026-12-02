@@ -11202,3 +11202,70 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-02 08:01:13,TATASTEEL.NS,Tata group stocks rally as Tata Sons board gives nod to listing plan,Business Standard,positive,0.8964,AUTO_ACCEPTED,indi-finbert
 2026-12-02 08:01:13,TATASTEEL.NS,Steel Exchange India (NSE:STEELXIND) Promoter Group Acquires 2.80 Crore Shares in Bulk Market Deal,Kalkine Media,positive,0.6439,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-02 08:01:16,ULTRACEMCO.NS,Cement stocks: CLSA says November demand tapered but third quarter profits will beat its estimates,Business Upturn,neutral,0.4343,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:39:32,ADANIENT.NS,Top Gainers Today 02-Dec-2026: Small Caps Rise 19.81%,Multibagg AI,positive,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:32,ADANIENT.NS,Share India Securities (NSE:SHAREINDIA) Receives Independent ESG Rating of 59 Indicating Adequate Performance,Kalkine Media,positive,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:32,ADANIENT.NS,Adani Enterprises to raise up to ₹1000 crore through public issuance of non-convertible debentures,Business Upturn,neutral,0.7423,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:32,ADANIENT.NS,"US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",Livemint,negative,0.8348,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:32,ADANIENT.NS,"Adani Enterprises Approves Draft Prospectus for ₹1,000 Crore NCD Public Issue",PSU Connect,positive,0.6728,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:37,AXISBANK.NS,Axis Bank Share Price Declines Nearly 1%; Kotak Neo Sees 15% Upside After Analyst Day,Kotak Neo,negative,0.7417,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:37,AXISBANK.NS,UCO Bank (NSE:UCOBANK) Announces Potential Operational Disruption Due to Strike on 3 December 2026,Kalkine Media,negative,0.5182,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:39:37,AXISBANK.NS,Oil India (NSE:OIL) Faces Rs 9.77 Lakh Penalty from NSE for Board Composition Non-Compliance,Kalkine Media,negative,0.7202,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:37,AXISBANK.NS,Honeywell Automation India (NSE:HONAUT) Receives Customs Duty Order Worth Rs 29.25 Lakh,Kalkine Media,positive,0.5835,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:39:40,BAJAJ-AUTO.NS,Auto Stocks: Can Two-Wheeler Companies Increase Profits by Targeting Premium Buyers?,Trade Brains,neutral,0.7373,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:40,BAJFINANCE.NS,Share India Securities (NSE:SHAREINDIA) Receives Independent ESG Rating of 59 Indicating Adequate Performance,Kalkine Media,positive,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:40,BAJFINANCE.NS,"Bajaj Finance launches $5,000,000,000 Euro Medium Term Note Programme",Business Upturn,neutral,0.4607,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:39:42,BAJAJFINSV.NS,Bajaj Finance secures final exchange approvals for $5 billion MTN programme,scanx.trade,positive,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:44,BPCL.NS,BPCL (NSE:BPCL): Did It Confirm Talks With Saudi Aramco for Andhra Refinery Stake?,Kalkine India,neutral,0.7418,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:49,COALINDIA.NS,"Ganesh Green Bharat Ltd (NSE:GGBL) (Q2 2027) Earnings Call Highlights: 75-85% Module Utilization, INR 450 Crore Coal India BESS L1, and FY28 Revenue Target of INR 1,700-2,000 Crore",GuruFocus,positive,0.7124,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:54,EICHERMOT.NS,Eicher Motors Limited (NSE:EICHERMOT) Royal Enfield November 2026 Sales Up 10%,Kalkine India,positive,0.7479,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:54,EICHERMOT.NS,"Max Estates gets BSE, NSE nod for ₹420.73 crore land swap",scanx.trade,positive,0.7053,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:56,HCLTECH.NS,HCL Technologies (NSE:HCLTECH): Why Did HCLFoundation and NIUA Sign an Urban Water MoU?,Kalkine India,neutral,0.7372,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:58,HDFCBANK.NS,"HDFC Bank shares fall 2%, trade near day’s low; CFO change, RBI policy in focus",TradingView,negative,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:58,HDFCBANK.NS,"Sensex sinks over 850 points, Nifty falls below 25,700",Awaz The Voice,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:58,HDFCBANK.NS,Top Traded by Value Today 02-Dec-2026: HEG Gains 13.49%,Multibagg AI,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:39:58,HDFCBANK.NS,UCO Bank (NSE:UCOBANK) Announces Potential Operational Disruption Due to Strike on 3 December 2026,Kalkine Media,negative,0.5182,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:39:58,HDFCBANK.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:02,HINDALCO.NS,India stocks lower at close of trade; Nifty 50 down 0.86%,Investing.com,negative,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:02,HINDALCO.NS,"Closing Bell, 2 December 2026: Sensex and Nifty Register Fall for the Second Straight Day",Kotak Neo,negative,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:02,HINDALCO.NS,India shares lower at close of trade; Nifty 50 down 0.86%,Investing.com India,negative,0.7745,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:06,ICICIBANK.NS,Top Traded by Value Today 02-Dec-2026: HEG Gains 13.49%,Multibagg AI,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:06,ICICIBANK.NS,UCO Bank (NSE:UCOBANK) Announces Potential Operational Disruption Due to Strike on 3 December 2026,Kalkine Media,negative,0.5182,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:06,ICICIBANK.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:06,ICICIBANK.NS,Honeywell Automation India (NSE:HONAUT) Receives Customs Duty Order Worth Rs 29.25 Lakh,Kalkine Media,positive,0.5835,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:08,INDUSINDBK.NS,"HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks",Upstox,neutral,0.5033,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:08,INDUSINDBK.NS,Bank stocks: Bernstein says it is not time to trim after the rally,Business Upturn,neutral,0.3819,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:10,INFY.NS,"Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses",Moneycontrol.com,negative,0.9432,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:11,JSWSTEEL.NS,"Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",Livemint,neutral,0.769,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:11,JSWSTEEL.NS,Vizag Profiles injects ₹26.70 crore into Steel Exchange India by acquiring 2.80 crore shares,Business Upturn,neutral,0.483,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:13,KOTAKBANK.NS,Kotak Mahindra Bank's Group General Counsel Resigns,PSU Connect,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:15,LT.NS,President Murmu relieves L. Murugan of MoS duties after resignation,The Hindu,neutral,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:15,LT.NS,"Nayyi Naveli legal row: Bhanushali Studios takes Aanand L Rai, Amazon Studios to court",The Indian Express,negative,0.5233,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:15,LT.NS,Are GTA 6 stars Dylan Rourke and Manni L. Perez dating? Fans spot major clue in Thanksgiving photos,The Times of India,neutral,0.7376,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:15,LT.NS,"Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L - 51.3 kWh, 502 km Range",RushLane,positive,0.714,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:15,LT.NS,Renault Duster 1.3L MPFI Turbo 140 PS Confirmed In Owner's Manual - Launch Soon?,RushLane,positive,0.7103,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:17,M&M.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:17,M&M.NS,Tata Technologies (NSE:TATATECH) Resubmits Q2 FY27 Financial Results Following NSE Compliance Notice,Kalkine Media,neutral,0.7381,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:17,M&M.NS,Goodluck India (NSE:GOODLUCK) Postal Ballot Results: Shareholders Endorse Key Resolutions Including Registered Office Relocation,Kalkine Media,neutral,0.5564,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:17,M&M.NS,Kotak Mahindra Bank's Group General Counsel Resigns,PSU Connect,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:18,M&M.NS,Institute unsure AI-assisted mathematician can claim $1m prize,BBC,neutral,0.7377,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:18,M&M.NS,"PM Modi Didn't Mention 'Delimitation' Once In Rajya Sabha, M Kharge Says 'Old Speech, Real Issue Missing'",NDTV,neutral,0.6887,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:18,M&M.NS,"Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape",The Indian Express,negative,0.6538,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:18,M&M.NS,Alterome lines up $140M Series C as KRAS momentum builds,Endpoints News,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:18,M&M.NS,"SC panel rejects 100 m criteria for Aravallis, moots graded protection",Rediff.com,negative,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:23,ONGC.NS,"ONGC Disputes NSE ESG Rating Score of 60, Calls It Very Low",PSU Connect,negative,0.6816,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:25,POWERGRID.NS,Power Grid (NSE:POWERGRID) Progressively Commissions Fibre Optic Communication System in Southern Region,Kalkine Media,positive,0.7209,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:25,POWERGRID.NS,POWERGRID Gets DOCO for Southern Region Fibre Optic Network,PSU Connect,positive,0.733,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:26,RELIANCE.NS,Top Traded by Value Today 02-Dec-2026: HEG Gains 13.49%,Multibagg AI,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:26,RELIANCE.NS,"Indian Green Energy Stocks Trade Lower as Sensex Drops 1%, Sectoral Selling Pressure Intensifies (02 December 2026)",SolarQuarter,negative,0.744,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:26,RELIANCE.NS,Timken India (NSE:TIMKEN) Announces Senior Management Role Changes: What Investors Should Know,Kalkine Media,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:26,RELIANCE.NS,Oil India (NSE:OIL) Faces Rs 9.77 Lakh Penalty from NSE for Board Composition Non-Compliance,Kalkine Media,negative,0.7202,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:26,RELIANCE.NS,Honeywell Automation India (NSE:HONAUT) Receives Customs Duty Order Worth Rs 29.25 Lakh,Kalkine Media,positive,0.5835,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:27,RELIANCE.NS,Reliance Industries Business Model: How Reliance Makes Money,Business Outreach Magazine,neutral,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:29,SBIN.NS,Up to 59% since picked: AI’s new December picks for Indian stocks are now live,Investing.com India,neutral,0.6831,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:34,TATASTEEL.NS,Top Traded by Value Today 02-Dec-2026: HEG Gains 13.49%,Multibagg AI,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:34,TATASTEEL.NS,FPI flows turn positive for FY27 after ₹1.83-trn net investment in 60 days,Business Standard,positive,0.8967,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:34,TATASTEEL.NS,"Tata Steel shares: HSBC cuts its target again, two days after the downgrade",Business Upturn,negative,0.7375,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:35,TATASTEEL.NS,"Stock Picks Today: Tata Steel, Coal India, HAL, Abbott India And More On Brokerages' Radar",NDTV Profit,neutral,0.8672,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:35,TATASTEEL.NS,Tata Steel's APL Apollo Rejig Divides The Street; HSBC Sees More Pain Than Gain: Here's Why,NDTV Profit,neutral,0.8614,AUTO_ACCEPTED,indi-finbert
+2026-12-02 21:40:35,TATASTEEL.NS,Back & forth: Tata Steel reworks APL Apollo deal after shareholder backlash,The Economic Times,neutral,0.6122,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-02 21:40:44,WIPRO.NS,Wipro Share Price Falls Nearly 2% as Nifty IT Index Slumps 2.5%: Key Reasons Behind the Decline,Kotak Neo,negative,0.7445,AUTO_ACCEPTED,indi-finbert
