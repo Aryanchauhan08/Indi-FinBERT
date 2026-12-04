@@ -11404,3 +11404,97 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-04 01:07:04,TITAN.NS,"Titan Company TITAN NSE Rs 1,000 Cr Commercial Paper Redeemed",Kalkine India,neutral,0.4607,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-04 01:07:05,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Movement on 3 December 2026?,Kalkine India,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
 2026-12-04 01:07:06,UPL.NS,UPL NSE:UPL Board Meeting December 2026 Preferential Allotment,Kalkine India,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:29,ADANIENT.NS,"Adani Enterprises to Raise Up to ₹1,000 Crore Through Public NCD Issue; Subscription Opens on 9 December",Kotak Neo,neutral,0.7204,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:29,ADANIENT.NS,"Adani Enterprises announces public issue of non-convertible debentures worth ₹1,000 crore",Business Upturn,neutral,0.7372,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:30,ADANIENT.NS,"Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",NDTV Profit,neutral,0.8656,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:32,APOLLOHOSP.NS,"Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine",theopenpress.in,negative,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:35,AXISBANK.NS,Axis Bank Jumps 4% to 52-Week High as RBI Hike Lifts Banks,Equitypandit,positive,0.7474,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:35,AXISBANK.NS,India stocks higher at close of trade; Nifty 50 up 0.20%,Investing.com,positive,0.7467,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:35,AXISBANK.NS,"RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",Business Standard,positive,0.6658,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:35,AXISBANK.NS,"Sensex rallies over 400 points, Nifty approaches 25,700",Awaz The Voice,positive,0.7467,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:35,AXISBANK.NS,"Axis Bank, SBI, HDFC Bank: Banking stocks zoom despite 50 bps rate hike; here is what RBI said on gold loans",Upstox,positive,0.7403,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:37,BAJAJ-AUTO.NS,"Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",Kotak Neo,negative,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:38,BAJFINANCE.NS,India shares higher at close of trade; Nifty 50 up 0.20%,Investing.com India,positive,0.7765,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:38,BAJFINANCE.NS,Shriram Finance (NSE:SHRIRAMFIN) ESOP Allotment: Key Details and Investor Implications,Kalkine Media,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:38,BAJFINANCE.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:38,BAJFINANCE.NS,ICICI Bank (NSE:ICICIBANK) Issues Special Window Notice for Physical Securities Transfer and Dematerialisation,Kalkine Media,neutral,0.7412,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:38,BAJFINANCE.NS,Imagicaaworld (NSE:IMAGICAA) Unveils India's First Hello Park in Hyderabad: A Rs 9-10 Crore Phygital Edutainment Venture,Kalkine Media,positive,0.7391,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:40,BAJAJFINSV.NS,India shares higher at close of trade; Nifty 50 up 0.20%,Investing.com India,positive,0.7765,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:40,BAJAJFINSV.NS,Shriram Finance (NSE:SHRIRAMFIN) ESOP Allotment: Key Details and Investor Implications,Kalkine Media,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:40,BAJAJFINSV.NS,SG Finserve (NSE:SGFIN) Shareholders Approve Two Key Borrowing Limit Resolutions,Kalkine Media,neutral,0.6438,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:03:40,BAJAJFINSV.NS,"Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High",Kotak Neo,positive,0.5052,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:03:40,BAJAJFINSV.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:43,BPCL.NS,"Stock Picks Today: Bank of Baroda, BPCL, NHPC, Adani Enterprises, And More On Brokerages' Radar",NDTV Profit,neutral,0.8656,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:43,BHARTIARTL.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:43,BHARTIARTL.NS,Bharti Airtel stock: Assam plans INR 705 crore data-center build,AD HOC NEWS,positive,0.7024,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:45,BRITANNIA.NS,Puravankara unveils ₹650 crore luxury residential project in North Bengaluru,Business Upturn,positive,0.7187,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:47,CIPLA.NS,"Cipla ESOS Allotment December 2026: 3,898 Shares Issued",Kalkine India,neutral,0.7347,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:51,DRREDDY.NS,"Stocks to focus today: Tech Mahindra, IEX, Dr Reddy’s, IREDA, Refex Ind, NBCC, TVS Motor and others",TradingView,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:51,DRREDDY.NS,"India’s Supplement Industry: Market Size, Growth & Trends",Kotak Neo,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:51,DRREDDY.NS,"Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine",theopenpress.in,negative,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:52,EICHERMOT.NS,RBI Repo Rate Hike to 6% Weighs on Realty and Auto Stocks as Several Heavyweights Trade Lower,Kotak Neo,negative,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:52,EICHERMOT.NS,"Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",Kotak Neo,negative,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:52,EICHERMOT.NS,"Sugar Stocks Extend Rally, Balrampur Chini and Bajaj Hindustan Gain Up to 7% on Higher Cane Prices",Kotak Neo,positive,0.7478,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:54,GRASIM.NS,Grasim Industries GRASIM Analyst Investor Meetings December 2026,Kalkine India,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:03:59,HDFCLIFE.NS,"HDFC Life Insurance Joins Goldman Sachs Virtual Corporate Day On December 16, 2026",Sahi,neutral,0.6935,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:03,HINDUNILVR.NS,Stock markets inch higher in early trade ahead of RBI monetary policy decision,The New Indian Express,positive,0.7376,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:05,ICICIBANK.NS,"ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",Yahoo Finance Singapore,neutral,0.7462,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:05,ICICIBANK.NS,ICICI Bank (NSE:ICICIBANK) Issues Special Window Notice for Physical Securities Transfer and Dematerialisation,Kalkine Media,neutral,0.7412,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:08,INDUSINDBK.NS,"Why Markets Are Rising Today? Sensex Jumps Over 800 Points, Nifty Above 25,800; Three Reasons",NDTV Profit,positive,0.8738,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:08,INDUSINDBK.NS,Union Bank of India establishes USD 2.00 billion medium term note programme,scanx.trade,neutral,0.7184,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:08,INDUSINDBK.NS,"Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",Zee Business,positive,0.7421,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:08,INDUSINDBK.NS,HDFC Bank to Kotak: Bernstein names 6 bank stocks with up to 33% upside,The Financial Express,neutral,0.7389,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:11,JSWSTEEL.NS,Why Morgan Stanley sees 20% upside in NSE after November rebound,The Financial Express,positive,0.7385,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:11,JSWSTEEL.NS,"Metal watch: Why Jefferies favours JSW Steel over Hindalco, stays cautious on Hind Zinc",IndiaIPO,neutral,0.4233,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:14,LT.NS,My Volkswagen Virtus GT delivered 27.5 km/l on a Pune-Mumbai drive!,Team-BHP,positive,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:14,LT.NS,"Telangana economy hits ₹17.82L crore, exports surge 68% in 3 years",The Times of India,positive,0.7468,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:14,LT.NS,"Form 4 Spire Inc: Ryan L. Hyman (SVP, CCIO) For: 3 December",Investing.com India,neutral,0.7738,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:14,LT.NS,"Court Registrar speaks at ""Les Mercredis du Conseil de l’Europe""",ECHR,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:14,LT.NS,Jeet designs 32nd Kolkata Int’l Film Festival Cine Bazaar logo,MillenniumPost,neutral,0.7415,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:16,M&M.NS,"Bajaj Auto Share Price Slips Below ₹10,000 Intraday as RBI Rate Hike Adds to Domestic Sales Concerns",Kotak Neo,negative,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:16,M&M.NS,"NSE Nifty 50 Closes at 25,613 After Gap-Up Reversal",Multibagg AI,neutral,0.7319,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:16,M&M.NS,"IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain",Kotak Neo,positive,0.7474,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:16,M&M.NS,"Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High",Kotak Neo,positive,0.5052,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:17,M&M.NS,Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan,CNBC,neutral,0.6264,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:17,M&M.NS,Why unhappy US consumers are spending $17.5m every minute,The Guardian,neutral,0.6137,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:17,M&M.NS,Edinburgh's tourist tax raises £14.3m in first three months,BBC,positive,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:17,M&M.NS,Woman accused of $100m Medicare fraud extradited to US from Vietnam,Al Jazeera,negative,0.4743,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:17,M&M.NS,These Portable Bluetooth Speakers Are Shaped Like Milk Cartons,WIRED,neutral,0.694,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:18,MARUTI.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:23,ONGC.NS,"Top 10 dividend-yield stocks: ONGC, Coal India lead the list",CNBC TV18,neutral,0.5312,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:23,ONGC.NS,"News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:60ac3df3d094b:0",TradingView,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:23,ONGC.NS,Are Decades of Oil Sands Reserves the Quiet Engine Behind Canadian Natural Resources Shareholder Income?,kalkine.ca,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:25,RELIANCE.NS,Wall Street banks see more upside in Jio Platforms after its bumper IPO,Business Standard,positive,0.8845,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:25,RELIANCE.NS,"Jio Platforms shares may rally up to 28% as global brokerages bet on tariff hikes, broadband growth",Moneycontrol.com,positive,0.9474,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:25,RELIANCE.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:25,RELIANCE.NS,Imagicaaworld (NSE:IMAGICAA) Unveils India's First Hello Park in Hyderabad: A Rs 9-10 Crore Phygital Edutainment Venture,Kalkine Media,positive,0.7391,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:25,RELIANCE.NS,ICICI Bank (NSE:ICICIBANK) Issues Special Window Notice for Physical Securities Transfer and Dematerialisation,Kalkine Media,neutral,0.7412,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:26,RELIANCE.NS,Reliance Industries Faces Three Target Price Cuts In Two Days As Retail Competition Intensifies,NDTV Profit,negative,0.867,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:26,SBILIFE.NS,Britannia Industries to meet SBI Life Insurance in Bengaluru on Dec 10,scanx.trade,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:26,SBILIFE.NS,Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage,The Economic Times,neutral,0.8649,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:26,SBILIFE.NS,SBI Life Shareholders Approve Nihar Niranjan Jambusaria as Independent Director,PSU Connect,neutral,0.7403,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:28,SBIN.NS,"State Bank of India (SBIN.NS) stock price, news, quote and history",Yahoo Finance Singapore,neutral,0.7461,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:28,SBIN.NS,"State Bank of India (SBIN.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:31,TATAMOTORS.NS,Tata Motors Inaugurates Re.Wi.Re – Advanced Vehicle Scrapping Facility In Jamshedpur.,TRIPURA STAR NEWS,neutral,0.706,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:31,TATAMOTORS.NS,Airpro Technology India Share Price Today Live NSE/BSE Graph & Chart,Kotak Neo,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:31,TATAMOTORS.NS,"Mother Agri Food IPO: Check Issue Date, Price Band, Review, Details",Kotak Neo,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:31,TATAMOTORS.NS,"India’s Supplement Industry: Market Size, Growth & Trends",Kotak Neo,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:31,TATAMOTORS.NS,Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce,Moneycontrol.com,positive,0.9464,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:32,TATASTEEL.NS,"Best Metal Stocks in India 2027: Tata Steel, JSW Steel and 8 More",Univest,neutral,0.6958,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:32,TATASTEEL.NS,Tata Steel Revises APL Apollo Transaction Terms,Kalkine India,neutral,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:33,TATASTEEL.NS,"Metal watch: Why Jefferies favours JSW Steel over Hindalco, stays cautious on Hind Zinc",The Financial Express,neutral,0.4233,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:34,TATACONSUM.NS,Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce,Moneycontrol.com,positive,0.9464,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:34,TATACONSUM.NS,"News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:999f089a8094b:0",TradingView,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:35,TCS.NS,"Tata Communications (NSE:TATACOMM) to Participate in Centrum Broking Orion V Investor Conference on December 8, 2026",Kalkine Media,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:35,TCS.NS,Engineers India (NSE:ENGINERSIN) Announces Transfer of Unclaimed Shares to IEPF for FY 2019-20 Dividends,Kalkine Media,neutral,0.7247,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:35,TCS.NS,Imagicaaworld (NSE:IMAGICAA) Unveils India's First Hello Park in Hyderabad: A Rs 9-10 Crore Phygital Edutainment Venture,Kalkine Media,positive,0.7391,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:35,TCS.NS,"Nifty IT index jumps over 2%; IT stocks HCL Tech, Tech Mahindra, TCS among top gainers | What's behind the rally?",Livemint,positive,0.8468,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:35,TCS.NS,Market Update: Indices settle in the green after RBI rate hike,prameyanews.com,positive,0.5235,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:36,TECHM.NS,"Stocks to focus today: Tech Mahindra, IEX, Dr Reddy’s, IREDA, Refex Ind, NBCC, TVS Motor and others",TradingView,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:36,TECHM.NS,"IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain",Kotak Neo,positive,0.7474,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:36,TECHM.NS,"Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High",Kotak Neo,positive,0.5052,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 19:04:36,TECHM.NS,"Nifty IT index jumps over 2%; IT stocks HCL Tech, Tech Mahindra, TCS among top gainers | What's behind the rally?",Livemint,positive,0.8468,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:37,TECHM.NS,CAMS to Attend Goldman Sachs India Financial Corporate Day on December 18,Sahi,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:37,TECHM.NS,"Tech Mahindra, Coforge to Cyient: HSBC sees 18% to 30% upside in 5 IT stocks",The Financial Express,positive,0.7473,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:37,TECHM.NS,Tech Mahindra plans merger of US subsidiaries to streamline operations,The Financial Express,neutral,0.7411,AUTO_ACCEPTED,indi-finbert
+2026-12-04 19:04:37,TECHM.NS,"RBI MPC 50 bps repo rate hike decision impact on Sensex, Nifty: How Stock Market fared as Guv Sanjay Malhotra announced",Livemint,negative,0.7546,AUTO_ACCEPTED,indi-finbert
