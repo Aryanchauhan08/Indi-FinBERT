@@ -11357,3 +11357,50 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-03 12:37:31,ULTRACEMCO.NS,India stocks lower at close of trade; Nifty 50 down 0.08%,Investing.com,negative,0.7446,AUTO_ACCEPTED,indi-finbert
 2026-12-03 12:37:31,ULTRACEMCO.NS,India shares lower at close of trade; Nifty 50 down 0.08%,Investing.com India,negative,0.7744,AUTO_ACCEPTED,indi-finbert
 2026-12-03 12:37:32,UPL.NS,"UPL Limited Schedules Board Meeting on December 8, 2026, to Discuss Equity and Securities Issuance",Kalkine Media,neutral,0.7461,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:04,ASIANPAINT.NS,Stock markets fall for third day; Sensex declines 263 points,The New Indian Express,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:04,ASIANPAINT.NS,"Sensex jumps 400 points, Nifty crosses 25,800 as oil prices cool",Awaz The Voice,positive,0.7203,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:04,ASIANPAINT.NS,"Shalimar Paints shares rise 5%, above the Rs 116.61 at which Zeta Global sold 9 lakh shares",Business Upturn,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:04,ASIANPAINT.NS,Profit-booking and RBI policy jitters keep bulls in check,The Hans India,negative,0.742,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:08,BAJFINANCE.NS,"Bajaj Finance allots ₹1,156 crore NCDs at 8.70% coupon",scanx.trade,positive,0.4481,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:12,BHARTIARTL.NS,Airtel Gets ₹1.01 Lakh DoT Penalty Over KYC Verification,PSU Connect,negative,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:14,BRITANNIA.NS,Britannia Industries 's ESG Rating for FY 2024-25 revised to '67',Business Upturn,negative,0.5728,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:19,DRREDDY.NS,"Top Gainers & Losers Today, December 3, 2026 at 3:30 PM IST",HDFC Sky,neutral,0.7417,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:19,DRREDDY.NS,Dr. Reddy's Laboratories (RDY): Dr. Reddy's appoints S. Damodharan as CEO of API business,Quantisnow,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:25,HDFCBANK.NS,"Stock Market Today: Sensex, Nifty Open Higher",HDFC Sky,positive,0.729,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:27,HDFCLIFE.NS,"SENSEX slumps over 400 pts, NIFTY below 25,550 in noon deals; Cyient, Shakti Pumps, Fortis Healthcare among buzzing stocks",Dailyhunt,negative,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:32,ICICIBANK.NS,Hyundai Motor India (NSE:HYUNDAI) Announces Emkay-Organized Pune Plant Visit and Analyst Meeting,Kalkine Media,neutral,0.7155,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:32,ICICIBANK.NS,"Sambhv Steel Tubes (NSE:SAMBHV) to Participate in Alpha Connect Investor Conference on December 8, 2026",Kalkine Media,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:32,ICICIBANK.NS,"NSE denies acquiring stake in overseas exchange, calls report speculative",Business Today,negative,0.6367,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:35,INDUSINDBK.NS,"BSE SENSEX Falls 263 Points to 83,367.37 as Investors Brace for RBI Rate Decision",BBN Times,negative,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:35,INDUSINDBK.NS,Top Traded by Value Today 03-Dec-2026: Shakti Pumps Rallies,Multibagg AI,positive,0.5277,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:38,JSWSTEEL.NS,"Steel For Homes Just Got Cheaper: JSW, Tata Steel Slash TMT Rates",NDTV Profit,positive,0.7626,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:38,JSWSTEEL.NS,"Sensex surges over 400 points, Nifty crosses 25,800 as markets rebound on cooling oil prices",Dailyhunt,positive,0.7469,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:42,LT.NS,DCVax-L Phase 3 Trial Closes Long-Term Survival Follow-Up in Glioblastoma,CancerNetwork,positive,0.5998,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:42,LT.NS,Catalonia's L’Energetica to buy 14.3 MWp of local solar farms,Renewables Now,positive,0.6248,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:42,LT.NS,FOODLINK F&B HOLD IND L Share Price,Upstox,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:42,LT.NS,"L’Oreal Said to Cut Jobs at Urban Decay, Youth to the People",Bloomberg,negative,0.7277,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:42,LT.NS,L'Oréal eliminating positions at underperforming brands -- Bloomberg,TradingView,negative,0.5297,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:44,M&M.NS,India Rare Earth Magnet Shortage and Auto Industry Risk,Rare Earth Exchanges,negative,0.7375,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:44,M&M.NS,Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises,PR Newswire,positive,0.3717,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:06:44,M&M.NS,"Kotak Nifty India Defence Equal Weight ETF and Mahindra Manulife Money Market Fund: Check asset allocation, minimum investment and key details",Upstox,neutral,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:44,M&M.NS,Hyundai Motor India (NSE:HYUNDAI) Announces Emkay-Organized Pune Plant Visit and Analyst Meeting,Kalkine Media,neutral,0.7155,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:45,M&M.NS,Aikido Raises $370M Series C at a $4B Valuation,Aikido Security,positive,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:45,M&M.NS,AlphaSense Announces $700M Revolving Credit Facility From Leading Global Investment Banks,AlphaSense,positive,0.7383,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:45,M&M.NS,Mystery remains as two claim Powerball win,News.com.au,neutral,0.6999,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:45,M&M.NS,Visa Africa Fintech Accelerator startups raise over $150m,Finextra Research,positive,0.6816,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:45,M&M.NS,"JeYou, developer of RAPT's anti-IgE mAb, rakes in $255M financing",FirstWord Pharma,positive,0.7144,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:48,NTPC.NS,"NTPC Limited (NTPC.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.746,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:50,ONGC.NS,"Oil and Natural Gas Corporation Limited (ONGC.NS) stock price, news, quote and history",Yahoo Finance UK,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:53,SBILIFE.NS,3 out of 4 equity ULIPs have outperformed their benchmark in 5 years,Cafemutual,positive,0.6578,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:53,SBILIFE.NS,"Encube Ethicals IPO Day 1: Check subscription status, price band and other details",Dailyhunt,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:55,SBIN.NS,"Sensex, Nifty Extend Losing Streak For Third Session As Selling Pressure Persists; Eyes On RBI Policy",TradingView,negative,0.7427,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:55,SBIN.NS,Foodlink F&B Holdings (India) Share Price Today Live NSE/BSE Graph & Chart,Kotak Neo,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:59,TATASTEEL.NS,Tata Steel-APL Apollo Deal Revised: Why leverage will stay below 2.5x; shares slip,BusinessLine,negative,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:06:59,TATASTEEL.NS,Tata Steel TATASTEEL: MJ Coal Exchange Subsidiary Formed,Kalkine India,neutral,0.7403,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:07:00,TATASTEEL.NS,"APL Apollo to use equity swap for Tata Steel asset merger, says CSO Anubhav Gupta",The Economic Times,neutral,0.79,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:07:02,TECHM.NS,Stock markets fall for third day; Sensex declines 263 points,The New Indian Express,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:07:03,TECHM.NS,"Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",Analytics India Magazine,neutral,0.4548,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:07:03,TECHM.NS,"Tech Mahindra to Deploy Gemini Enterprise to 50,000 Employees",Fintech Singapore,neutral,0.741,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:07:04,TITAN.NS,"Titan Company TITAN NSE Rs 1,000 Cr Commercial Paper Redeemed",Kalkine India,neutral,0.4607,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-04 01:07:05,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Movement on 3 December 2026?,Kalkine India,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-04 01:07:06,UPL.NS,UPL NSE:UPL Board Meeting December 2026 Preferential Allotment,Kalkine India,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
