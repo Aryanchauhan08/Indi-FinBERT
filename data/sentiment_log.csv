@@ -11507,3 +11507,52 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-07 08:07:35,HDFCBANK.NS,"RBI's new bond framework could benefit HDFC Bank, Axis Bank, IndusInd Bank, but margin gains limited: Nomura",moneycontrol,neutral,0.638,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-07 08:07:35,INDUSINDBK.NS,"RBI's new bond framework could benefit HDFC Bank, Axis Bank, IndusInd Bank, but margin gains limited: Nomura",moneycontrol,neutral,0.638,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-07 08:07:35,CIPLA.NS,"Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?",moneycontrol,neutral,0.9439,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:50:59,ADANIENT.NS,"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum | EquityBulls",Howl.Link,neutral,0.5937,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:50:59,ADANIENT.NS,"Adani Enterprises To Launch Rs 1,000 Crore NCD Issue Offering Up To 9.25% Annual Yield",Oneindia,neutral,0.7341,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:01,ADANIPORTS.NS,Adani Ports and SEZ (NSE: ADANIPORTS): Port Cargo and Logistics Networks,Kalkine India,neutral,0.6675,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:04,ASIANPAINT.NS,"Stocks In News Today: Asian Paints, Bharti Airtel, NMDC, Future Supply, Vodafone Idea",NDTV Profit,neutral,0.8735,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:05,AXISBANK.NS,Axis Bank (NSE: AXISBANK) : net interest margin,Kalkine India,neutral,0.6194,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:08,BAJFINANCE.NS,Bajaj Finance (NSE:BAJFINANCE): What Came Out of Its December 2026 Investor Meet?,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:08,BAJFINANCE.NS,Bajaj Finserv BAJAJFINSV Investor Day 2026 Key Highlights,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:09,BAJAJFINSV.NS,Bajaj Finserv BAJAJFINSV Investor Day 2026 Key Highlights,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:13,BHARTIARTL.NS,Bharti Airtel BHARTIARTL Partly Paid Share Conversion Dec 2026,Kalkine India,neutral,0.6202,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:13,BHARTIARTL.NS,"Bharti Airtel (NSE:BHARTIARTL) Approves Conversion of 191,481 Partly Paid Shares to Fully Paid Equity",Kalkine Media,positive,0.5902,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:16,CIPLA.NS,Top 14 Pharma Stocks To Buy In India December 2026,Samco,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:19,DIVISLAB.NS,Divi's Laboratories DIVISLAB IEPF Unclaimed Dividend Notice 2026,Kalkine India,neutral,0.7388,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:19,DIVISLAB.NS,Top 14 Pharma Stocks To Buy In India December 2026,Samco,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:21,DRREDDY.NS,Dr. Reddy's Denosumab Approvals and US Biosimilar Strategy,Kalkine India,neutral,0.4805,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:21,DRREDDY.NS,Top 14 Pharma Stocks To Buy In India December 2026,Samco,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:22,DRREDDY.NS,"Dr Reddy's vs Mankind Pharma Share: P/E, Growth and Q2 Results",Univest,neutral,0.7416,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:24,GRASIM.NS,Grasim Industries (NSE:GRASIM): What Does the New Subsidiary Aditya Birla Insulators Mean?,Kalkine India,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:24,GRASIM.NS,Grasim Industries Launches Aditya Birla Insulators as Wholly Owned Subsidiary: Key Details and Investor Insights,Kalkine Media,neutral,0.7362,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:25,HCLTECH.NS,HCL Technologies (NSE: HCLTECH): Technology Services and Engineering Demand,Kalkine India,neutral,0.714,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:28,HDFCLIFE.NS,Top 6 Insurance Stocks To Buy In India In December 2026,Samco,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:33,ICICIBANK.NS,ICICI Bank (NSE: ICICIBANK) : social responsibility funding,Kalkine India,neutral,0.6812,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:36,INFY.NS,"Indian IT Rally Didn't Stop At NSE. Infosys, Wipro ADRs Jump Up To 4% Amid AI Selloff",NDTV Profit,positive,0.872,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:42,M&M.NS,"M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",Moneycontrol.com,neutral,0.9405,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:43,M&M.NS,White House uses $300m in settlement funds for Trump's DC projects,BBC,neutral,0.696,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:43,M&M.NS,Officials plan to tap $300M TikTok settlement to pay for Trump’s arch,The Washington Post,positive,0.444,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:43,M&M.NS,Trump administration using $300M TikTok settlement to fund arch: Report,The Hill,neutral,0.4258,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:43,M&M.NS,CPI(M) condemns attack on actor Prakash Raj,The Hindu,negative,0.6226,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:43,M&M.NS,Uncle Nearest whiskey founders charged in $250 million fraud,CNBC,negative,0.3728,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:44,MARUTI.NS,Maruti Suzuki: Passenger car demand,Kalkine India,neutral,0.3472,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:51:47,NTPC.NS,NTPC Special Window Physical Securities Dematerialisation 2026,Kalkine India,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:48,ONGC.NS,ONGC Chairman Arun Kumar Singh Tenure Ends December 2026,Kalkine India,neutral,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:53,RELIANCE.NS,"Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects",CNBC TV18,positive,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:54,SBILIFE.NS,SBI Life Insurance (NSE: SBILIFE) : life protection products,Kalkine India,neutral,0.6641,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:54,SBILIFE.NS,Top 6 Insurance Stocks To Buy In India In December 2026,Samco,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:57,SUNPHARMA.NS,Top 14 Pharma Stocks To Buy In India December 2026,Samco,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:51:59,TATAMOTORS.NS,"Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin",Kotak Neo,neutral,0.7251,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:00,TATASTEEL.NS,"Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin",Kotak Neo,neutral,0.7251,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:02,TATACONSUM.NS,"Tata Consumer Products (NSE: TATACONSUM): Branded Foods, Beverages and Distribution",Kalkine India,neutral,0.6647,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:04,TCS.NS,Weekly Recap: TCS among Nomura's top picks and FY28 margins seen easing,TradingView,positive,0.7342,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:04,TCS.NS,Tata Consultancy Services (NSE: TCS) : enterprise technology services,Kalkine India,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:05,TECHM.NS,Tech Mahindra (NSE:TECHM) Unveils AI Day 2026 Insights: Growth Strategy and Client Successes,Kalkine Media,neutral,0.7269,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:05,TECHM.NS,Tech Mahindra AI Day 2026: Key Investor Presentation Highlights,Kalkine India,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:05,TECHM.NS,"Tech Mahindra, HCL Tech, Kotak Mahindra, BSE top gainers and losers on Nifty and Sensex on Monday",The Economic Times,neutral,0.4936,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:52:05,TECHM.NS,Tech Mahindra Launches Forward Deployed Engineering Unit to Move Enterprise AI from Adoption to Advantage,Passionate In Marketing,neutral,0.4566,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:52:07,TITAN.NS,Titan Company NSE:TITAN Analyst Meet Hudson Bay Dec 2026,Kalkine India,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:07,TITAN.NS,Titan Company (NSE: TITAN): Jewellery and Premium Consumer Demand,Kalkine India,positive,0.4141,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:52:07,TITAN.NS,"Jewellery stocks glitter: Titan, PC Jeweller rally as investors track volatile gold prices",Dailyhunt,positive,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-07 23:52:09,ULTRACEMCO.NS,UltraTech Cement: Cement Demand and Infrastructure Activity,Kalkine India,neutral,0.5644,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 23:52:12,WIPRO.NS,"Indian IT Rally Didn't Stop At NSE. Infosys, Wipro ADRs Jump Up To 4% Amid AI Selloff",NDTV Profit,positive,0.872,AUTO_ACCEPTED,indi-finbert
