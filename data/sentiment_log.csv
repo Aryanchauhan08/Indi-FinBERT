@@ -11498,3 +11498,12 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-04 19:04:37,TECHM.NS,"Tech Mahindra, Coforge to Cyient: HSBC sees 18% to 30% upside in 5 IT stocks",The Financial Express,positive,0.7473,AUTO_ACCEPTED,indi-finbert
 2026-12-04 19:04:37,TECHM.NS,Tech Mahindra plans merger of US subsidiaries to streamline operations,The Financial Express,neutral,0.7411,AUTO_ACCEPTED,indi-finbert
 2026-12-04 19:04:37,TECHM.NS,"RBI MPC 50 bps repo rate hike decision impact on Sensex, Nifty: How Stock Market fared as Guv Sanjay Malhotra announced",Livemint,negative,0.7546,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,RELIANCE.NS,"Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness",moneycontrol,positive,0.9472,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,JSWSTEEL.NS,"Nomura stays bullish on steel stocks despite falling domestic prices, retains ‘Buy’ on Tata Steel, JSW Steel and Jindal Steel",moneycontrol,positive,0.9416,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,TATASTEEL.NS,"Nomura stays bullish on steel stocks despite falling domestic prices, retains ‘Buy’ on Tata Steel, JSW Steel and Jindal Steel",moneycontrol,positive,0.9416,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,ADANIPORTS.NS,Buy Adani Ports; target of Rs 2300: Emkay Global Financial,moneycontrol,positive,0.9011,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,ITC.NS,"Nomura sees stronger second half for hotels, luxury segment to outperform; ITC Hotels remains top pick",moneycontrol,positive,0.9462,AUTO_ACCEPTED,indi-finbert
+2026-12-07 08:07:35,AXISBANK.NS,"RBI's new bond framework could benefit HDFC Bank, Axis Bank, IndusInd Bank, but margin gains limited: Nomura",moneycontrol,neutral,0.638,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 08:07:35,HDFCBANK.NS,"RBI's new bond framework could benefit HDFC Bank, Axis Bank, IndusInd Bank, but margin gains limited: Nomura",moneycontrol,neutral,0.638,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 08:07:35,INDUSINDBK.NS,"RBI's new bond framework could benefit HDFC Bank, Axis Bank, IndusInd Bank, but margin gains limited: Nomura",moneycontrol,neutral,0.638,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-07 08:07:35,CIPLA.NS,"Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?",moneycontrol,neutral,0.9439,AUTO_ACCEPTED,indi-finbert
