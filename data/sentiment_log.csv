@@ -11561,3 +11561,36 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-08 10:57:05,BAJFINANCE.NS,Buy Bajaj Finance; target of Rs 1250: Prabhudas Lilladher,moneycontrol,positive,0.9416,AUTO_ACCEPTED,indi-finbert
 2026-12-08 10:57:05,TECHM.NS,"Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",moneycontrol,positive,0.9444,AUTO_ACCEPTED,indi-finbert
 2026-12-08 10:57:05,WIPRO.NS,"Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?",moneycontrol,neutral,0.944,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:15,ADANIENT.NS,"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum",Adani,neutral,0.7301,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:21,AXISBANK.NS,Axis Bank ESOP Share Allotment December 2026 Explained,Kalkine India,neutral,0.7227,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:28,BPCL.NS,"HPCL, BPCL Shares Rise as Crude Oil Prices Fall 9% in a Month, Easing Fuel Cost Pressures for OMCs",Kotak Neo,positive,0.6688,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:37,DRREDDY.NS,Dr. Reddy's Laboratories ESOP Share Allotment December 2026,Kalkine India,neutral,0.7111,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:37,DRREDDY.NS,"Dr. Reddy's Laboratories (NSE:DRREDDY) Issues 21,110 Shares Under Employee Stock Option Scheme",Kalkine Media,neutral,0.7434,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:38,EICHERMOT.NS,Eicher Motors (NSE:EICHERMOT): Why Did It Appoint Walker Chandiok as New Auditor?,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:40,GRASIM.NS,Grasim Industries (NSE:GRASIM) Sets Up Aditya Birla Insulators Limited,Kalkine India,neutral,0.7339,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:41,HCLTECH.NS,HCL Technologies HCLTECH USD 500 Million Fund Clarification,Kalkine India,neutral,0.737,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:55,INFY.NS,Infosys INFY TITAN Group AI Digital Transformation Deal,Kalkine India,neutral,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:59,KOTAKBANK.NS,Indian equities to track 15-16% earnings growth; banking sector seen as contrarian bet: Kotak Mahindra AMC's Shibani Kurian,ANI News,positive,0.725,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:59,KOTAKBANK.NS,"Large banks may see earnings boost from 75 bps rate cycle, but funding costs remain a risk: Kotak",https://www.indiagazette.com/,positive,0.7047,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:59,KOTAKBANK.NS,Indian Equities Gain Focus in Kotak Mutual Fund’s 2027 Outlook as Earnings Improve and FPIs Return,Prittle Prattle News,positive,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:58:59,LT.NS,Larsen & Toubro (NSE:LT) Green Hydrogen JV With Torrent Power,Kalkine India,neutral,0.6109,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:00,LT.NS,Airlines to shift ops ahead of phased Mumbai Int'l revamp,ch-aviation,neutral,0.7337,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:00,LT.NS,L & T Realty Unveils a New Brand Avatar,Business Standard,neutral,0.4913,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:00,LT.NS,"L’Opéra opens its 15th and 16th outlets at Aerocity, New Delhi",MillenniumPost,neutral,0.7364,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:00,LT.NS,H.G. Infra Emerges as L-1 Bidder for Rs. 1.55 bn Project,Construction World,positive,0.6654,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:00,LT.NS,Abu Dhabi's L'IMAD closes 35% stake in Limagrain's €839M seed arm,Dealroom,negative,0.6599,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:04,M&M.NS,KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’,The Guardian,negative,0.6193,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:04,M&M.NS,Michael Jackson's Thriller jacket sells for $13.3m at auction,BBC,neutral,0.7231,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:04,M&M.NS,Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09),Binance,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:04,M&M.NS,Vivace raises $140M to fund late-stage trials of mesothelioma drug,Endpoints News,positive,0.7439,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:04,M&M.NS,Boston Scientific strikes $750M deal to sell embolization coils to Merit Medical,MassDevice,positive,0.6399,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:11,POWERGRID.NS,Power Grid (NSE:POWERGRID): What Is the Rs 373.86 Crore OPGW Project Approval?,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:11,POWERGRID.NS,NTPC Stock And 2 AI Infrastructure Picks for Data Center Power Demand,Simply Wall St,positive,0.692,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:13,RELIANCE.NS,Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target,Livemint,positive,0.8442,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:14,SBILIFE.NS,SBI Life Insurance (NSE:SBILIFE): What Is the GST Demand Order Received in December 2026?,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:14,SBILIFE.NS,"SBI Life Insurance to appeal against Rs. 39,45,379 tax order from Tamil Nadu authority",Business Upturn,negative,0.6696,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:23,TCS.NS,Tata Consultancy Services (NSE:TCS) Chosen as First Integrator for Mistral's Crash Dynamics AI Model,Kalkine Media,neutral,0.625,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:25,TECHM.NS,"Tech Mahindra, HCL, TCS, Infosys power Sensex higher",The Hans India,positive,0.7346,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:29,UPL.NS,Shivchem Agro Ltd Share Price,Business Today,neutral,0.7395,AUTO_ACCEPTED,indi-finbert
+2026-12-08 21:59:30,UPL.NS,"UPL Calls Off Plan To Merge Indian, Overseas Crop Protection Businesses",NDTV Profit,negative,0.6211,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-08 21:59:30,UPL.NS,"Video | UPL Scraps Plan To Bring India, Global Crop Protection Businesses Together",NDTV Profit,negative,0.6756,AUTO_ACCEPTED,indi-finbert
