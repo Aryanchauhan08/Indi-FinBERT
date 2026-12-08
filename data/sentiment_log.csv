@@ -11556,3 +11556,8 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-07 23:52:07,TITAN.NS,"Jewellery stocks glitter: Titan, PC Jeweller rally as investors track volatile gold prices",Dailyhunt,positive,0.7441,AUTO_ACCEPTED,indi-finbert
 2026-12-07 23:52:09,ULTRACEMCO.NS,UltraTech Cement: Cement Demand and Infrastructure Activity,Kalkine India,neutral,0.5644,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-07 23:52:12,WIPRO.NS,"Indian IT Rally Didn't Stop At NSE. Infosys, Wipro ADRs Jump Up To 4% Amid AI Selloff",NDTV Profit,positive,0.872,AUTO_ACCEPTED,indi-finbert
+2026-12-08 10:57:05,TATASTEEL.NS,"Tata Steel's Rs 16,756 crore open offer for APL Apollo to open on January 15: Key dates, price, other details",moneycontrol,neutral,0.9419,AUTO_ACCEPTED,indi-finbert
+2026-12-08 10:57:05,TECHM.NS,Hold Tech Mahindra; target of Rs 955: Prabhudas Lilladher,moneycontrol,neutral,0.9393,AUTO_ACCEPTED,indi-finbert
+2026-12-08 10:57:05,BAJFINANCE.NS,Buy Bajaj Finance; target of Rs 1250: Prabhudas Lilladher,moneycontrol,positive,0.9416,AUTO_ACCEPTED,indi-finbert
+2026-12-08 10:57:05,TECHM.NS,"Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",moneycontrol,positive,0.9444,AUTO_ACCEPTED,indi-finbert
+2026-12-08 10:57:05,WIPRO.NS,"Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?",moneycontrol,neutral,0.944,AUTO_ACCEPTED,indi-finbert
