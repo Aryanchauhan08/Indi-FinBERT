@@ -11594,3 +11594,19 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-08 21:59:29,UPL.NS,Shivchem Agro Ltd Share Price,Business Today,neutral,0.7395,AUTO_ACCEPTED,indi-finbert
 2026-12-08 21:59:30,UPL.NS,"UPL Calls Off Plan To Merge Indian, Overseas Crop Protection Businesses",NDTV Profit,negative,0.6211,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-08 21:59:30,UPL.NS,"Video | UPL Scraps Plan To Bring India, Global Crop Protection Businesses Together",NDTV Profit,negative,0.6756,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:20:23,ADANIENT.NS,Adani Enterprises: Data centre treasury entity,Kalkine India,neutral,0.738,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:20:26,APOLLOHOSP.NS,"Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,...",Moneycontrol.com,neutral,0.9422,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:20:26,APOLLOHOSP.NS,"Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?",TradingView,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:20:26,APOLLOHOSP.NS,Apollo Hospitals: Paediatric healthcare partnership,Kalkine India,neutral,0.7405,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:20:56,ICICIBANK.NS,ICICI Bank to participate in December 2026 investor meets,Business Upturn,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:05,LT.NS,Usha Air Fryer smart ichef 4.5 L | Satisfactory for the first-time buyer,The Hindu,positive,0.6989,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:05,LT.NS,Canon RF 50mm f/1.2L VCM & RF 85mm f/1.2L VCM are Finally on the Way,Canon Rumors,positive,0.7107,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:05,LT.NS,Hannah Reji Koshy joins Mohanlal-Anoop Sathyan's L 368,The New Indian Express,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:05,LT.NS,"Who is L’Imad, the new title sponsor of Abu Dhabi’s F1 Grand Prix after Etihad?",Gulf News,neutral,0.7439,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:05,LT.NS,Driving the 2026 BMW 740 M Sport (G70 LCI) 3.0L Turbo-Petrol AT,Team-BHP,positive,0.643,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-09 11:21:10,ONGC.NS,ONGC (NSE: ONGC) : the appointment terms,Kalkine India,neutral,0.7462,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:12,POWERGRID.NS,"Power Grid's Rs 31,427 Crore Leh Renewable Energy Transmission Project Explained",Kalkine Media,neutral,0.4653,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-09 11:21:19,TATAMOTORS.NS,Tata Motors Passenger Vehicles Ltd.,Moneycontrol.com,neutral,0.9425,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:24,TCS.NS,TCS NSE:TCS Wins BIS Manakonline AI Platform Deal,Kalkine India,positive,0.7305,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:25,TECHM.NS,"Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",Business Standard,positive,0.8966,AUTO_ACCEPTED,indi-finbert
+2026-12-09 11:21:30,UPL.NS,"UPL Expects No FY27 EPS Dilution From Deal, Flags El Nino Risks For Farm Season",شبكة تواصل الإخبارية,neutral,0.7412,AUTO_ACCEPTED,indi-finbert
