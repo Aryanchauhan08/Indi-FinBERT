@@ -11610,3 +11610,44 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-09 11:21:24,TCS.NS,TCS NSE:TCS Wins BIS Manakonline AI Platform Deal,Kalkine India,positive,0.7305,AUTO_ACCEPTED,indi-finbert
 2026-12-09 11:21:25,TECHM.NS,"Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",Business Standard,positive,0.8966,AUTO_ACCEPTED,indi-finbert
 2026-12-09 11:21:30,UPL.NS,"UPL Expects No FY27 EPS Dilution From Deal, Flags El Nino Risks For Farm Season",شبكة تواصل الإخبارية,neutral,0.7412,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:54:44,ADANIENT.NS,"Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4%",Business Standard,negative,0.892,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:54:45,ADANIENT.NS,"Anant Raj, Adani Shares Show Mixed Outlook After Results",Multibagg AI,neutral,0.5732,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:54:45,ADANIPORTS.NS,"Best Port Stocks in India 2027: Adani Ports, JSW Infra and Pipavav",Univest,neutral,0.5012,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:54:56,BPCL.NS,"Best OMC Stocks in India 2027: Indian Oil, BPCL and HPCL Compared",Univest,neutral,0.7355,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:54:59,BRITANNIA.NS,Britannia Industries (NSE:BRITANNIA) Makes ₹200 Crore Treasury Investment,Kalkine India,neutral,0.5411,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:54:59,BRITANNIA.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:54:59,BRITANNIA.NS,Britannia Industries Treasury Preference Share Investment,Kalkine India,neutral,0.7352,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:02,COALINDIA.NS,Coal India (NSE:COALINDIA): Did It Win a 975 MW Solar and BESS Order?,Kalkine India,positive,0.422,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:02,COALINDIA.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:04,DIVISLAB.NS,"Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More",Univest,neutral,0.7346,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:04,DIVISLAB.NS,"Best Nifty Next 50 Stocks for 2027: HAL, Hindustan Zinc, Divi's, More",Univest,neutral,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:07,EICHERMOT.NS,Best Commercial Vehicle Stocks in India 2027: Tata Motors and More,Univest,neutral,0.6993,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:07,EICHERMOT.NS,"Best Stocks Under 10000 in India 2027: HAL, Eicher, ABB, Apollo, More",Univest,neutral,0.7426,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:11,HDFCBANK.NS,HDFC Bank Postal Ballot 2026: Key Resolutions Explained,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:11,HDFCBANK.NS,HDFC Bank (NSE:HDFCBANK) Seeks Shareholder Approval for Executive and Independent Director Reappointments via Postal Ballot,Kalkine Media,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:11,HDFCBANK.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:13,HDFCLIFE.NS,"Best HDFC Group Stocks for 2027: HDFC Bank, HDFC Life and HDFC AMC",Univest,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:17,HINDUNILVR.NS,Hindustan Unilever (NSE:HINDUNILVR): Has the Re-lodgement Window for Physical Shares Been Reopened?,Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:17,HINDUNILVR.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:19,ICICIBANK.NS,"Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More",Univest,neutral,0.7346,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:28,LT.NS,Une cérémonie marque la fin de l'édition 2026 de deux programmes de placement de l'OMC,World Trade Organization,neutral,0.7423,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:28,LT.NS,Inside L’Oréal Professionnel x Papa Don’t Preach’s Exclusive Launch!,Brut,negative,0.4104,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:28,LT.NS,India Int'l Depository: Hold Foreign Securities in Demat,Rediff MoneyWiz,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:28,LT.NS,RFI: L’ONG The Sentry dévoile les dessous du business nord-coréen en RDC,thesentry.org,neutral,0.724,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:31,M&M.NS,"Best Car Stocks in India 2027: Maruti Suzuki, M&M and Hyundai",Univest,neutral,0.7286,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:31,M&M.NS,Diana's iconic 'revenge dress' sells for $5.8m at New York auction,BBC,neutral,0.4597,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:31,M&M.NS,Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia,The Guardian,neutral,0.3481,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:31,M&M.NS,Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses,TechCrunch,positive,0.6363,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:31,M&M.NS,BMW 740 M Sport Review: Seven-star luxury,Autocar India,positive,0.3139,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:31,M&M.NS,Princess Diana's 'revenge dress' sells for $5.8m at New York auction - follow live,BBC,neutral,0.7173,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:34,NESTLEIND.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:35,NTPC.NS,NTPC Green Energy MoU with TGREDCO for 9 GW RE Projects,Kalkine India,positive,0.6648,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:35,NTPC.NS,"Best Hydro Power Stocks in India 2027: NHPC, SJVN, NTPC and More",Univest,neutral,0.644,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:38,POWERGRID.NS,"Power Grid (NSE:POWERGRID): What Is the Rs 31,427 Crore Leh RE Transmission Scheme?",Kalkine India,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:38,POWERGRID.NS,"Best Stocks Under 300 in India 2027: ONGC, Power Grid, Bank of Baroda",Univest,neutral,0.7393,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:41,RELIANCE.NS,Reliance Industries Shares: Why Brokerages Stay Bullish on RIL,Univest,positive,0.7464,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:51,TCS.NS,"Best Stocks for Beginners in India 2027: HDFC Bank, TCS, HUL and More",Univest,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:54,TITAN.NS,"Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More",Univest,neutral,0.7346,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:55,ULTRACEMCO.NS,UltraTech Cement faces GST demand order totalling Rs. 14.95 crore,Business Upturn,negative,0.5671,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 00:55:58,WIPRO.NS,Wipro NSE:WIPRO Receives Unsolicited ESG Rating of 82,Kalkine India,positive,0.6869,AUTO_ACCEPTED,indi-finbert
+2026-12-10 00:55:59,WIPRO.NS,"Indian shares rise on peace deal hopes; Wipro, HDFC Life cap gains",bfsi.economictimes.indiatimes.com,positive,0.7477,AUTO_ACCEPTED,indi-finbert
