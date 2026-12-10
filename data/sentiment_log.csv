@@ -11651,3 +11651,34 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-10 00:55:55,ULTRACEMCO.NS,UltraTech Cement faces GST demand order totalling Rs. 14.95 crore,Business Upturn,negative,0.5671,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-10 00:55:58,WIPRO.NS,Wipro NSE:WIPRO Receives Unsolicited ESG Rating of 82,Kalkine India,positive,0.6869,AUTO_ACCEPTED,indi-finbert
 2026-12-10 00:55:59,WIPRO.NS,"Indian shares rise on peace deal hopes; Wipro, HDFC Life cap gains",bfsi.economictimes.indiatimes.com,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:28:45,MARUTI.NS,"Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal",moneycontrol,positive,0.9398,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:28:46,INDUSINDBK.NS,IndusInd Bank probe: SAT rejects Arun Khurana’s demand for 1.7 TB email dump from SEBI,moneycontrol,negative,0.9357,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:28:46,ADANIENT.NS,Adani Enterprises public NCD issue explained,Kalkine India,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:28:46,ADANIENT.NS,"Adani Enterprises approves early closure of ₹1,000 crore debenture issue",Business Upturn,neutral,0.6433,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:28:49,APOLLOHOSP.NS,Apollo Hospitals Expands Paediatric Telemedicine,Kalkine India,positive,0.7131,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:02,BHARTIARTL.NS,"NSE market capitalisation crosses Rs 6 lakh crore, shares surge over 40% in two months",Dailyhunt,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:05,COALINDIA.NS,Encube Ethicals shares list at 44% premium on NSE; here's how much investors made per lot,Upstox,positive,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:12,GRASIM.NS,Grasim to Astral: Morgan Stanley’s top materials picks with 10% to 38% upside potential,The Financial Express,positive,0.7316,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:16,HDFCLIFE.NS,HDFCLIFE Share Price Today - HDFC Life Insurance on NSE/BSE,scanx.trade,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:19,HINDALCO.NS,Hindalco HINDALCO Novelis $290.8M Bond Financing Deal,Kalkine India,neutral,0.6573,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:21,HINDUNILVR.NS,Kwality Wall's India (NSE:KWIL) MD & CEO Unveil Strategic Insights at Maiden AGM,Kalkine Media,neutral,0.7416,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:27,INDUSINDBK.NS,"Bank earnings to remain healthy in FY28, but growth to moderate",bfsi.economictimes.indiatimes.com,neutral,0.7009,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:34,LT.NS,L’Oréal Paris launches women entrepreneurship initiative with Alia Bhatt,ET BrandEquity,neutral,0.6778,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:34,LT.NS,L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs,afaqs!,neutral,0.6376,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:29:34,LT.NS,L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs,Adgully,neutral,0.7056,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:34,LT.NS,L’Oréal Paris Introduces 'Women For Worth' Initiative With Alia Bhatt To Support Women Entrepreneurs,bwdisrupt,neutral,0.5547,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:29:34,LT.NS,Kärcher India showcases heavy-duty ind’l cleaning portfolio at IMME ’26,Construction Week India,positive,0.5239,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:29:37,M&M.NS,Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million,AP News,neutral,0.7143,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:37,M&M.NS,"Diana’s ‘revenge dress’ sells at New York City auction for a record $5.8m | Diana, Princess of Wales",The Guardian,neutral,0.4829,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:29:37,M&M.NS,Watch the moment Diana's iconic 'revenge dress' sells for $5.8m,BBC,neutral,0.6726,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:40,NESTLEIND.NS,Nestlé India NESTLEIND Goldman Sachs Forum 2026 Update,Kalkine India,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:40,NESTLEIND.NS,Nestle India participates in Goldman Sachs India Consumer Forum 2026,Business Upturn,neutral,0.7413,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:43,ONGC.NS,Oil & Natural Gas Corporation establishes new subsidiary in Netherlands,Business Upturn,neutral,0.7423,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:44,ONGC.NS,"Indian Oil Corporation Limited (IOC.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:45,POWERGRID.NS,Power Grid Leh Renewable Transmission Project Explained,Kalkine India,neutral,0.6015,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-10 14:29:45,POWERGRID.NS,Power Grid shares: Citi keeps Buy with ₹335 target after the Leh transmission award,Business Upturn,positive,0.7431,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:47,RELIANCE.NS,"NSE market capitalisation crosses Rs 6 lakh crore, shares surge over 40% in two months",bfsi.economictimes.indiatimes.com,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:49,SBILIFE.NS,HDFCLIFE Share Price Today - HDFC Life Insurance on NSE/BSE,scanx.trade,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:55,TATASTEEL.NS,Tata Steel APL Apollo Open Offer Timetable,Kalkine India,neutral,0.7394,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:29:59,TCS.NS,"NSE market capitalisation crosses Rs 6 lakh crore, shares surge over 40% in two months",bfsi.economictimes.indiatimes.com,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-10 14:30:01,TECHM.NS,Tech Mahindra Shifts Enterprise AI Towards Deployment,Kalkine India,neutral,0.5231,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
