@@ -11707,3 +11707,27 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-11 03:26:09,POWERGRID.NS,"Power Grid Gets Rs 31,427 Cr ISTS Scheme for 7.5 GW Leh RE",Kalkine India,positive,0.7361,AUTO_ACCEPTED,indi-finbert
 2026-12-11 03:26:23,TECHM.NS,HCLTech and Tech Mahindra: Dollar Offsets Fed Rate Concern,Kalkine India,positive,0.3832,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-11 03:26:26,ULTRACEMCO.NS,Top 17 Cement Stocks To Buy In India December 2026,Samco,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,INFY.NS,"Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed weigh",moneycontrol,negative,0.9352,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,TCS.NS,"Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed weigh",moneycontrol,negative,0.9352,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,BPCL.NS,"Brent slips below $88 per barrel: BPCL, Apollo Tyres, other crude-sensitive shares rise up to 4%",moneycontrol,negative,0.7015,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,ADANIENT.NS,"Adani Enterprises NCD issue draws Rs 1,686 crore bids on day 2, retail demand crosses Rs 1,000 crore",moneycontrol,positive,0.897,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,HDFCBANK.NS,"Bank Nifty rallies 1% to trade above 64,500; Axis, HDFC Bank lead gains: What lies ahead?",moneycontrol,positive,0.9462,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:13,WIPRO.NS,"Deal, Dosti and Disgorgement: Rs 2.62-crore price of an old friendship, SAT upholds SEBI insider trading order against former Wipro executive",moneycontrol,negative,0.8972,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:26,BPCL.NS,BPCL Vantage 2026 Investors Day: What Analysts Need to Know,Kalkine India,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:32,COALINDIA.NS,Bharat Coking Coal NSE:BHARATCOAL GM Quality Control Change,Kalkine India,neutral,0.4135,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-11 15:05:55,KOTAKBANK.NS,"Kotak Mahindra Bank Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 11 December 2026",ET Now,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:58,LT.NS,5 money lessons from Peter L. Bernstein’s bestseller Against the Gods: How to take risks mathematically,Livemint,neutral,0.8228,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:58,LT.NS,"Fifty years later, L’INNOCENTE remains a visual triumph meticulously restored for the big screen",Moviejawn,positive,0.6503,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:58,LT.NS,GTA 6’s Manni L. Perez wins Best Performance at The Game Awards,Culted,neutral,0.6509,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:05:58,LT.NS,Computational Analysis Of Mixing Performance And Hydrodynamic Stress In A 30000 L Bioreactor,Bioprocess Online,neutral,0.7428,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:01,M&M.NS,Ex-special forces founders raise $24.5M to bring military tactics to disasters,TechCrunch,neutral,0.7298,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:01,M&M.NS,ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud,Fox News,negative,0.4794,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-11 15:06:01,M&M.NS,Keralam CPI(M) expels Kasaragod district committee member for alleged anti-party activities,The Hindu,neutral,0.4338,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-11 15:06:01,M&M.NS,AC Immune offloads anti-inflammatory NLRP3 pipeline to Kiniksa in $818M deal,Fierce Biotech,positive,0.634,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-11 15:06:01,MARUTI.NS,Maruti Suzuki ESG Score Upgraded to 77.6 for FY26,Kalkine India,positive,0.7412,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:01,MARUTI.NS,Maruti Suzuki India to appear before tribunal regarding competition commission issue,Business Upturn,neutral,0.7314,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:07,RELIANCE.NS,Reliance Industries RELIANCE KG D6 Gas Migration Settlement,Kalkine India,neutral,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:08,RELIANCE.NS,Reliance Industries quarterly results show 32 per cent profit growth as O2C and Jio lead,Dalal Street Investment Journal,positive,0.7465,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:20,TITAN.NS,Titan Company NCD Issue Rs 2500 Crore NSE:TITAN Dec 2026,Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-11 15:06:20,TITAN.NS,Titan Company redeems commercial paper worth ₹2000 crore,Business Upturn,neutral,0.4277,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-11 15:06:24,WIPRO.NS,Wipro Expands Designit as Global Marketing Business,Kalkine India,positive,0.6907,AUTO_ACCEPTED,indi-finbert
