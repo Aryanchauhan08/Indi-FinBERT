@@ -11731,3 +11731,20 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-11 15:06:20,TITAN.NS,Titan Company NCD Issue Rs 2500 Crore NSE:TITAN Dec 2026,Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
 2026-12-11 15:06:20,TITAN.NS,Titan Company redeems commercial paper worth ₹2000 crore,Business Upturn,neutral,0.4277,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-11 15:06:24,WIPRO.NS,Wipro Expands Designit as Global Marketing Business,Kalkine India,positive,0.6907,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:22:50,ADANIENT.NS,"Adani Enterprises Limited (ADANIENT.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:30,INDUSINDBK.NS,NSE Faces Potential Karvy Compensation Exposure Despite Stay,Multibagg AI,negative,0.6523,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:31,INDUSINDBK.NS,"Bank of India vs IndusInd Bank Share: P/E, P/B, ROE and Q2 FY27",Univest,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:31,INFY.NS,"TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore",Kotak Neo,positive,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:33,JSWSTEEL.NS,JSW Steel (NSE:JSWSTEEL): Why Are Institutional Investors Meeting the Company on 17 December 2026?,Kalkine India,neutral,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:35,KOTAKBANK.NS,"Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December",Kotak Neo,positive,0.7461,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:37,LT.NS,Suki Mellow Takes Aim At GTA 6 Actress Manni L. Perez After Game Awards 2026 Win,NDTV Sports,neutral,0.7049,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:37,LT.NS,Shriram Properties Appoints L. Adimoolam As Independent Director,BW People,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:41,M&M.NS,‘Zero A.D.: The Birth Of Christ’ Has More Blessings Than ‘Reaping’ At B.O. With $13M+ No. 1 Opening – Update,Deadline,positive,0.7323,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:41,M&M.NS,M. Murali of Sri Krishna Sweets honoured with Bharathi Award 2026,The Hindu,neutral,0.5397,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-12 03:23:41,M&M.NS,SpaceX-inspired heat pump startup raises $320M to cool data centers,TechCrunch,positive,0.7001,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:41,M&M.NS,"Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",The Guardian,negative,0.7221,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:23:41,M&M.NS,US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects,Al Jazeera,negative,0.5723,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-12 03:23:45,NTPC.NS,NTPC Green Energy NTPCGREEN: 6.3 MW Wind Capacity Goes Live,Kalkine India,positive,0.6041,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-12 03:24:01,TCS.NS,"TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore",Kotak Neo,positive,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:24:03,TECHM.NS,"Tech Mahindra ESOP Trust Transfers 2,454 Shares Under PSP 2025",Kalkine India,neutral,0.7384,AUTO_ACCEPTED,indi-finbert
+2026-12-12 03:24:09,WIPRO.NS,Wipro grants over 66 lakh Restricted Stock Units to employees,Business Upturn,neutral,0.731,AUTO_ACCEPTED,indi-finbert
