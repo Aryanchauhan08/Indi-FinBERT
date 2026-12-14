@@ -11748,3 +11748,24 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-12 03:24:01,TCS.NS,"TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore",Kotak Neo,positive,0.7408,AUTO_ACCEPTED,indi-finbert
 2026-12-12 03:24:03,TECHM.NS,"Tech Mahindra ESOP Trust Transfers 2,454 Shares Under PSP 2025",Kalkine India,neutral,0.7384,AUTO_ACCEPTED,indi-finbert
 2026-12-12 03:24:09,WIPRO.NS,Wipro grants over 66 lakh Restricted Stock Units to employees,Business Upturn,neutral,0.731,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:10,HEROMOTOCO.NS,"Hero MotoCorp shares fall over 4% as govt proposes mandatory ABS, two helmets with every two-wheeler",moneycontrol,negative,0.9441,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:10,SUNPHARMA.NS,"Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy gains",moneycontrol,positive,0.9473,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:12,ADANIENT.NS,"Stock Picks Today: Hero MotoCorp, Paytm, Sun Pharma, Power Grid And More On Brokerages' Radar",NDTV Profit,neutral,0.8585,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:29,COALINDIA.NS,Coal India NSE:COALINDIA Chinakuri Mine Rescue Operations,Kalkine India,neutral,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:32,DRREDDY.NS,Dr. Reddy's Laboratories (NSE:DRREDDY): What Is the GST Demand Order Received in December 2026?,Kalkine India,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:35,GRASIM.NS,Consistent gainers: 9 Nifty stocks that have risen every year since 2022,Business Standard,positive,0.719,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:41,HEROMOTOCO.NS,"Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",Business Standard,negative,0.8944,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:45,ICICIBANK.NS,"ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",Moneycontrol.com,neutral,0.94,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:48,INDUSINDBK.NS,IndusInd Bank Trading Window Closure Q3 FY27,Kalkine India,neutral,0.7411,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:55,LT.NS,ChessBase in Geneva - A new world champion during L'Escalade (5),ChessBase,neutral,0.7395,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:55,LT.NS,The rhizospheric and endophytic fungal community of maize ( Zea mays L.) when weeds were controlled with glyphosate or paraquat,Nature,neutral,0.4831,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-14 14:03:55,LT.NS,L’arrivo del presidente Stirpe e del Dg Doronzo a Fiumicino per l’Assemblea Elettiva Figc,Howl.Link,neutral,0.6764,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:55,LT.NS,Meghalaya delegation assess preparations for Nat’l Games,The Shillong Times,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:58,M&M.NS,Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online,The Guardian,negative,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:58,M&M.NS,‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1,The Hollywood Reporter,positive,0.7097,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:58,M&M.NS,NYC Diamond District jeweler raided after father-son trio smuggle $120M of gold into US: feds,New York Post,negative,0.7015,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:58,M&M.NS,Constl Raises $60M from 360 ONE Asset for AI-Ready Network,Rediff MoneyWiz,positive,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:03:58,M&M.NS,Chennai's average groundwater level improved by 1.31m between September and November amid northeast mons,The Times of India,positive,0.4537,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-14 14:04:11,SUNPHARMA.NS,Sun Pharma shares jump 4% to 3-month high as firm completes $12-billion Organon acquisition. Strong earnin,The Economic Times,positive,0.8976,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:04:12,TATAMOTORS.NS,"TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",Moneycontrol.com,neutral,0.94,AUTO_ACCEPTED,indi-finbert
+2026-12-14 14:04:23,WIPRO.NS,Wipro NSE:WIPRO Incorporates Step-Down Subsidiary in Hungary,Kalkine India,neutral,0.7402,AUTO_ACCEPTED,indi-finbert
