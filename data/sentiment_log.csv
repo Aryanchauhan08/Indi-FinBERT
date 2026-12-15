@@ -11769,3 +11769,32 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-14 14:04:11,SUNPHARMA.NS,Sun Pharma shares jump 4% to 3-month high as firm completes $12-billion Organon acquisition. Strong earnin,The Economic Times,positive,0.8976,AUTO_ACCEPTED,indi-finbert
 2026-12-14 14:04:12,TATAMOTORS.NS,"TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",Moneycontrol.com,neutral,0.94,AUTO_ACCEPTED,indi-finbert
 2026-12-14 14:04:23,WIPRO.NS,Wipro NSE:WIPRO Incorporates Step-Down Subsidiary in Hungary,Kalkine India,neutral,0.7402,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:39:53,ULTRACEMCO.NS,UltraTech Cement shares gain as Jefferies sees up to 18% upside on expansion plan; check price target,moneycontrol,positive,0.9475,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:39:53,HEROMOTOCO.NS,"New two-wheeler safety norms may drive 6-7% price hikes; Hero MotoCorp faces biggest risk, say analysts",moneycontrol,positive,0.8963,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:39:54,ADANIENT.NS,"Adani Group stocks today, December 15: Ambuja Cements falls 1.48%, Adani Total Gas down 0.65%; Adani Enterprises gains",Business Upturn,negative,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:39:57,APOLLOHOSP.NS,Apollo Hospitals Acquires 3.25 Acres in Coimbatore for ₹172.25 Crore to Build a Proposed 500-Bed Hospital,Kotak Neo,positive,0.7395,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:39:57,APOLLOHOSP.NS,Apollo Hospitals Coimbatore Land Acquisition Rs 72.25 Crore,Kalkine India,neutral,0.7076,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:10,BRITANNIA.NS,"Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates",NDTV Profit,neutral,0.8737,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:12,COALINDIA.NS,Rescuers race to reach at least 50 miners after blast at mine in eastern India,Mining.com,negative,0.3856,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:12,COALINDIA.NS,Coal India Updates on Rescue Operations at Chinakuri No. 3 Colliery,Kalkine India,neutral,0.7366,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:20,HDFCBANK.NS,HDFC Bank ESOS RSU Grant December 2026 | NSE:HDFCBANK,Kalkine India,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:26,HINDALCO.NS,"JSW Steel, Tata Steel, Hindalco: Which metal stocks does Macquarie favour?",The Financial Express,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:29,ITC.NS,ITC (NSE:ITC): Did Its Subsidiary Acquire 11% Stake in Happiest Minds?,Kalkine India,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:31,INDUSINDBK.NS,IndusInd Bank INDUSINDBK Investor Presentation December 2026,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:31,INDUSINDBK.NS,IndusInd Bank announces schedule for investor meeting in Mumbai,Business Upturn,neutral,0.7407,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:35,KOTAKBANK.NS,Kotak Mahindra Bank KOTAKBANK Cloud Security Incident Dec 2026,Kalkine India,neutral,0.6381,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:36,LT.NS,Larsen & Toubro (NSE:LT) NVIDIA Investment in LTN Compute AI Unit,Kalkine India,neutral,0.419,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:37,LT.NS,"An impromptu buy, Maruti Alto 1.1L: Getting it back in good shape",Team-BHP,positive,0.7426,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:37,LT.NS,MEHTA HITECH INDUSTRIES L Share Price,Upstox,neutral,0.7377,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:37,LT.NS,Over 11.89L graduates enrol for Telangana MLC elections,The New Indian Express,neutral,0.7427,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:37,LT.NS,Optimizing anti-virulence metabolites in sweet basil ( Ocimum basilicum L.): tissue culture and integrative metabolomics,Nature,neutral,0.5605,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:37,LT.NS,Maharashtra Warns CBSE Schools Of Rs 1 L Fine For Marathi Non-Compliance,BW Education,negative,0.7284,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:40,M&M.NS,"Auto sector stocks today, December 15: Ola Electric falls 1.39%, SML Mahindra down 1.31%, Force Motors declines 1.17%",Business Upturn,negative,0.7402,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:40,M&M.NS,Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB,The Guardian,negative,0.5329,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:40,M&M.NS,Rangers post £14.7m loss despite £10.9m profit on player sales,BBC,negative,0.7117,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:40,M&M.NS,Kara raises $8.2M to cool AI chips with lab-grown diamonds,TechCrunch,positive,0.7171,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:40,M&M.NS,Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan Super League,ABC News & Headlines – Australian Broadcasting Corporation,positive,0.4334,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:40,M&M.NS,Britoil swoops for Seacor Marine in $502m takeover,Splash247,neutral,0.5744,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 07:40:52,SBIN.NS,SBIN Share Price Today - State Bank of India on NSE/BSE,scanx.trade,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:40:54,SUNPHARMA.NS,3 Indian Pharma Stocks Tied To US Trade Deal Upside,Simply Wall St,neutral,0.7358,AUTO_ACCEPTED,indi-finbert
+2026-12-15 07:41:01,TECHM.NS,Tech Mahindra share price hits 52-week high of ₹978.90 on NSE,BusinessLine,positive,0.746,AUTO_ACCEPTED,indi-finbert
