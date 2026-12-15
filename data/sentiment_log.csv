@@ -11798,3 +11798,40 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-15 07:40:52,SBIN.NS,SBIN Share Price Today - State Bank of India on NSE/BSE,scanx.trade,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
 2026-12-15 07:40:54,SUNPHARMA.NS,3 Indian Pharma Stocks Tied To US Trade Deal Upside,Simply Wall St,neutral,0.7358,AUTO_ACCEPTED,indi-finbert
 2026-12-15 07:41:01,TECHM.NS,Tech Mahindra share price hits 52-week high of ₹978.90 on NSE,BusinessLine,positive,0.746,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:02,ADANIENT.NS,Shares of three companies and debentures of Adani Enterprises to be listed on NSE on December 16,Traders Union,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:05,APOLLOHOSP.NS,"Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",Business Standard,positive,0.8812,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:05,APOLLOHOSP.NS,Apollo Hospitals Coimbatore Hospital Expansion Explained,Kalkine India,neutral,0.6388,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:33:05,APOLLOHOSP.NS,Apollo Hospitals: Coimbatore Land Acquisition and Hospital Plans,Kalkine India,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:05,APOLLOHOSP.NS,Apollo Micro Systems lists 1.4 crore shares at ₹114 following warrant conversion,scanx.trade,neutral,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:08,AXISBANK.NS,Axis Bank (NSE:AXISBANK): How Did the December 2026 ESOP Allotment Change Its Share Capital?,Kalkine India,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:26,GRASIM.NS,"Mehta Hitech Industries shares list at 12.5% premium on NSE, BSE; here's how much investors made per lot",Upstox,positive,0.7347,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:26,GRASIM.NS,Grasim Industries NSE:GRASIM Invests Fresh Capital in ABRen,Kalkine India,positive,0.7386,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:26,GRASIM.NS,Grasim Industries set to invest over ₹599 crore in Aditya Birla Renewables,Business Upturn,positive,0.6574,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:27,GRASIM.NS,"Grasim chemicals revenue rises to Rs 5,399 crore in H1FY27",Multibagg AI,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:27,HCLTECH.NS,HCL Technologies HCLTECH B.Tech BITS Pilani TechBee Program,Kalkine India,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:29,HDFCBANK.NS,"HDFC Bank Limited (NSE:HDFCBANK) Grants 1,24,040 Options and 3,040 RSUs",Kalkine India,neutral,0.7126,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:38,ITC.NS,ITC Limited (NSE:ITC) Subsidiary ITC Infotech Acquires 11% Stake Under Share Purchase Agreement,Kalkine India,positive,0.3745,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:33:44,KOTAKBANK.NS,Kotak Mahindra Bank (NSE: KOTAKBANK) Restores Digital Services After Cloud Alert,Kalkine India,positive,0.6362,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:33:46,LT.NS,"L’ÉCOLE, School of Jewelry Arts, supported by Van Cleef & Arpels announces the second edition of L’ÉCOLE Festival",Richemont,neutral,0.719,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:46,LT.NS,H.G. Infra Wins L-1 Bid for ₹747 Crore Rajasthan Power Transmission Project With 36-Month Execution Period,Kotak Neo,positive,0.7434,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:46,LT.NS,"L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say",Reuters,positive,0.9058,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:46,LT.NS,Les Membres examinent la réforme de l'OMC et les négociations en cours à la dernière réunion du Conseil général de l'année,World Trade Organization,neutral,0.7418,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:49,M&M.NS,"CPI(M) risks losing its mass base by refusing to admit mistakes, says V. Kunhikrishnan",The Hindu,negative,0.7282,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:49,M&M.NS,Freebuff raises $15M as it bets ads can pay for free AI tools,TechCrunch,positive,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:49,M&M.NS,TV Anchor Surprisingly Singled Out in Warren Buffett’s Will Says She Won’t Take Anything from His $20M Trust,People.com,neutral,0.7119,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:49,M&M.NS,Warren Buffett leaves $25M for this Seattle nonprofit,The Seattle Times,neutral,0.7421,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:50,MARUTI.NS,Maruti Suzuki MARUTI Price Hike January 2027 Explained,Kalkine India,neutral,0.7113,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:50,MARUTI.NS,"Lalbaba Engineering IPO allotment: How to check status online on NSE, BSE, MUFG Intime India; listing date, time revealed",Upstox,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:50,MARUTI.NS,"Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto ₹30,000 in January 2027",Kotak Neo,neutral,0.7384,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:52,NESTLEIND.NS,Nestlé India NESTLEIND SEBI Demat Physical Shares Notice Dec 2026,Kalkine India,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:33:55,ONGC.NS,Deep Industries (NSE:DEEPINDS): Did It Win a Rs 208 Crore ONGC Contract?,Kalkine India,neutral,0.6121,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:33:57,POWERGRID.NS,Power Grid Corporation of India Limited acquires Pune West SPV,Multibagg AI,neutral,0.3806,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:33:59,SBILIFE.NS,SBI Life Insurance GST Demand Order FY23 | NSE:SBILIFE,Kalkine India,neutral,0.7427,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:03,SUNPHARMA.NS,Sun Pharma BBB+ S&P Rating After Organon Acquisition,Kalkine India,positive,0.7059,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:03,SUNPHARMA.NS,Sun Pharma Secures BBB+ Stable Rating from S&P Post $11.5B Organon Acquisition,Kalkine Media,positive,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:11,TECHM.NS,"Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",Business Standard,positive,0.8812,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:11,TECHM.NS,Tech Mahindra shares hit 52-week high as stock extends rally,BusinessLine,positive,0.7473,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:12,TITAN.NS,Titan Company (NSE:TITAN): What Is the Analyst Meeting Scheduled for December 2026?,Kalkine India,neutral,0.7461,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:14,ULTRACEMCO.NS,"UltraTech Cement Shares in Focus: ₹13,779 Crore Expansion Targets 23% IRR, Can Margins Improve?",NiftyTrader,positive,0.704,AUTO_ACCEPTED,indi-finbert
+2026-12-15 19:34:14,ULTRACEMCO.NS,"SENSEX off day's low, NIFTY trades flat; Yatra, Ixigo, UltraTech Cement, L&T among buzzing stocks",Dailyhunt,neutral,0.382,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-15 19:34:15,ULTRACEMCO.NS,"UltraTech Cement Q2FY27 Results: Net profit up 41% YoY to ₹1,501 crore",scanx.trade,positive,0.7482,AUTO_ACCEPTED,indi-finbert
