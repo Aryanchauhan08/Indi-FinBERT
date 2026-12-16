@@ -11835,3 +11835,19 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-15 19:34:14,ULTRACEMCO.NS,"UltraTech Cement Shares in Focus: ₹13,779 Crore Expansion Targets 23% IRR, Can Margins Improve?",NiftyTrader,positive,0.704,AUTO_ACCEPTED,indi-finbert
 2026-12-15 19:34:14,ULTRACEMCO.NS,"SENSEX off day's low, NIFTY trades flat; Yatra, Ixigo, UltraTech Cement, L&T among buzzing stocks",Dailyhunt,neutral,0.382,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-15 19:34:15,ULTRACEMCO.NS,"UltraTech Cement Q2FY27 Results: Net profit up 41% YoY to ₹1,501 crore",scanx.trade,positive,0.7482,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,INDUSINDBK.NS,"IndusInd Bank targets 1.5%+ RoA by FY30, eyes capital raise in 6-12 months; Nomura retains 'Buy'",moneycontrol,positive,0.9207,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,TCS.NS,"TCS eyes cybersecurity opportunity as AI accelerates threats, Nomura retains 'Buy' with Rs 2,900 target price",moneycontrol,positive,0.8893,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,ASIANPAINT.NS,"Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?",moneycontrol,neutral,0.944,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,HDFCLIFE.NS,"Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?",moneycontrol,neutral,0.944,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,TECHM.NS,"Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?",moneycontrol,neutral,0.944,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:26,HEROMOTOCO.NS,"Two-wheeler prices may rise 6-7% under fresh ABS mandate, Hero MotoCorp most exposed: Nomura",moneycontrol,positive,0.8901,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:46:55,GRASIM.NS,"Stock market holiday in December 2026: NSE, BSE to remain closed on THIS day; check MCX holiday schedule",Upstox,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:16,LT.NS,Larsen & Toubro (NSE:LT): Has the Sale of Its Hyderabad Metro Stake Been Completed?,Kalkine India,neutral,0.742,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:21,M&M.NS,Three former Sequoia investors raise $335M to make 20 bets on Indian founders,TechCrunch,neutral,0.7276,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:21,M&M.NS,Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found,BBC,negative,0.4865,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 04:47:21,M&M.NS,Remain Takes M. Night Shyamalan Back To His Sixth Sense Days: ‘You’d Think I Made It In That Era’,Empire,positive,0.7043,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:21,M&M.NS,"Erasca licenses PRMT5 drug from China, raises $400M",Endpoints News,positive,0.7426,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:25,NESTLEIND.NS,"Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",NDTV Profit,neutral,0.8727,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:29,POWERGRID.NS,Power Grid Corporation (NSE:POWERGRID): What Does the Pune West Transmission Acquisition Mean?,Kalkine India,neutral,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:42,TATACONSUM.NS,"Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",NDTV Profit,neutral,0.8727,AUTO_ACCEPTED,indi-finbert
+2026-12-16 04:47:50,UPL.NS,InvestingPro’s Fair Value spotted UPL’s 96% surge 20 months early By Investing.com,Investing.com India,positive,0.7706,AUTO_ACCEPTED,indi-finbert
