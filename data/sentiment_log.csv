@@ -11879,3 +11879,32 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-16 11:46:49,SBILIFE.NS,SBI Life Insurance faces Rs. 33.83 crore tax demand for FY 2022-23,Business Upturn,neutral,0.5327,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-16 11:46:59,TCS.NS,"SRIT India Ltd Share Price Today,, SRIT Share Price NSE, BSE",Business Today,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
 2026-12-16 11:47:03,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): Why Did It Incorporate a New Subsidiary?,Kalkine India,neutral,0.7427,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:50,ASIANPAINT.NS,ASIANPAINT Share Price Today - Asian Paints on NSE/BSE,scanx.trade,neutral,0.7418,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:51,ASIANPAINT.NS,Why Asian Paints Lost Its Moat,HDFC Sky,negative,0.7114,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:55,BAJFINANCE.NS,"Bajaj Finance NCD Allotment Rs 1,823.84 Crore December 2026",Kalkine India,neutral,0.7133,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:55,BAJFINANCE.NS,"Bajaj Finance (NSE:BAJFINANCE) Allocates Rs 1,823.84 Crore in Secured NCDs: Key Details and Investor Impact",Kalkine Media,neutral,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:57,BAJAJFINSV.NS,"Bajaj Finance NCD Allotment Rs 1,823.84 Crore December 2026",Kalkine India,neutral,0.7133,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:56:58,BPCL.NS,BPCL Investor Presentation Dec 2026: Key Updates,Kalkine India,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:00,BHARTIARTL.NS,"Bharti Airtel completes conversion of 190,510 equity shares to fully paid-up status",Business Upturn,positive,0.539,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 19:57:06,DIVISLAB.NS,Divi’s Laboratories Shares and Pharma Sector Momentum,Kalkine India,positive,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:09,EICHERMOT.NS,Eicher Motors Shares and Two-Wheeler Trends,Kalkine India,positive,0.5726,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 19:57:18,HINDALCO.NS,Hindalco Rio Tinto MoU: Joint Venture for Mahan Smelting Capacity,Kalkine India,neutral,0.5819,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 19:57:27,JSWSTEEL.NS,JSW Steel JSWSTEEL Record Date Dec 29 PSL Amalgamation,Kalkine India,neutral,0.7329,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:28,KOTAKBANK.NS,Kotak Mahindra Bank KOTAKBANK Postal Ballot Results Dec 2026,Kalkine India,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:30,LT.NS,"Larsen & Toubro Limited (LT.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:31,LT.NS,"L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",Bloomberg.com,positive,0.6597,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:31,LT.NS,"Fulfilling founder's wishes, Armani agrees to sell stakes to L'Oreal and EssilorLuxottica",The Economic Times,positive,0.5143,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 19:57:31,LT.NS,"Giorgio Armani Sells 15% Stake to L’Oreal, EssilorLuxottica, Heirs Following Designer’s Death Last Year",WSJ,negative,0.6951,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:31,LT.NS,L'Oréal buys into medical aesthetics with clinic and injectables stakes,Dealroom,positive,0.6938,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:34,M&M.NS,They built a $200m migrant bail empire - now they face disturbing allegations of abuse,BBC,negative,0.4985,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 19:57:34,M&M.NS,Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll,CNN,neutral,0.6836,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:34,M&M.NS,"$200M in stolen Nvidia chips recovered in California, police say - ABC News","ABC News - Breaking News, Latest News and Videos",negative,0.679,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:34,M&M.NS,US police recover $200m worth of Nvidia chips after chasing stolen lorry,Sky News,negative,0.6868,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:34,MARUTI.NS,Maruti Suzuki India (NSE:MARUTI) Announces January 2027 Price Increase on Select Models,Kalkine India,positive,0.7188,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:34,MARUTI.NS,Maruti Suzuki January Price Changes and Costs,Kalkine India,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:36,NESTLEIND.NS,"Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday",The Economic Times,positive,0.7581,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:39,ONGC.NS,ONGC dividend yield and oil price outlook,Kalkine India,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:40,POWERGRID.NS,"Power Grid Corporation of India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",Kotak Neo,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:40,POWERGRID.NS,PFC Transfers Pune West Subsidiary to Power Grid Corporation,Kalkine India,neutral,0.7394,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:41,POWERGRID.NS,Power Finance Corporation Transfers Pune West SPV for ₹4.18 Crore,Multibagg AI,neutral,0.6801,AUTO_ACCEPTED,indi-finbert
+2026-12-16 19:57:47,SUNPHARMA.NS,"Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday",The Economic Times,positive,0.7581,AUTO_ACCEPTED,indi-finbert
