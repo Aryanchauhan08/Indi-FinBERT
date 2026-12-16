@@ -11851,3 +11851,31 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-16 04:47:29,POWERGRID.NS,Power Grid Corporation (NSE:POWERGRID): What Does the Pune West Transmission Acquisition Mean?,Kalkine India,neutral,0.7438,AUTO_ACCEPTED,indi-finbert
 2026-12-16 04:47:42,TATACONSUM.NS,"Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",NDTV Profit,neutral,0.8727,AUTO_ACCEPTED,indi-finbert
 2026-12-16 04:47:50,UPL.NS,InvestingPro’s Fair Value spotted UPL’s 96% surge 20 months early By Investing.com,Investing.com India,positive,0.7706,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:45:50,INDUSINDBK.NS,IndusInd Bank shares rise over 2% as brokerages see up to 30% upside on profitability improvement,moneycontrol,positive,0.9477,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:45:50,INDUSINDBK.NS,Buy IndusInd Bank; target of Rs 1100: Prabhudas Lilladher,moneycontrol,positive,0.9334,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:45:50,INDUSINDBK.NS,Buy IndusInd Bank; target of Rs 1150: ICICI Securities,moneycontrol,positive,0.9058,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:45:50,INFY.NS,"Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares",moneycontrol,negative,0.9433,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:00,ASIANPAINT.NS,Asian Paints consolidates following recent share gains,Kalkine India,positive,0.7176,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:02,BAJAJ-AUTO.NS,"Bajaj Auto faces ₹4,33,24,526 tax demand over spare parts classification",Business Upturn,negative,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:04,BAJAJFINSV.NS,"Bajaj Finance (NSE:BAJFINANCE) Allocates Rs 1,823.84 Crore in Secured NCDs: Key Details and Investor Impact",Kalkine Media,neutral,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:11,DIVISLAB.NS,"Goldman Sachs stays constructive on India CRDMO, cuts Syngene EPS by up to 19% while keeping Buy",Business Upturn,positive,0.7189,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:14,EICHERMOT.NS,Eicher Motors EICHERMOT Physical Securities Transfer Window Notice,Kalkine India,neutral,0.7428,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:15,GRASIM.NS,BlackRock fund invests $163mn in India's Aditya Birla Renewables,Yahoo Finance,positive,0.684,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:15,GRASIM.NS,Grasim Renewables Funding: Equity and Portfolio Expansion,Kalkine India,positive,0.6896,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:16,GRASIM.NS,"Grasim lifts specialty-fibre mix to 27% as revenue hits Rs 9,874 crore",Multibagg AI,positive,0.7481,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:17,HCLTECH.NS,HCL Technologies and Indian IT Sector Sell-Off Explained,Kalkine India,negative,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:26,ICICIBANK.NS,Central Bank of India (NSE:CENTRALBK) Investor Meeting Highlights from 16 December 2026,Kalkine Media,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:31,INFY.NS,"SRIT India Ltd Share Price Today,, SRIT Share Price NSE, BSE",Business Today,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:34,KOTAKBANK.NS,"Bernstein lifts HDFC Bank target to ₹1,250, upgrades Kotak and downgrades Axis and IndusInd",Business Upturn,positive,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:35,LT.NS,Larsen & Toubro extends gains as capital goods firm,Kalkine India,positive,0.747,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:36,LT.NS,Manvanth Kumar L Auction Price & Team - IPL 2027,Cricbuzz,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:36,LT.NS,L-Acoustics K Series and L Series equip Hero Dome,Pro AVL Asia,neutral,0.7378,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:36,LT.NS,The World’s Largest Beauty Company Is Betting Big on Injectables,Bloomberg.com,positive,0.7461,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:39,M&M.NS,CPI(M) alleges nine Visakhapatnam hills razed in two and a half years,The Hindu,neutral,0.3936,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 11:46:40,MARUTI.NS,Maruti Suzuki BPCL MoU: After-Sales Service Network Expansion,Kalkine India,positive,0.7278,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:46,POWERGRID.NS,Power Grid Corporation of India Limited (NSE:POWERGRID) Acquires Maharashtra Transmission Project SPV,Kalkine India,positive,0.4645,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 11:46:49,SBILIFE.NS,SBI Life Insurance (NSE:SBILIFE): Why Did It Receive a GST Demand of Rs 33.84 Crore?,Kalkine India,neutral,0.7224,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:49,SBILIFE.NS,"SBI Life Insurance faces tax demand totalling Rs. 10,57,946",Business Upturn,negative,0.732,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:46:49,SBILIFE.NS,SBI Life Insurance faces Rs. 33.83 crore tax demand for FY 2022-23,Business Upturn,neutral,0.5327,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-16 11:46:59,TCS.NS,"SRIT India Ltd Share Price Today,, SRIT Share Price NSE, BSE",Business Today,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-16 11:47:03,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): Why Did It Incorporate a New Subsidiary?,Kalkine India,neutral,0.7427,AUTO_ACCEPTED,indi-finbert
