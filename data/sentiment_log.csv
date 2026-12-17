@@ -11908,3 +11908,23 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-16 19:57:40,POWERGRID.NS,PFC Transfers Pune West Subsidiary to Power Grid Corporation,Kalkine India,neutral,0.7394,AUTO_ACCEPTED,indi-finbert
 2026-12-16 19:57:41,POWERGRID.NS,Power Finance Corporation Transfers Pune West SPV for ₹4.18 Crore,Multibagg AI,neutral,0.6801,AUTO_ACCEPTED,indi-finbert
 2026-12-16 19:57:47,SUNPHARMA.NS,"Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday",The Economic Times,positive,0.7581,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:21,SUNPHARMA.NS,Sun Pharma’s finances to transform as Organon enters the fold,moneycontrol,positive,0.828,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:21,BPCL.NS,Accumulate Bharat Petroleum Corporation; target of Rs 331: Prabhudas Lilladher,moneycontrol,neutral,0.9189,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:21,SUNPHARMA.NS,"Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?",moneycontrol,neutral,0.9445,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:22,ADANIENT.NS,"Adani Group stocks today, December 17,: Adani Energy Solutions falls 1.66%, Adani Green declines 1.27%, Adani Enterprises down 1.24%",Business Upturn,negative,0.7403,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:30,BAJAJ-AUTO.NS,Bajaj Auto wins ET Company of the Year as profit jumps 38%,Industry Odisha,positive,0.7477,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:34,BPCL.NS,Bharat Petroleum and Maruti Suzuki partner to expand service facilities nationwide,Business Upturn,positive,0.7293,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:40,COALINDIA.NS,MAHANADI COALFIELDS LTD Share Price,Upstox,neutral,0.7283,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:44,EICHERMOT.NS,Eicher Motors Publishes Notice on Special Window for Physical Securities Transfers,TipRanks,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:52:53,HINDALCO.NS,"Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma",The Economic Times,neutral,0.8904,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:01,JSWSTEEL.NS,JSW Steel gains while wider Nifty trades lower,Kalkine India,positive,0.6594,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:05,LT.NS,Form 4 Alphabet Inc Class A: John L. Hennessy (Director) For: 14 December,Investing.com India,neutral,0.7741,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:08,M&M.NS,Supreme court to review $83m verdict that Trump defamed E Jean Carroll,The Guardian,negative,0.4519,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 05:53:08,M&M.NS,California police chase uncovers more than $200M worth of stolen Nvidia chips,AP News,negative,0.6844,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:08,M&M.NS,Two illegal immigrants charged in $200M California Nvidia chip theft as FBI probes national security angle,Fox Business,negative,0.6199,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 05:53:08,M&M.NS,"Two catchy songs, one familiar tune and a $10m dispute",BBC,positive,0.4496,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 05:53:09,MARUTI.NS,"Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma",The Economic Times,neutral,0.8904,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:13,ONGC.NS,ONGC Venezuela Oil Deal: Carabobo Block Contract Signed,Kalkine India,neutral,0.4884,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 05:53:13,ONGC.NS,"ONGC Videsh, Reliance, and Repsol Ink Major Venezuela Oil Contract to Boost Production in Orinoco Belt",Kalkine Media,positive,0.7231,AUTO_ACCEPTED,indi-finbert
+2026-12-17 05:53:13,ONGC.NS,ONGC Videsh Joins Reliance and Repsol in Major Venezuela Oil Contract for Carabobo 1 Centro Norte Block,Kalkine Media,neutral,0.5781,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 05:53:31,TITAN.NS,4 Jewellery Stocks Showing Impressive Revenue Growth,The Financial Express,positive,0.7472,AUTO_ACCEPTED,indi-finbert
