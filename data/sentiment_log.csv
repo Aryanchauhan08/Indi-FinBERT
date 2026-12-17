@@ -11928,3 +11928,22 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-17 05:53:13,ONGC.NS,"ONGC Videsh, Reliance, and Repsol Ink Major Venezuela Oil Contract to Boost Production in Orinoco Belt",Kalkine Media,positive,0.7231,AUTO_ACCEPTED,indi-finbert
 2026-12-17 05:53:13,ONGC.NS,ONGC Videsh Joins Reliance and Repsol in Major Venezuela Oil Contract for Carabobo 1 Centro Norte Block,Kalkine Media,neutral,0.5781,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-17 05:53:31,TITAN.NS,4 Jewellery Stocks Showing Impressive Revenue Growth,The Financial Express,positive,0.7472,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:17,ITC.NS,"Nomura upgrades Chalet Hotels to 'Buy', raises targets for Indian Hotels, ITC Hotels and Leela as room rates set to rise",moneycontrol,positive,0.9449,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:17,BAJAJ-AUTO.NS,"Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27 growth forecast to 14%; here's why",moneycontrol,negative,0.9424,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:17,HEROMOTOCO.NS,"Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27 growth forecast to 14%; here's why",moneycontrol,negative,0.9424,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:21,APOLLOHOSP.NS,Apollo Hospitals Enterprise - NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month,The Economic Times,positive,0.8968,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:31,BPCL.NS,BPCL Partners Maruti Suzuki to Expand Auto Services at Outlets,Kalkine India,positive,0.7307,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:51,HEROMOTOCO.NS,Hero MotoCorp partners with UNICEF in a ₹50 million road safety initiative by 2031,Business Upturn,positive,0.7308,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:52,HEROMOTOCO.NS,Why Hero MotoCorp shares have fallen over 7%,NDTV Profit,negative,0.8753,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:53,HINDALCO.NS,Hindalco Industries Limited (NSE:HINDALCO) Signs MoU on Mahan Smelter JV,Kalkine India,positive,0.5507,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 16:33:54,HINDUNILVR.NS,Hindustan Unilever HINDUNILVR Postal Ballot Director Commission,Kalkine India,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:56,ICICIBANK.NS,ICICI Bank (NSE:ICICIBANK): IRDAI Approves Prudential's Reclassification Impacting ICICI Life Insurance,Kalkine Media,positive,0.7042,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:33:59,INDUSINDBK.NS,IndusInd Bank INDUSINDBK Analyst Meet December 2026,Kalkine India,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:05,LT.NS,Larsen & Toubro (NSE:LT): Demise of Chairman Emeritus A. M. Naik,Kalkine India,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:05,LT.NS,"NSE Market Cap Tops Rs 6 Lakh Cr, Ranks 9th",TradingView,positive,0.7378,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:07,LT.NS,What's Sylvester Stallone like as a neighbor? Samuel L. Jackson has one word,USA Today,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:07,LT.NS,"Hyderabad rider rakes up Rs 2.13L in unpaid challans, caught",The Siasat Daily,positive,0.3883,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-17 16:34:10,M&M.NS,California police recover $200m in stolen Nvidia chips in freeway chase,Al Jazeera,negative,0.6899,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:10,M&M.NS,"Ritvik Gupta, M Hansini Win Table Tennis Gold At Khelo India Youth Games",Rediff.com,neutral,0.6956,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:11,MARUTI.NS,BPCL Partners Maruti Suzuki to Expand Auto Services at Outlets,Kalkine India,positive,0.7307,AUTO_ACCEPTED,indi-finbert
+2026-12-17 16:34:24,SUNPHARMA.NS,"Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
