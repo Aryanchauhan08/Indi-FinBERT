@@ -11962,3 +11962,34 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-18 05:22:52,M&M.NS,Where to start with M. John Harrison: a guide to his best writing,The Booker Prizes,neutral,0.743,AUTO_ACCEPTED,indi-finbert
 2026-12-18 05:23:11,TCS.NS,"Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
 2026-12-18 05:23:11,TCS.NS,"IT Stocks Today: What Accenture's Q1 Results Signal For Infosys, TCS, Wipro And Others",NDTV Profit,neutral,0.874,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:17,CIPLA.NS,"Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns",moneycontrol,positive,0.9471,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:17,SUNPHARMA.NS,"Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns",moneycontrol,positive,0.9471,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:18,ADANIENT.NS,BSE seeks clarification from Adani Enterprises on airline talks,ET Now,neutral,0.7245,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:31,BPCL.NS,"BPCL (NSE:BPCL): What Does the Rs 3,306 Crore Tamil Nadu Tax Notice Mean?",Kalkine India,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:32,BPCL.NS,"IOC, BPCL, HPCL, MRPL in Focus as India’s Gulf Oil Imports Fall 13.6%",NiftyTrader,negative,0.7314,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:33,BHARTIARTL.NS,"Bharti Airtel closes 1.75% lower at ₹2,002.40 on NSE",Multibagg AI,negative,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:43,GRASIM.NS,Grasim Industries (NSE:GRASIM): Has NCLT Kolkata Sanctioned the ABRen Scheme?,Kalkine India,neutral,0.7361,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:45,HCLTECH.NS,"Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",Livemint,neutral,0.8426,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:15:58,INFY.NS,"Infosys, Wipro, HCL Tech, TCS shares: Key takeaways for Indian IT after Accenture's Q1 results, guidance",Business Today,neutral,0.3744,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 16:16:00,KOTAKBANK.NS,"News by CNBC TV18 on TradingView, 2026-12-18 — cnbctv:87aa527bc094b:0",TradingView,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:02,LT.NS,Frisco King review – Samuel L Jackson is like the annoying man in your uncle’s Facebook comments,The Guardian,neutral,0.6526,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:02,LT.NS,L Catterton to lead supply chain platform Prozo’s Series C round,VCCircle,neutral,0.7333,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:02,LT.NS,L Catterton leads Rs 330 cr funding round in Prozo,The Times of India,positive,0.6677,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:02,LT.NS,L Catterton leads ₹330 crore funding round in logistics startup Prozo,BusinessLine,positive,0.7364,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:03,M&M.NS,Mahindra M&M Beacon Electric SUV: Name Revealed for BE.07,Kalkine India,neutral,0.6617,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:04,M&M.NS,Box Office: 'Doomsday' Hits Record $75M Previews; 'Dune 3' at $19M+,Deadline,positive,0.7333,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:04,M&M.NS,Anthropic offers $100m in grants to test AI-generated biology,BBC,positive,0.7135,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:04,M&M.NS,"‘Avengers: Doomsday’ posts $101.3m international opening day box office led by China, UK record",Screen Daily,positive,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:04,M&M.NS,Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments,YourStory.com,positive,0.7386,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:13,RELIANCE.NS,Reliance Industries Limited to Directly Hold 66.43% of DEN,Multibagg AI,neutral,0.6928,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:18,SUNPHARMA.NS,Sun Pharma SUNPHARMA: Organon Assigned Baa2 by Moody's,Kalkine India,positive,0.5867,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 16:16:22,TATASTEEL.NS,Tata Steel TATASTEEL Special Physical Share Transfer Window 2026,Kalkine India,neutral,0.7433,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:25,TCS.NS,Former TCS CEO Rajesh Gopinathan to exit NSE board,ETHRWorld,neutral,0.7354,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:25,TCS.NS,TCS MHADA Rental Housing Portal Deal: What Investors Should Know,Kalkine India,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:25,TCS.NS,TCS Partners with MHADA to Launch Maharashtra's State Rental Housing Portal Using DigiBOLT,Kalkine Media,positive,0.6197,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 16:16:26,TCS.NS,"Infosys, Wipro, HCL Tech, TCS shares: Key takeaways for Indian IT after Accenture's Q1 results, guidance",Business Today,neutral,0.3744,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 16:16:26,TCS.NS,"Accenture Q1 Results: What They Mean for Infosys, TCS, HCLTech",Univest,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:26,TCS.NS,"Accenture Q1 FY27 Results Impact: How Did Indian IT Stocks React? Check Infosys, TCS, Tech Mahindra and the Overall Sector Impact",Jagran Josh,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:27,TECHM.NS,"Accenture Q1 results impact: Nifty IT snaps 6-day losing streak, rises 1%; Tech Mahindra, Persistent...",Moneycontrol.com,positive,0.9206,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:28,TECHM.NS,"Accenture Q1 FY27 Results Impact: How Did Indian IT Stocks React? Check Infosys, TCS, Tech Mahindra and the Overall Sector Impact",Jagran Josh,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-18 16:16:31,WIPRO.NS,Wipro NSE:WIPRO Merges German Units to Streamline Structure,Kalkine India,neutral,0.7407,AUTO_ACCEPTED,indi-finbert
