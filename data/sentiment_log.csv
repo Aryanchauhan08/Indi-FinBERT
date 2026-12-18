@@ -11947,3 +11947,18 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-17 16:34:10,M&M.NS,"Ritvik Gupta, M Hansini Win Table Tennis Gold At Khelo India Youth Games",Rediff.com,neutral,0.6956,AUTO_ACCEPTED,indi-finbert
 2026-12-17 16:34:11,MARUTI.NS,BPCL Partners Maruti Suzuki to Expand Auto Services at Outlets,Kalkine India,positive,0.7307,AUTO_ACCEPTED,indi-finbert
 2026-12-17 16:34:24,SUNPHARMA.NS,"Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:24,DRREDDY.NS,Dr. Reddy's Laboratories DRREDDY Analyst Meet Dec 2026,Kalkine India,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:35,HINDALCO.NS,"Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",NDTV Profit,neutral,0.8624,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:42,INDUSINDBK.NS,"Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",NDTV Profit,neutral,0.8624,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:47,KOTAKBANK.NS,"Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",NDTV Profit,neutral,0.8624,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:49,LT.NS,"Where to Watch 'Frisco King,' Taylor Sheridan's 'Tulsa King' Spinoff Starring Samuel L. Jackson",The Hollywood Reporter,neutral,0.7313,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:49,LT.NS,Samuel L. Jackson talks 'Frisco King' co-star Sylvester Stallone,USA Today,neutral,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:49,LT.NS,‘L’ Sentiment for Nandamuri Mokshagna’s Debut Film?,GreatAndhra,neutral,0.4732,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 05:22:49,LT.NS,‘Frisco King’ Review: Samuel L. Jackson Lifts Paramount+’s ‘Tulsa King’ Spinoff Above Familiar Taylor Sheridan Flaws,The Hollywood Reporter,positive,0.7465,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:52,M&M.NS,New climate fund approves first tranche of $84m for five countries,Al Jazeera,positive,0.5822,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 05:22:52,M&M.NS,‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office,Deadline,positive,0.7374,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:52,M&M.NS,"Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full",Dawn,positive,0.5911,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-18 05:22:52,M&M.NS,J&J-backed Airfield Bio lands $285M series A ahead of phase 2 flight for COPD bispecific,Fierce Biotech,positive,0.738,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:22:52,M&M.NS,Where to start with M. John Harrison: a guide to his best writing,The Booker Prizes,neutral,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:23:11,TCS.NS,"Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History",Yahoo! Finance Canada,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-18 05:23:11,TCS.NS,"IT Stocks Today: What Accenture's Q1 Results Signal For Infosys, TCS, Wipro And Others",NDTV Profit,neutral,0.874,AUTO_ACCEPTED,indi-finbert
