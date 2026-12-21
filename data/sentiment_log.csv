@@ -11993,3 +11993,28 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-18 16:16:27,TECHM.NS,"Accenture Q1 results impact: Nifty IT snaps 6-day losing streak, rises 1%; Tech Mahindra, Persistent...",Moneycontrol.com,positive,0.9206,AUTO_ACCEPTED,indi-finbert
 2026-12-18 16:16:28,TECHM.NS,"Accenture Q1 FY27 Results Impact: How Did Indian IT Stocks React? Check Infosys, TCS, Tech Mahindra and the Overall Sector Impact",Jagran Josh,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
 2026-12-18 16:16:31,WIPRO.NS,Wipro NSE:WIPRO Merges German Units to Streamline Structure,Kalkine India,neutral,0.7407,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:56,ADANIENT.NS,"Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands",moneycontrol,negative,0.9437,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:56,DRREDDY.NS,Dr Reddy's shares fall 4% after USFDA setback; here's why Nomura retains its 'Buy' call,moneycontrol,negative,0.9435,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:58,ADANIENT.NS,Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low,Business Standard,negative,0.8947,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:58,ADANIENT.NS,"Sensex falls 257 points, Nifty slips below 25,650 as Adani Enterprises plunges 4.5%, drags markets lower",Fortune India,negative,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:58,ADANIENT.NS,Top 30 Stocks For New Investors In India December 2026,Samco,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:39:58,ADANIENT.NS,Large-Cap Segment Faces Pressure as Adani Enterprises Leads Decline,MarketsMojo,negative,0.7414,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:01,APOLLOHOSP.NS,Nifty Healthcare Prediction for Monday: Key Levels for 21 Dec 2026,Univest,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:02,ASIANPAINT.NS,Asian Paints Ltd (ASIANPAINT: NSE) Stock price and news – Google Finance,Google,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:04,AXISBANK.NS,Weekly Recap: Axis Bank gets first Baa3.xg rating and Bernstein downgrades to Market Perform,TradingView,positive,0.6799,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:10,BPCL.NS,"Weekly Recap: Bharat Petroleum faces proposed ₹3,306 crore VAT penalty and receives tax order",TradingView,negative,0.7418,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:20,EICHERMOT.NS,Eicher Motors spearheads lubricant circularity initiative with HPCL,Business Upturn,neutral,0.434,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 05:40:35,INDUSINDBK.NS,Weekly Recap: Kotak wins approval for IndusInd stake and restores digital services,TradingView,positive,0.7278,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:42,LT.NS,Dr Itoo achieves int’l distinction in medical education,Daily Excelsior,positive,0.6347,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 05:40:42,LT.NS,US proposes ending deference for H-1B and L-1 extensions: Why Indian F-1 and OPT students should pay atte,The Times of India,neutral,0.6975,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:42,LT.NS,"PGI to leverage alumni network for int’l tie-ups, says Dr Vivek Lal | Hindustan Times",Hindustan Times,neutral,0.7307,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:42,LT.NS,Form 4 The Buckle Inc: Bill L. Fairfield (Director) For: 11 December,Investing.com India,neutral,0.7749,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:42,LT.NS,Air India revises check-in timings for Mumbai int’l flights: What passengers should know,The Financial Express,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:44,M&M.NS,"Macquarie keeps TVS Motor, Hyundai Motor India and Mahindra & Mahindra as top auto picks after reading past wage cycles",Business Upturn,positive,0.702,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:45,M&M.NS,Justice Prathiba M Singh named among world's 50 most influential people in IP for third time,Bar and Bench,neutral,0.7217,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:45,M&M.NS,'Dunesday' helps smash US box office record with $465m weekend,BBC,positive,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:45,M&M.NS,‘Avengers: Doomsday’ $975M WW Is 2nd Highest Opening Of All-Time Behind ‘Endgame’; ‘Dune 3’ $181M WW – Global Box Office Update,Deadline,positive,0.7371,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:45,M&M.NS,"‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",The Hollywood Reporter,positive,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:45,M&M.NS,‘Avengers: Doomsday' Sets Domestic Opening Record With $365M and $975M Worldwide; ‘Dune 3' Opens to $78M and $181M Worldwide,World of Reel,positive,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-21 05:40:52,POWERGRID.NS,Weekly Recap: POWERGRID acquires Pune West Power Transmission and opens 14 MW data centre,TradingView,positive,0.6443,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 05:40:55,SBILIFE.NS,"SBI Life Stock: Goldman Sachs keeps Buy with a ₹2,955 target after a management meeting on distribution reform",Business Upturn,positive,0.7372,AUTO_ACCEPTED,indi-finbert
