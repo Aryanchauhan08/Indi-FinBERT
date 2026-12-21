@@ -12018,3 +12018,28 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-21 05:40:45,M&M.NS,‘Avengers: Doomsday' Sets Domestic Opening Record With $365M and $975M Worldwide; ‘Dune 3' Opens to $78M and $181M Worldwide,World of Reel,positive,0.7446,AUTO_ACCEPTED,indi-finbert
 2026-12-21 05:40:52,POWERGRID.NS,Weekly Recap: POWERGRID acquires Pune West Power Transmission and opens 14 MW data centre,TradingView,positive,0.6443,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-21 05:40:55,SBILIFE.NS,"SBI Life Stock: Goldman Sachs keeps Buy with a ₹2,955 target after a management meeting on distribution reform",Business Upturn,positive,0.7372,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:13,ADANIENT.NS,"Adani Enterprises Shares Fall on Monday After 3.5% Equity Changes Hands at a Discount in Block Deals Worth ₹11,000 Crore",Kotak Neo,negative,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:13,ADANIENT.NS,"Titan Company, Trent, Adani Enterprises, Dr Reddy's Labs top gainers and losers on Nifty and Sensex on Mon",The Economic Times,positive,0.8461,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:13,ADANIENT.NS,"GQG Partners, affiliate sell 2.27 pc stake in Adani Enterprises for Rs 6,702 cr",Press Trust of India,negative,0.7395,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:14,ADANIENT.NS,"Adani Enterprises Share Price Analysis 2027: Q2, Levels, Risks",Univest,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:37,EICHERMOT.NS,Eicher Motors EICHERMOT: Royal Enfield HPCL Used Oil Recycling MoU,Kalkine India,positive,0.4255,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 19:50:38,GRASIM.NS,Grasim Industries (NSE:GRASIM): What Do the Analyst Meetings Scheduled for December 2026 Signal?,Kalkine India,neutral,0.7462,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:38,GRASIM.NS,Aditya Birla Capital Postal Ballot Result: RPT With Grasim Approved,Kalkine India,neutral,0.7044,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:38,GRASIM.NS,Grasim Industries announces investor meetings schedule,Business Upturn,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:38,GRASIM.NS,Bank of India reports unauthorised access attempts on Uganda subsidiary's mobile app,Business Upturn,negative,0.6937,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:38,GRASIM.NS,"Supreme Power Equipment NSE main board migration: Emerge to main board, BSE direct listing, postal ballot",Business Upturn,neutral,0.7406,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:42,HDFCBANK.NS,"HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",NDTV Profit,neutral,0.8747,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:50:59,LT.NS,Larsen & Toubro (NSE:LT) Announces NCLT-Ordered Amalgamation Notice for Wholly Owned Subsidiary,Kalkine Media,neutral,0.5904,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 19:51:00,LT.NS,Nizamabad Class X Team Wins ₹1 L Maths Quiz,Deccan Chronicle,positive,0.7093,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:00,LT.NS,L Catterton heads up Series C round for Prozo as India enters new phase of consumption led growth,Retail Technology Innovation Hub,positive,0.7356,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:00,LT.NS,Weekly Recap: L'Oréal agrees to buy Armani stake and joins talks on proposed 15% sale,TradingView,positive,0.5651,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 19:51:00,LT.NS,Form 4 TFS Financial Corporation: Terrence L. Bauer (Director) For: 17 December,Investing.com India,neutral,0.7747,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:14,SBIN.NS,PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers,Moneycontrol.com,negative,0.9443,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:17,TATAMOTORS.NS,Tata Motors Passenger Vehicles NSE:TMPV Trading Window Closure,Kalkine India,negative,0.3803,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 19:51:17,TATAMOTORS.NS,Tata Motors (NSE:TMCV): Why Has the Trading Window Been Closed from 24 December 2026?,Kalkine India,neutral,0.7283,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:21,TATACONSUM.NS,"AMFI Rejig 2027: NSE and Jio Platforms Eye Large-Cap Status While Vedanta, IRFC and HDFC AMC May Slip to Mid-Cap",Kotak Neo,neutral,0.7399,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:21,TATACONSUM.NS,"NSE, Jio Platforms, LG Electronics could enter large-cap club in AMFI rejig 2027; check full list",Livemint,positive,0.6671,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:21,TATACONSUM.NS,"NSE, Jio, Bosch And More: 10 Stocks That Could Enter Large-Cap List",NDTV Profit,neutral,0.8718,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:21,TATACONSUM.NS,"Jio Platforms, NSE likely to enter largecap club for first time",The Economic Times,positive,0.551,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-21 19:51:23,TECHM.NS,"Tech Mahindra Limited (NSE:TECHM) Lifts Pininfarina Stake to 98.05%, Tender Offer Ends",Kalkine India,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-21 19:51:26,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Move on 21 December 2026?,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
