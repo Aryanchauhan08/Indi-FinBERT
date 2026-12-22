@@ -12043,3 +12043,21 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-21 19:51:21,TATACONSUM.NS,"Jio Platforms, NSE likely to enter largecap club for first time",The Economic Times,positive,0.551,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-21 19:51:23,TECHM.NS,"Tech Mahindra Limited (NSE:TECHM) Lifts Pininfarina Stake to 98.05%, Tender Offer Ends",Kalkine India,positive,0.7471,AUTO_ACCEPTED,indi-finbert
 2026-12-21 19:51:26,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Move on 21 December 2026?,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:08,ADANIENT.NS,"GQG Partners, Goldman Sachs offload Adani Enterprises shares worth Rs 6,702 crore",moneycontrol,negative,0.8135,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:09,ADANIENT.NS,"NSE target price set at Rs 3,000 as HDFC Securities initiates coverage with Buy. 5 key reasons why",The Economic Times,neutral,0.7624,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:09,ADANIENT.NS,"Adani Enterprises shares drop 9% intraday after a ₹10,682 crore block deal",Startup Fortune,negative,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:09,ADANIENT.NS,Top Traded by Value Today 21-Dec-2026: Belrise Leads,Multibagg AI,positive,0.7312,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:12,APOLLOHOSP.NS,Nifty Healthcare Prediction for Tomorrow: Key Levels for 22 Dec 2026,Univest,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:38,HDFCBANK.NS,"Stocks to buy in 2027: HDFC Bank, Nestle India among Nirmal Bang’s top six bets for New Year; sees up to...",Moneycontrol.com,positive,0.9397,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:39,HDFCBANK.NS,"HDFC Bank Q3 results date 2026: Check earnings schedule, share price history, dividend news, more; up 17% in 3 months",Livemint,positive,0.8461,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:57,LT.NS,"Gen Z Is Ignoring This Simple Career Trick, Says L'Oreal HR Head",NDTV,neutral,0.6344,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:44:57,LT.NS,Freshwater at Rs 8/1K L? IIT-Madras builds desal tech,The New Indian Express,neutral,0.3832,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:44:57,LT.NS,L Catterton Leads Rs 330 Cr Investment In Logistics Firm Prozo,TradingView,positive,0.6158,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:44:57,LT.NS,Russia seeks role in int’l probe into Serbia blast,The Times of India,neutral,0.7153,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:44:57,LT.NS,M’laya reclaim U-19 boys’ Nat’l School Games football title,The Shillong Times,neutral,0.6374,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:45:00,M&M.NS,Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace,The Guardian,neutral,0.7118,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:45:00,M&M.NS,"AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival",Fierce Biotech,positive,0.4661,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:45:00,M&M.NS,A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain,Livemint,negative,0.8441,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:45:00,M&M.NS,Danish shipowner behind $920m product tanker order in China,TradeWinds News,negative,0.5317,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 06:45:00,M&M.NS,Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers,New York Post,positive,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-22 06:45:02,NESTLEIND.NS,"Stocks to buy in 2027: HDFC Bank, Nestle India among Nirmal Bang’s top six bets for New Year; sees up to...",Moneycontrol.com,positive,0.9397,AUTO_ACCEPTED,indi-finbert
