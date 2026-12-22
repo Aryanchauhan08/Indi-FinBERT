@@ -12061,3 +12061,33 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-22 06:45:00,M&M.NS,Danish shipowner behind $920m product tanker order in China,TradeWinds News,negative,0.5317,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-22 06:45:00,M&M.NS,Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers,New York Post,positive,0.7456,AUTO_ACCEPTED,indi-finbert
 2026-12-22 06:45:02,NESTLEIND.NS,"Stocks to buy in 2027: HDFC Bank, Nestle India among Nirmal Bang’s top six bets for New Year; sees up to...",Moneycontrol.com,positive,0.9397,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:23,ASIANPAINT.NS,"Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide",moneycontrol,negative,0.9439,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:24,ADANIENT.NS,"Why Is GQG Partners selling Adani stocks? Inside the Rs 39,000 crore India exit",IndiaIPO,negative,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:28,APOLLOHOSP.NS,Apollo Hospitals APOLLOHOSP Trading Window Closure Jan 2027,Kalkine India,neutral,0.742,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:31,AXISBANK.NS,"Axis Bank Q3 FY27 earnings schedule out: Check date, share price trend and other details",Upstox,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:31,AXISBANK.NS,Axis Bank AXISBANK Trading Window Closure January 2027,Kalkine India,neutral,0.7433,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:39,BHARTIARTL.NS,Bharti Airtel Limited (NSE:BHARTIARTL) Introduces Virtual IPTV Without Set-Top Box,Kalkine India,neutral,0.72,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:47,DRREDDY.NS,Dr. Reddy's Laboratories DRREDDY Trading Window Closure,Kalkine India,negative,0.5789,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:34:50,GRASIM.NS,Grasim Industries NSE:GRASIM S&P Global CSA Score 78 in 2026,Kalkine India,positive,0.5777,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:34:50,GRASIM.NS,Grasim Industries’ subsidiary completes acquisition of Solenergi Power,Business Upturn,neutral,0.4675,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:34:52,HCLTECH.NS,HCL Technologies (NSE:HCLTECH): What Does the AMD AI Factory Hub Launch in Chennai Mean?,Kalkine India,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:52,HCLTECH.NS,"HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",Livemint,neutral,0.8448,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:34:54,HDFCBANK.NS,HDFC Bank to announce Q3 results on this date. Should you buy the stock after a 13% drop in 2026?,The Economic Times,positive,0.4388,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:34:58,HINDALCO.NS,Hindalco Industries HINDALCO Lost Share Certificate Notice Dec 2026,Kalkine India,negative,0.5111,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:01,ICICIBANK.NS,ICICI Bank Q3 FY27 Board Meeting Date and Trading Window,Kalkine India,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:02,ICICIBANK.NS,"ICICI Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",NDTV Profit,neutral,0.8747,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:11,LT.NS,Larsen & Toubro (NSE:LT) Acquires Full Stake in Two Power JVs,Kalkine India,positive,0.422,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:12,LT.NS,Delhi recorded 2.43L cases of acute respiratory & influenza-like illnesses since Oct 2023: Nadda,The Hindu,negative,0.6613,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:12,LT.NS,I’ve tried every L’Oréal Paris Revitalift product. These are my favourites for gifting,Vogue Adria,positive,0.5109,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:12,LT.NS,L-glutamine-enriched diet remodels the renal proteome without ameliorating kidney injury in humanized sickle cell mice,Nature,positive,0.7017,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:12,LT.NS,L-Arginine May Shorten Hospital Stay and Reduce Pain in Children With Sickle Cell Disease: Meta-Analysis,Medical Dialogues,neutral,0.4002,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:12,LT.NS,India's Electronics Production Soars to ₹13.11L Cr by FY26,Rediff MoneyWiz,positive,0.7479,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:13,LTIM.NS,Tech Mahindra vs LTIMindtree Share: Q2 FY27 and Yield Compared,Univest,neutral,0.7391,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:15,M&M.NS,Box Office: 'Avengers: Doomsday' Crosses $1B After Record U.S. $47M Monday,Deadline,positive,0.4963,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:15,M&M.NS,AstraZeneca pens $440M licensing pact for SpliSense respiratory oligonucleotide,Fierce Biotech,positive,0.7413,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:15,M&M.NS,Democrats vow to block Trump foundation’s $25M deal for Red Cross headquarters,The Washington Post,negative,0.6805,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:15,M&M.NS,Dubai owner SPM Shipping linked to $266m swoop for modern VLGCs,TradeWinds News,positive,0.7205,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:16,MARUTI.NS,Maruti Suzuki MARUTI Supplier Fire Impact FY27 Production,Kalkine India,negative,0.5146,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-22 17:35:22,POWERGRID.NS,Power Grid Corporation NSE:POWERGRID Trading Window Closure,Kalkine India,neutral,0.6877,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:31,TATAMOTORS.NS,Tata Motors Share Price - Live NSE: TMCV Stock Price & Chart,Upstox,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2026-12-22 17:35:34,TATACONSUM.NS,Tata Consumer Products TATACONSUM Trading Window Closed Q3 FY27,Kalkine India,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
