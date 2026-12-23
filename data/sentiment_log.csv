@@ -12112,3 +12112,32 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-23 06:01:19,RELIANCE.NS,Reliance Industries (NSE:RELIANCE): Why Did India Ratings Reaffirm Its AAA Credit Rating?,Kalkine India,neutral,0.7387,AUTO_ACCEPTED,indi-finbert
 2026-12-23 06:01:24,SUNPHARMA.NS,Brokerages Maintain Stance On Sun Pharma After Its Q2 Results,NDTV Profit,neutral,0.8722,AUTO_ACCEPTED,indi-finbert
 2026-12-23 06:01:26,TATASTEEL.NS,Tata Steel Stock And 2 Indian Metals Plays With Lower Tariff Exposure,Simply Wall St,positive,0.6401,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 17:16:54,BPCL.NS,Bharat Petroleum Corporation Limited (NSE:BPCL) Clarifies Proposed TN VAT Penalty,Kalkine India,neutral,0.7401,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:16:54,BPCL.NS,"BPCL NSE:BPCL Clarifies Rs 3,306 Crore Tamil Nadu Tax Penalty",Kalkine India,neutral,0.6928,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:16:57,BRITANNIA.NS,Britannia Industries Ltd Market Cap – NSE:BRITANNIA,TradingView,neutral,0.7438,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:03,EICHERMOT.NS,Eicher Motors EICHERMOT Acquires Stake in WickedRide Bounce,Kalkine India,positive,0.5255,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 17:17:04,GRASIM.NS,Grasim Industries NSE:GRASIM Lost Share Certificate Notice Dec 2026,Kalkine India,negative,0.548,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 17:17:13,HINDUNILVR.NS,Hindustan Unilever Limited Market Cap – NSE:HINDUNILVR,TradingView,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:13,HINDUNILVR.NS,Hindustan Unilever HINDUNILVR Postal Ballot Result Dec 2026,Kalkine India,neutral,0.744,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:14,ICICIBANK.NS,ICICI Bank GST Demand Order West Bengal December 2026,Kalkine India,neutral,0.7422,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:15,ICICIBANK.NS,"ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",IndiaIPO,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:23,LT.NS,Larsen & Toubro (NSE:LT): What Is the NCLT Amalgamation Scheme With L&T Power Development?,Kalkine India,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:24,LT.NS,Swiss researchers develop theory to explain L–H transition in tokamaks,American Nuclear Society -- ANS,neutral,0.7293,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:24,LT.NS,L Murugan criticises TVK ministers for ‘amateurish politics’,The News Mill,negative,0.7166,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:24,LT.NS,Centre’s JEE Main & Other NTA Exam Prep Portal Hits 2.29L Registrations; Highest Participation from UP,Shiksha.com,positive,0.7439,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:24,LT.NS,Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders,POWER Magazine,positive,0.7421,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:27,M&M.NS,‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office,Deadline,positive,0.7393,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:27,M&M.NS,Hattikuni M-CADWM cluster project launched in Yadgir district,The Hindu,neutral,0.4132,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 17:17:27,M&M.NS,Scorpio said to have lifted tanker sales past $900m this year with latest deal,TradeWinds News,positive,0.7465,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:27,M&M.NS,Formation Bio signs $397.5m licensing agreement with Medivir,Pharmaceutical Technology,positive,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:27,MARUTI.NS,"SENSEX, NIFTY50 trade flat in noon deals; Network18, Lloyds Metals, Maruti Suzuki among buzzing stocks",Dailyhunt,neutral,0.7304,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:29,NESTLEIND.NS,Nestle India Ltd. Market Cap – NSE:NESTLEIND,TradingView,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:29,NESTLEIND.NS,Nestlé India NESTLEIND Trading Window Closed Jan 2027,Kalkine India,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:30,NESTLEIND.NS,"Nestle Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",NDTV Profit,neutral,0.8749,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:32,ONGC.NS,ONGC NSE:ONGC Tamil Nadu GST Demand Order FY2022-23,Kalkine India,neutral,0.728,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:35,RELIANCE.NS,Reliance Industries RELIANCE: Network18 Direct Subsidiary Move,Kalkine India,neutral,0.7398,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:48,TECHM.NS,"Nifty IT falls 1.5% for second straight session; Tech Mahindra, HCL Tech, Wipro lead losses – Why ICICI...",Moneycontrol.com,negative,0.9427,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:49,TITAN.NS,"Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,...",Moneycontrol.com,neutral,0.9425,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:49,TITAN.NS,Titan Company TITAN Trading Window Closure December 2026,Kalkine India,neutral,0.7364,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:51,ULTRACEMCO.NS,UltraTech Cement Limited Market Cap – NSE:ULTRACEMCO,TradingView,neutral,0.7409,AUTO_ACCEPTED,indi-finbert
+2026-12-23 17:17:51,ULTRACEMCO.NS,Nifty Cement Prediction for Tomorrow: Key Levels for 22 Dec 2026,Univest,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
