@@ -12091,3 +12091,24 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-22 17:35:22,POWERGRID.NS,Power Grid Corporation NSE:POWERGRID Trading Window Closure,Kalkine India,neutral,0.6877,AUTO_ACCEPTED,indi-finbert
 2026-12-22 17:35:31,TATAMOTORS.NS,Tata Motors Share Price - Live NSE: TMCV Stock Price & Chart,Upstox,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
 2026-12-22 17:35:34,TATACONSUM.NS,Tata Consumer Products TATACONSUM Trading Window Closed Q3 FY27,Kalkine India,neutral,0.7445,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:23,MARUTI.NS,"Maruti Suzuki shares fall 2% as fire in supplier unit to hit FY27 production by 35,000 units",moneycontrol,negative,0.9439,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:23,BPCL.NS,"BPCL shares fall over 1% despite clarification on Rs 3,306 crore proposed tax penalty",moneycontrol,negative,0.9442,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:23,TITAN.NS,"Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?",moneycontrol,neutral,0.9438,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:41,CIPLA.NS,Cipla Q2FY27 results: Net profit falls 35% YoY to ₹878 crore,scanx.trade,negative,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:42,COALINDIA.NS,"Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",Kotak Neo,neutral,0.7443,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:42,COALINDIA.NS,Coal India (NSE:COALINDIA): Who Has Been Appointed as New Government Director?,Kalkine India,neutral,0.746,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:46,DRREDDY.NS,Dr Reddy's Laboratories: Can Semaglutide Supply Resumption and Its Arthritis Drug Pipeline Drive an Earnings Revival?,Trade Brains,positive,0.7071,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:46,EICHERMOT.NS,"HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List",NDTV Profit,positive,0.8745,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:00:53,HEROMOTOCO.NS,"Stocks Radar: Hero MotoCorp, Indian Oil, IndusInd Bank, Sanofi, Yes Bank",NDTV Profit,neutral,0.8729,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:01,INDUSINDBK.NS,"Stocks Radar: Hero MotoCorp, Indian Oil, IndusInd Bank, Sanofi, Yes Bank",NDTV Profit,neutral,0.8729,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:06,LT.NS,"Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte",The Economic Times,neutral,0.8924,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:07,LT.NS,Teaser l Motional-The Most Wanted Ride l Robot Meets Robotaxi,Hyundai Motor Group,neutral,0.7356,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:07,LT.NS,Mesoblast Limited (MSB) Plans Manufacturing Changes to Improve Rexlemestrocel-L Yield,TradingView,positive,0.734,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:07,LT.NS,"LS clears supplementary demands for grants of Rs 1.57L cr for FY27, caps them at two batches",The New Indian Express,positive,0.6395,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 06:01:07,LT.NS,Nagaland shooters earn Renowned Shot distinction at nat’l championship,MorungExpress,positive,0.4858,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-23 06:01:10,M&M.NS,Pair jailed for stealing cars worth £2.6m to ship to UAE,BBC,negative,0.6859,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:10,M&M.NS,US Red Cross decries $25m sale of historic headquarters to Trump family org,Al Jazeera,negative,0.7067,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:11,MARUTI.NS,"Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte",The Economic Times,neutral,0.8924,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:19,RELIANCE.NS,Reliance Industries (NSE:RELIANCE): Why Did India Ratings Reaffirm Its AAA Credit Rating?,Kalkine India,neutral,0.7387,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:24,SUNPHARMA.NS,Brokerages Maintain Stance On Sun Pharma After Its Q2 Results,NDTV Profit,neutral,0.8722,AUTO_ACCEPTED,indi-finbert
+2026-12-23 06:01:26,TATASTEEL.NS,Tata Steel Stock And 2 Indian Metals Plays With Lower Tariff Exposure,Simply Wall St,positive,0.6401,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
