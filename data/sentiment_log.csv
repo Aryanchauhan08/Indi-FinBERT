@@ -12155,3 +12155,24 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-24 06:03:34,M&M.NS,"Thick fog reduces Delhi airport visibility to 100 m; several flights cancelled, delayed",The Indian Express,negative,0.7435,AUTO_ACCEPTED,indi-finbert
 2026-12-24 06:03:34,M&M.NS,"Svatantra Microfin lists at 2.3% premium; m-cap at Rs 10,432 cr",The Financial Express,neutral,0.4673,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-24 06:03:42,RELIANCE.NS,Reliance Industries (NSE:RELIANCE): How Did Network18 Become a Direct Subsidiary?,Kalkine India,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:16:59,MARUTI.NS,"Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",moneycontrol,negative,0.9429,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:16:59,TECHM.NS,"Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",moneycontrol,negative,0.9437,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:01,ADANIENT.NS,"Adani Enterprises shares up 3%, Adani Energy jumps 5%; check how Adani Group stocks are faring on Dec 24",Upstox,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:01,ADANIENT.NS,Adani Enterprises says no material engagement planned in reported airline venture with Rakesh Gangwal,PropNewsTime,neutral,0.744,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:02,ADANIPORTS.NS,Adani Ports ADANIPORTS Unclaimed Dividend IEPF Notice 2026,Kalkine India,neutral,0.7301,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:17,CIPLA.NS,Cipla vs Ajanta Pharma Share: Q2 FY27 Compared,Univest,neutral,0.737,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:19,COALINDIA.NS,Coal India Ltd. Market Cap – NSE:COALINDIA,TradingView,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:22,DRREDDY.NS,Dr. Reddy's Laboratories (NSE:DRREDDY): What Is the GST Demand Order Received on 24 December 2026?,Kalkine India,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:23,EICHERMOT.NS,Eicher Motors Limited (NSE:EICHERMOT) to Acquire Up to 4.8% in Electric Two-Wheeler Fleet Firm,Kalkine India,positive,0.5019,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-24 17:17:43,KOTAKBANK.NS,Kotak Mahindra Bank KOTAKBANK Trading Window Closure Jan 2027,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:45,LT.NS,NASA & Canadian Astronauts Conduct Spacewalk to Repair Int'l Space Station,C-SPAN,neutral,0.7347,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:45,LT.NS,"Travis Scott Recruits Manni L. Perez for ""Burn This Sh-- Down"" Video",Billboard,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:48,M&M.NS,Mahindra & Mahindra (NSE:M&M): What Did the ESOP Trust Share Transfer on 23 Dec 2026 Mean?,Kalkine India,neutral,0.7458,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:48,M&M.NS,ACC approves non-extension of tenure of M Suresh in Airports Authority of India,Whispers in the Corridors,neutral,0.7336,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:48,M&M.NS,AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact,Endpoints News,negative,0.7434,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:48,M&M.NS,Personal info of 1.1m people accessed in cyberbreach of NHG Health’s customer management system,The Straits Times,neutral,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:17:59,SBILIFE.NS,SBI Life Insurance reports suspected security event with high request volume,Business Upturn,negative,0.632,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-24 17:18:00,SBIN.NS,SBI (NSE:SBIN) Statutory Auditor Change FY2026-27,Kalkine India,neutral,0.7435,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:18:05,TATASTEEL.NS,Tata Steel (NSE:TATASTEEL): Has NCLT Approved Its Merger With Neelachal Ispat?,Kalkine India,neutral,0.7413,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:18:13,ULTRACEMCO.NS,UltraTech Cement ULTRACEMCO Lost Share Certificate Notice Dec 2026,Kalkine India,negative,0.7092,AUTO_ACCEPTED,indi-finbert
+2026-12-24 17:18:13,ULTRACEMCO.NS,UltraTech Cement GST Order Nagpur: Key Details for Investors,Kalkine India,neutral,0.7439,AUTO_ACCEPTED,indi-finbert
