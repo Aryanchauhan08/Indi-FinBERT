@@ -12141,3 +12141,17 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-23 17:17:49,TITAN.NS,Titan Company TITAN Trading Window Closure December 2026,Kalkine India,neutral,0.7364,AUTO_ACCEPTED,indi-finbert
 2026-12-23 17:17:51,ULTRACEMCO.NS,UltraTech Cement Limited Market Cap – NSE:ULTRACEMCO,TradingView,neutral,0.7409,AUTO_ACCEPTED,indi-finbert
 2026-12-23 17:17:51,ULTRACEMCO.NS,Nifty Cement Prediction for Tomorrow: Key Levels for 22 Dec 2026,Univest,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:02:59,AXISBANK.NS,AXISBANK Share Price Today - Axis Bank on NSE/BSE,scanx.trade,neutral,0.7452,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:09,COALINDIA.NS,Coal India NSE:COALINDIA Trading Window Closure Jan 2027,Kalkine India,neutral,0.7407,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:13,EICHERMOT.NS,Eicher Motors Limited Market Cap – NSE:EICHERMOT,TradingView,neutral,0.7419,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:24,INDUSINDBK.NS,"Banking sector stocks today, December 24: Central Bank, Yes Bank and IndusInd Bank gain over 1%, HDFC Bank falls 0.66%",Business Upturn,positive,0.723,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:31,LT.NS,Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video,IGN India,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:31,LT.NS,Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video,Rolling Stone,neutral,0.7266,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:31,LT.NS,Naga film on clash of faith wins Rs 51 L in int’l segment at 32nd KIFF,The Times of India,positive,0.7382,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:31,LT.NS,JC Govinda Rao and SP L Subba Rayudu review security arrangements for CM’s visit,The Hans India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:31,LT.NS,"L Murugan says TVK ministers engaging in ‘amateurish politics’, urges them to learn governance",ANI News,neutral,0.6837,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:34,M&M.NS,South Korea's 'divorce of the century' closes as court confirms $700m settlement,BBC,neutral,0.6477,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-24 06:03:34,M&M.NS,M. Night Shyamalan Film Sets Release; Reynolds' Animal Friends Removed,The Hollywood Reporter,neutral,0.5523,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-24 06:03:34,M&M.NS,"Thick fog reduces Delhi airport visibility to 100 m; several flights cancelled, delayed",The Indian Express,negative,0.7435,AUTO_ACCEPTED,indi-finbert
+2026-12-24 06:03:34,M&M.NS,"Svatantra Microfin lists at 2.3% premium; m-cap at Rs 10,432 cr",The Financial Express,neutral,0.4673,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-24 06:03:42,RELIANCE.NS,Reliance Industries (NSE:RELIANCE): How Did Network18 Become a Direct Subsidiary?,Kalkine India,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
