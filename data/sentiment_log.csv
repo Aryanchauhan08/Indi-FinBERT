@@ -12186,3 +12186,14 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-25 06:00:41,M&M.NS,"How ScoutOP lost Bigg Boss 20, yet shattered BTS and Elvish Yadav’s Instagram Live records overnight",IndulgExpress,negative,0.5062,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-25 06:00:41,M&M.NS,'I'll start by being honest...': Marsh breaks silence on $13m move as Aussie legend signs new deal,Fox Sports,neutral,0.5459,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-25 06:00:41,M&M.NS,CALB raises $99.3M from Xiaomi for a 20GWh battery plant in Xiamen,The Next Web,positive,0.7464,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:15:44,APOLLOHOSP.NS,Nifty Healthcare Prediction for Monday: Key Levels for 28 Dec 2026,Univest,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:15:57,BRITANNIA.NS,"Marico, Tata Consumer to Britannia: Why Kotak sees earnings-led upside for FMCG in 2027",The Financial Express,positive,0.7239,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:03,GRASIM.NS,"Grasim Industries to issue NCDs worth up to Rs. 1,380 crores on placement basis",Business Upturn,neutral,0.7446,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:23,M&M.NS,Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks,The Guardian,positive,0.4996,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 17:16:23,M&M.NS,Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals,Crypto News,negative,0.7049,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:23,M&M.NS,Trae tha Truth hosts free holiday meal event at J-Bar-M Barbecue in Houston,FOX 26 Houston,neutral,0.73,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:23,M&M.NS,Former VP M. Venkaiah Naidu inaugurates ‘Atal Park’ at Uttam Nagar,The Statesman,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:26,NTPC.NS,NTPC Jamjodhpur Wind Project 6.3 MW Commercial Operation,Kalkine India,neutral,0.6131,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 17:16:26,NTPC.NS,NTPC Green Energy declares commercial operation for 6.3 MW wind project,Business Upturn,neutral,0.6015,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 17:16:41,TATACONSUM.NS,Tata Consumer Products Q2 results: Net profit rises 16% YoY to ₹469 crore; margin growth remains flat,Dailyhunt,positive,0.7465,AUTO_ACCEPTED,indi-finbert
+2026-12-25 17:16:42,TATACONSUM.NS,"Marico, Tata Consumer to Britannia: Why Kotak sees earnings-led upside for FMCG in 2027",The Financial Express,positive,0.7239,AUTO_ACCEPTED,indi-finbert
