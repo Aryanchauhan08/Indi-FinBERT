@@ -12176,3 +12176,13 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-24 17:18:05,TATASTEEL.NS,Tata Steel (NSE:TATASTEEL): Has NCLT Approved Its Merger With Neelachal Ispat?,Kalkine India,neutral,0.7413,AUTO_ACCEPTED,indi-finbert
 2026-12-24 17:18:13,ULTRACEMCO.NS,UltraTech Cement ULTRACEMCO Lost Share Certificate Notice Dec 2026,Kalkine India,negative,0.7092,AUTO_ACCEPTED,indi-finbert
 2026-12-24 17:18:13,ULTRACEMCO.NS,UltraTech Cement GST Order Nagpur: Key Details for Investors,Kalkine India,neutral,0.7439,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:07,BHARTIARTL.NS,Bharti Airtel Trading Window Closed Ahead of Q3 FY27 Results,Kalkine India,neutral,0.7374,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:17,GRASIM.NS,GRASIM INDUSTRIES LTD. - (RIGHTS ENTITLEMENTS (RES Share Price,Equitymaster,neutral,0.7417,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:38,LT.NS,"After Rs 6.3L deposit, Rs 25K penalty, 1,000 kg Santa balloon back on Ahmedabad mall roof",The Indian Express,positive,0.6343,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 06:00:38,LT.NS,Lok Sabha clears Rs 1.57L cr extra grant demands,The New Indian Express,positive,0.7419,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:38,LT.NS,Samuel L. Jackson's wife LaTanya shares the hilarious secret behind their 46-year marriage as their love,The Times of India,neutral,0.6589,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:38,LT.NS,"₹5.43L cat food, ₹3.46L on 21 phones & ₹23.6k in tips: How India's biggest spenders shopped on Zepto in 2026",Livemint,neutral,0.4426,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 06:00:38,LT.NS,GPT-Ada vs GPT-6.1 Sol : Le plancher de 2 $ contre l’invitation,OrcaRouter,neutral,0.7344,AUTO_ACCEPTED,indi-finbert
+2026-12-25 06:00:41,M&M.NS,"How ScoutOP lost Bigg Boss 20, yet shattered BTS and Elvish Yadav’s Instagram Live records overnight",IndulgExpress,negative,0.5062,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 06:00:41,M&M.NS,'I'll start by being honest...': Marsh breaks silence on $13m move as Aussie legend signs new deal,Fox Sports,neutral,0.5459,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-25 06:00:41,M&M.NS,CALB raises $99.3M from Xiaomi for a 20GWh battery plant in Xiamen,The Next Web,positive,0.7464,AUTO_ACCEPTED,indi-finbert
