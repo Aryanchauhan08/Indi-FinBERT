@@ -12197,3 +12197,23 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-25 17:16:26,NTPC.NS,NTPC Green Energy declares commercial operation for 6.3 MW wind project,Business Upturn,neutral,0.6015,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-25 17:16:41,TATACONSUM.NS,Tata Consumer Products Q2 results: Net profit rises 16% YoY to ₹469 crore; margin growth remains flat,Dailyhunt,positive,0.7465,AUTO_ACCEPTED,indi-finbert
 2026-12-25 17:16:42,TATACONSUM.NS,"Marico, Tata Consumer to Britannia: Why Kotak sees earnings-led upside for FMCG in 2027",The Financial Express,positive,0.7239,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:29:33,POWERGRID.NS,Oswal Cables IPO: A play on India’s power grid expansion,moneycontrol,neutral,0.9174,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:29:33,SBIN.NS,"Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?",moneycontrol,neutral,0.9438,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:29:35,ADANIENT.NS,Weekly Recap: Adani Enterprises' stake sold by GQG and no Gangwal engagement currently envisaged,TradingView,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:29:41,AXISBANK.NS,"Axis Bank detects cybersecurity incident, says operations and payments unaffected",Mathrubhumi English,negative,0.6553,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:29:41,AXISBANK.NS,Axis Bank Cyber Security Incident: NSE:AXISBANK Filing Explained,Kalkine India,negative,0.498,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 06:29:41,AXISBANK.NS,"Axis Bank Flags Cyberattack, Says Digital Banking Unaffected",Cryptonews.net,negative,0.5703,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 06:29:41,AXISBANK.NS,Axis Bank Cyber Attack: Services Unaffected as Bank Reports Incident to Exchanges,theopenpress.in,neutral,0.3787,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 06:30:09,HINDUNILVR.NS,Weekly Recap: Hindustan Unilever case's IP jurisdiction clarified and VP joins AB InBev,TradingView,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:20,LT.NS,Larsen & Toubro (NSE:LT): What Is LTN Compute and Why Did Vyoma.AI Launch It with NVIDIA?,Kalkine India,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:21,LT.NS,Nominations Open for L’Oréal Paris Women for Worth Award,fundsforNGOs,neutral,0.7181,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:21,LT.NS,Shaurya Int’l School celebrates annual day,Daily Excelsior,neutral,0.727,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:21,LT.NS,"L’Équipe: There haven’t been any talks between Juventus, PSG regarding Kenan Yildiz",Black & White & Read All Over,neutral,0.735,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:21,LT.NS,Panchkula: 2 held in 48 hrs for ₹10-L extortion bid | Hindustan Times,Hindustan Times,neutral,0.428,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 06:30:21,LT.NS,"Ahead of UP polls, Shami joins RLD, made nat’l general secy",Ahmedabad Mirror,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:24,M&M.NS,Meet Superintelligence 1: A 72.9M Reasoning Model,MarkTechPost,positive,0.7185,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:24,M&M.NS,Maruti Ertiga Tour M Explained: What You Get In The Rs 9.98 Lakh 7-Seater Taxi,CarDekho,neutral,0.738,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:24,M&M.NS,‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office,Deadline,positive,0.7306,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:24,M&M.NS,I'm embracing 'soft retirement' while still working full time. I'm already building my next career.,Business Insider,neutral,0.4334,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 06:30:24,M&M.NS,‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn,Screen Daily,positive,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-28 06:30:48,TECHM.NS,Weekly Recap: Tech Mahindra revenue grows 7.2% and average deal wins top $1 billion,TradingView,positive,0.7475,AUTO_ACCEPTED,indi-finbert
