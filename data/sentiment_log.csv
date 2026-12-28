@@ -12217,3 +12217,25 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-28 06:30:24,M&M.NS,I'm embracing 'soft retirement' while still working full time. I'm already building my next career.,Business Insider,neutral,0.4334,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-28 06:30:24,M&M.NS,‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn,Screen Daily,positive,0.7455,AUTO_ACCEPTED,indi-finbert
 2026-12-28 06:30:48,TECHM.NS,Weekly Recap: Tech Mahindra revenue grows 7.2% and average deal wins top $1 billion,TradingView,positive,0.7475,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:49:57,ADANIENT.NS,Adani Enterprises ADANIENT Trading Window Closure Q3 FY27,Kalkine India,neutral,0.7361,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:05,AXISBANK.NS,Bank of India Online Transfers Stopped on 3 Channels: What Should Customers Do?,NiftyTrader,neutral,0.4006,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 20:50:06,AXISBANK.NS,Axis Bank latest to report cyber incident as attacks on financial institutions mount,The Economic Times,negative,0.7622,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:17,BRITANNIA.NS,Varroc Engineering lists ₹100 Crore commercial papers on NSE,Business Upturn,neutral,0.7427,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:24,DRREDDY.NS,Dr. Reddy's DRREDDY NSE Clarification on Q2FY27 Results Filing,Kalkine India,neutral,0.7437,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:26,EICHERMOT.NS,Eicher Motors EICHERMOT Trading Window Closure Jan 2027,Kalkine India,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:43,ITC.NS,ITC NSE:ITC Trading Window Closed Q3 FY27,Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:51,KOTAKBANK.NS,Kotak Mahindra Bank KOTAKBANK New Joint MDs From Jan 2027,Kalkine India,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:54,LT.NS,World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment,Tech Xplore,positive,0.7353,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:54,LT.NS,"Babushahi Global Updates| Dec 27|Bangladesh Demands Hasina's Extradition l China Faces Surveillance Technology Row l US Boosts Military Presence Near Cuba l Ebola Death Toll Crosses 7,000 in DR Congo l Nepal Helicopter Crash Claims Four Lives l",Babushahi.com,negative,0.56,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 20:50:54,LT.NS,"Quote of the day by Samuel L. Jackson: ‘I knew I was in the right place; it just wasn’t my time yet,’ whe",The Times of India,neutral,0.4923,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 20:50:54,LT.NS,‘Infra projects see cost overrun of `3.31L crore in Nov’,MillenniumPost,neutral,0.4996,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 20:50:57,M&M.NS,"Jayakumar faced govt pressure over Sabarimala management before death, CPI(M) and BJP say",The Indian Express,neutral,0.6869,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:57,M&M.NS,Munters wins record $450M data centre cooling orders from a US firm,The Next Web,positive,0.7471,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:57,M&M.NS,Saudi fund signs $20.4m financing package for Egyptian small businesses,Arab News,positive,0.6965,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:57,M&M.NS,SBI Funds to Manage $200M Social Impact Fund for Global South DPI,Rediff Money,neutral,0.717,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:50:57,M&M.NS,"Stop collecting tolls at Karuppur and Thoppur toll plazas, demands CPI(M)",The Hindu,negative,0.6417,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-28 20:51:09,SBILIFE.NS,SBI Life Insurance GST Demand Order Rs 2.36 Crore FY23,Kalkine India,neutral,0.7387,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:51:15,TATAMOTORS.NS,"Tata Motors, Ola Electric, Meesho, 4 other stocks to enter NSE's F&O segment from Jan 27",The Economic Times,neutral,0.8898,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:51:15,TATAMOTORS.NS,"Tata Motors CV, Meesho, Ola Electric Mobility among 7 stocks to enter NSE F&O segment from January 27",CNBC TV18,neutral,0.7352,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:51:15,TATAMOTORS.NS,"NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27",The Tribune,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-28 20:51:30,WIPRO.NS,"Wipro Share Price Today, Wipro Stock Price Live NSE/BSE Updates",The Economic Times,neutral,0.8943,AUTO_ACCEPTED,indi-finbert
