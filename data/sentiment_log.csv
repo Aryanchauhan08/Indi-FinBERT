@@ -12254,3 +12254,22 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-29 07:05:59,M&M.NS,Great Central Walk bridge repair plan rises to £2.4m,BBC,positive,0.745,AUTO_ACCEPTED,indi-finbert
 2026-12-29 07:05:59,M&M.NS,"Four Trucks With M-Sand, Gravel Detained At Anaikkal",Deccan Chronicle,negative,0.6687,AUTO_ACCEPTED,indi-finbert
 2026-12-29 07:05:59,M&M.NS,"Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",Livemint,negative,0.8435,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:00,BAJFINANCE.NS,Bajaj Finance Trading Window Closure Q3 FY27 Results,Kalkine India,neutral,0.7351,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:02,BAJAJFINSV.NS,Bajaj Finance Trading Window Closure Q3 FY27 Results,Kalkine India,neutral,0.7351,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:11,DRREDDY.NS,Dr. Reddy's Laboratories (NSE:DRREDDY): What Does the Lost Share Certificate Notice Mean?,Kalkine India,neutral,0.7011,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:35,LT.NS,IndiGo Launches Int'l Flights from Navi Mumbai Airport Feb 15,Rediff MoneyWiz,neutral,0.7312,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:35,LT.NS,"Top News l Dec 29 | CEC Team in CHD, Reviews Punjab Polls Preparedness | Meets Leaders of Political Parties | 38 IPS, DANIPS transferred l Stike Withdrwan and More..",Babushahi.com,neutral,0.7442,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:35,LT.NS,₹1.93L Cr Lies Idle In 54 Cr Inactive Bank Accounts,Deccan Chronicle,neutral,0.414,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 18:00:35,LT.NS,Brazil sets national ammonia and phosphorus limits for larger wastewater treatment plants,Smart Water Magazine,neutral,0.7183,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:35,LT.NS,Form 4 Kroger: Carin L. Fike (Vice President and Treasurer) For: 28 December,Investing.com India,neutral,0.7749,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:38,M&M.NS,"Harry Potter series reaches 46.8m global viewers, Skydance says",BBC,positive,0.6851,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:38,M&M.NS,"M Kharge's ""I Am Ruined"" Speech In Rajya Sabha. Chairman's 'Razakar' Reply",NDTV,neutral,0.5409,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 18:00:38,M&M.NS,"""Already Fathered 5"": M Kharge's Retort To RSS Chief's 3-Children Appeal",NDTV,neutral,0.4769,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 18:00:38,M&M.NS,New year plan for £1.5m station revamp,BBC,positive,0.543,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 18:00:39,MARUTI.NS,"Maruti Suzuki FY26 Results: ₹140 Dividend, Record Revenue & Investor Call",scanx.trade,positive,0.7429,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:44,ONGC.NS,ONGC OVL USA Inc Subsidiary Update: Key Details,Kalkine India,neutral,0.7455,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:46,POWERGRID.NS,SPML Infra (NSE:SPMLINFRA): What Is the Rs 532 Crore POWERGRID Order About?,Kalkine India,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:47,RELIANCE.NS,"Nifty Fifty Share List 2026: All 50 Companies, Sector and Weight",Univest,neutral,0.7451,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:49,SBILIFE.NS,SBI Life Insurance SBILIFE Trading Window Closure Jan 2027,Kalkine India,neutral,0.7392,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:53,TATAMOTORS.NS,"NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",Livemint,neutral,0.8417,AUTO_ACCEPTED,indi-finbert
+2026-12-29 18:00:53,TATAMOTORS.NS,"Stocks in news: Tata Motors, Ola Electric, IRCTC, Bharat Forge, CreditAccess Grameen, Indian Bank and Cana",The Economic Times,neutral,0.8922,AUTO_ACCEPTED,indi-finbert
