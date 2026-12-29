@@ -12239,3 +12239,18 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-28 20:51:15,TATAMOTORS.NS,"Tata Motors CV, Meesho, Ola Electric Mobility among 7 stocks to enter NSE F&O segment from January 27",CNBC TV18,neutral,0.7352,AUTO_ACCEPTED,indi-finbert
 2026-12-28 20:51:15,TATAMOTORS.NS,"NSE to introduce F&O contracts on seven stocks, including Meesho, Tata Motors CV, from January 27",The Tribune,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
 2026-12-28 20:51:30,WIPRO.NS,"Wipro Share Price Today, Wipro Stock Price Live NSE/BSE Updates",The Economic Times,neutral,0.8943,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:12,KOTAKBANK.NS,"Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",moneycontrol,neutral,0.9418,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:12,DRREDDY.NS,Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation,moneycontrol,positive,0.9474,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:13,TCS.NS,Tata Group's market cap falls Rs 3 lakh crore in 2026; TCS accounts for 88% of decline,moneycontrol,negative,0.9403,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:15,ADANIPORTS.NS,GRSE vs Mazagon Dock vs Adani Ports vs SCI: Compared,Univest,neutral,0.7424,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:28,BRITANNIA.NS,Britannia Industries appoints MUFG Intime India as new RTA,Business Upturn,neutral,0.7456,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:28,BRITANNIA.NS,Shipping Corporation of India announces in-chartering of container vessel with expected delivery in 2027,Business Upturn,neutral,0.5387,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 07:05:29,CIPLA.NS,"Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",Kotak Neo,positive,0.748,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:32,DIVISLAB.NS,"Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",Kotak Neo,positive,0.748,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:56,LT.NS,"1.26L fake plots registered for paddy sale, Mayurbhanj collector orders probe",The New Indian Express,negative,0.3743,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-29 07:05:56,LT.NS,Thief steals Rs 97.8L from Ghatlodia house,Ahmedabad Mirror,negative,0.7223,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:56,LT.NS,"Chandigarh: ₹1,454-cr HC expansion plan finds favour with int’l heritage body | Hindustan Times",Hindustan Times,positive,0.7382,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:56,LT.NS,Form 4 Stanley Black & Decker Inc: John L. Garrison Jr (Director) For: 22 December,Investing.com India,neutral,0.7746,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:59,M&M.NS,Great Central Walk bridge repair plan rises to £2.4m,BBC,positive,0.745,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:59,M&M.NS,"Four Trucks With M-Sand, Gravel Detained At Anaikkal",Deccan Chronicle,negative,0.6687,AUTO_ACCEPTED,indi-finbert
+2026-12-29 07:05:59,M&M.NS,"Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",Livemint,negative,0.8435,AUTO_ACCEPTED,indi-finbert
