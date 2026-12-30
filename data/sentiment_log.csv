@@ -12273,3 +12273,13 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-29 18:00:49,SBILIFE.NS,SBI Life Insurance SBILIFE Trading Window Closure Jan 2027,Kalkine India,neutral,0.7392,AUTO_ACCEPTED,indi-finbert
 2026-12-29 18:00:53,TATAMOTORS.NS,"NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",Livemint,neutral,0.8417,AUTO_ACCEPTED,indi-finbert
 2026-12-29 18:00:53,TATAMOTORS.NS,"Stocks in news: Tata Motors, Ola Electric, IRCTC, Bharat Forge, CreditAccess Grameen, Indian Bank and Cana",The Economic Times,neutral,0.8922,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:23:33,ADANIENT.NS,NDTV Allots ₹287 Crore of 9% Perpetual NCDs to Adani,Multibagg AI,neutral,0.6297,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 06:23:33,ADANIENT.NS,NDTV allots Rs 287 crore perpetual debentures to Adani,Multibagg AI,neutral,0.6714,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:23:33,ADANIENT.NS,NDTV NCD Allotment Rs 287 Crore Adani Enterprises 2026,Kalkine India,neutral,0.7355,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:23:34,ADANIENT.NS,"Nifty in the red, Adani stocks on fire: How 3 companies minted Rs 2 lakh crore in 2026",The Economic Times,positive,0.5582,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 06:24:16,LT.NS,Rs 9 L cr government infra projects at risk as deadline nears,The New Indian Express,negative,0.7406,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:24:16,LT.NS,"Dorman Products director Steven L. Berman sells $784,989 in stock By Investing.com",Investing.com India,negative,0.6907,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:24:16,LT.NS,"Cyber fraudsters hijack WhatsApp account, dupe 3 of Rs 1.8 L",The Times of India,negative,0.7301,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:24:18,M&M.NS,AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble,Fierce Pharma,negative,0.7122,AUTO_ACCEPTED,indi-finbert
+2026-12-30 06:24:18,M&M.NS,"TikTok settlement: US named Commerce in $300M wire, senators say",The Next Web,positive,0.4507,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 06:24:18,M&M.NS,Nifty Rejig: BSE may see $113 m outflow while Divi’s Labs likely to see $106 m inflow,The Financial Express,neutral,0.6863,AUTO_ACCEPTED,indi-finbert
