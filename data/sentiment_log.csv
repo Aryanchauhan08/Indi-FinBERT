@@ -12283,3 +12283,31 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-30 06:24:18,M&M.NS,AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble,Fierce Pharma,negative,0.7122,AUTO_ACCEPTED,indi-finbert
 2026-12-30 06:24:18,M&M.NS,"TikTok settlement: US named Commerce in $300M wire, senators say",The Next Web,positive,0.4507,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-30 06:24:18,M&M.NS,Nifty Rejig: BSE may see $113 m outflow while Divi’s Labs likely to see $106 m inflow,The Financial Express,neutral,0.6863,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:11:48,ADANIENT.NS,Adani Enterprises Limited (NSE:ADANIENT) Receives ₹41.32 Crore GST Demand Order From Gujarat State Tax Authority,Kalkine India,positive,0.6323,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:11:52,ASIANPAINT.NS,Asian Paints NSE:ASIANPAINT GST Order December 2026,Kalkine India,neutral,0.743,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:11:55,BAJAJ-AUTO.NS,Nifty 50 Live | NSE Nifty 50 Index Today - S&P CNX Nifty,The Economic Times,neutral,0.8922,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:04,BRITANNIA.NS,Britannia Industries BRITANNIA Postal Ballot Result Dec 2026,Kalkine India,neutral,0.7441,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:07,COALINDIA.NS,Gallantt Ispat NSE:GALLANTT Coal Gasification Scheme Selection,Kalkine India,neutral,0.7425,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:09,DIVISLAB.NS,Divis Laboratories Share Price - Live NSE: DIVISLAB Stock Price & Chart,Upstox,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:13,GRASIM.NS,"Sonaselection India Share Price, Stock Price Today - NSE/BSE Live",NDTV Profit,neutral,0.8745,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:23,ICICIBANK.NS,ICICI Bank (NSE:ICICIBANK): Why Has a GST Authority Upheld a Rs 229 Crore Demand?,Kalkine India,neutral,0.7303,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:29,JSWSTEEL.NS,JSW Steel JSWSTEEL Piombino Steel Amalgamation Share Allotment,Kalkine India,neutral,0.7165,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:33,LT.NS,MMAPSP Yojana Himachal Pradesh: CM transfers ₹6.66L to 222 women; what is ₹1500 monthly scheme aid? Check eligibility,Livemint,neutral,0.8156,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:33,LT.NS,"South Korea’s Expanded Naval Mission near Hormuz Unjustifiable, Violation of int’l Law: Iran",Tasnim,negative,0.6481,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:12:33,LT.NS,Renn Fund director Anita L. Allen buys $16 in common stock,Investing.com India,positive,0.4737,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:12:33,LT.NS,Burundi - 29 décembre 2026 - Afflux de personnes en provenance de l'est de la RD Congo,ReliefWeb,neutral,0.7408,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:33,LT.NS,Samuel L. Jackson Still Side-Eyes Losing the Oscar for Pulp Fiction to Martin Landau’s Ed Wood,IMDb,negative,0.6467,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:12:36,M&M.NS,Mahindra & Mahindra ESOP Trust Share Transfer Dec 2026,Kalkine India,neutral,0.7395,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:36,M&M.NS,"CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",The Hindu,negative,0.4828,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:12:36,M&M.NS,Snap agrees to pay up to $500m over teen safety and usage limits,Al Jazeera,positive,0.6869,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:36,M&M.NS,US crude oil inventories rise 4.960M vs -2.100M expected,investingLive,positive,0.678,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:36,M&M.NS,‘It Could Literally Kill Someone’: Expert Warns on Kim Kardashian’s $2M Weighty Christmas Necklace,F1 Chronicle,negative,0.6969,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:36,M&M.NS,Godrej lands $320m Indian energy infrastructure orders,Energy Monitor,positive,0.6992,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:40,NTPC.NS,NTPC Green Energy NTPCGREEN IND AAA Rating Assigned,Kalkine India,positive,0.6607,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:43,POWERGRID.NS,Power Grid POWERGRID Acquires Humnabad Transmission SPV,Kalkine India,positive,0.5686,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:12:43,POWERGRID.NS,Power Finance Corporation (NSE:PFC) Transfers Two Transmission Units,Kalkine India,neutral,0.732,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:44,POWERGRID.NS,POWERGRID takes 100% control of Humnabad transmission company,Multibagg AI,neutral,0.726,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:44,POWERGRID.NS,Power Grid Corporation acquires Humnabad Transmission for ₹6.26 crore,Multibagg AI,positive,0.714,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:50,SUNPHARMA.NS,Sun Pharmaceutical Industries Share Price Today (NSE: SUNPHARMA): P/E & Financials,Trade Brains Portal,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:12:56,TCS.NS,"TCS Q3 FY2027 Earnings Call Scheduled for January 12, 2027",Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
+2026-12-30 22:13:02,UPL.NS,UPL NSE:UPL Trading Window Closure December 2026,Kalkine India,neutral,0.7419,AUTO_ACCEPTED,indi-finbert
