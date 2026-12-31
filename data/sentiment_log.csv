@@ -12323,3 +12323,8 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-31 06:20:57,M&M.NS,Musetti beats Djokovic for £5.65m Six Kings win,BBC,neutral,0.4788,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-31 06:21:04,RELIANCE.NS,India's 2026 Stock Winners: Pharma Surges 40% While Nifty 50 Faces First Annual Loss in a Decade,BigGo Finance,positive,0.7453,AUTO_ACCEPTED,indi-finbert
 2026-12-31 06:21:14,TCS.NS,India's 2026 Stock Winners: Pharma Surges 40% While Nifty 50 Faces First Annual Loss in a Decade,BigGo Finance,positive,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-31 16:01:05,RELIANCE.NS,Reliance Industries expands retail footprint with new digital platform launch.,moneycontrol,positive,0.9355,AUTO_ACCEPTED,indi-finbert
+2026-12-31 13:01:05,HDFCBANK.NS,"HDFC Bank Q1 net profit rises 15%, matching analyst estimates.",economic_times,positive,0.8974,AUTO_ACCEPTED,indi-finbert
+2026-12-31 09:01:05,INFY.NS,Infosys shares slide on cautious revenue guidance revision.,livemint,negative,0.8446,AUTO_ACCEPTED,indi-finbert
+2026-12-31 04:01:05,TCS.NS,TCS announces major multi-million dollar cloud migration deal with UK retailer.,pr_newswire,positive,0.3906,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-30 22:01:05,TATAMOTORS.NS,"Tata Motors EV sales drop slightly in domestic market, utility vehicles strong.",livemint,negative,0.8444,AUTO_ACCEPTED,indi-finbert
