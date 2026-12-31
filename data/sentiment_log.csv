@@ -12311,3 +12311,15 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-30 22:12:50,SUNPHARMA.NS,Sun Pharmaceutical Industries Share Price Today (NSE: SUNPHARMA): P/E & Financials,Trade Brains Portal,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
 2026-12-30 22:12:56,TCS.NS,"TCS Q3 FY2027 Earnings Call Scheduled for January 12, 2027",Kalkine India,neutral,0.7447,AUTO_ACCEPTED,indi-finbert
 2026-12-30 22:13:02,UPL.NS,UPL NSE:UPL Trading Window Closure December 2026,Kalkine India,neutral,0.7419,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:09,HINDALCO.NS,"Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",moneycontrol,positive,0.947,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:13,APOLLOHOSP.NS,APOLLO HOSPITALS FUTURES Chart & Price — NSE:APOLLOHOSPH2027,TradingView,neutral,0.7448,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:39,HDFCLIFE.NS,HDFC Life Insurance Company Share Price Today (NSE: HDFCLIFE): P/E & Financials,Trade Brains Portal,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:54,LT.NS,Skill Education Reaches 39.49 L School Students In 2026,BW Education,neutral,0.3817,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-31 06:20:54,LT.NS,"L’Oréal, Flipkart, Netflix moves reshape India’s agency account landscape in 2026",BMI,neutral,0.4071,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-31 06:20:54,LT.NS,Cuba welcomes int’l condemnation of strike as US defends bombing,The Shillong Times,positive,0.6034,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-31 06:20:54,LT.NS,"Civic chief reviews hi-tech gaushala, CREDAI gives Rs 9.80L",The Hitavada,neutral,0.6974,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:57,M&M.NS,Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack,BBC,negative,0.7342,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:57,M&M.NS,Child abuse victim-survivors 'appalled' after religious group granted $6m for helpline,ABC News & Headlines – Australian Broadcasting Corporation,negative,0.7397,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:20:57,M&M.NS,Musetti beats Djokovic for £5.65m Six Kings win,BBC,neutral,0.4788,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2026-12-31 06:21:04,RELIANCE.NS,India's 2026 Stock Winners: Pharma Surges 40% While Nifty 50 Faces First Annual Loss in a Decade,BigGo Finance,positive,0.7453,AUTO_ACCEPTED,indi-finbert
+2026-12-31 06:21:14,TCS.NS,India's 2026 Stock Winners: Pharma Surges 40% While Nifty 50 Faces First Annual Loss in a Decade,BigGo Finance,positive,0.7453,AUTO_ACCEPTED,indi-finbert
