@@ -12328,3 +12328,34 @@ Date,Ticker,Headline,Source,Predicted_Class,Confidence,Action_Type,Engine
 2026-12-31 09:01:05,INFY.NS,Infosys shares slide on cautious revenue guidance revision.,livemint,negative,0.8446,AUTO_ACCEPTED,indi-finbert
 2026-12-31 04:01:05,TCS.NS,TCS announces major multi-million dollar cloud migration deal with UK retailer.,pr_newswire,positive,0.3906,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
 2026-12-30 22:01:05,TATAMOTORS.NS,"Tata Motors EV sales drop slightly in domestic market, utility vehicles strong.",livemint,negative,0.8444,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:33,ADANIPORTS.NS,Adani Ports and Special Economic Zone Ld,Google,neutral,0.7321,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:35,APOLLOHOSP.NS,Apollo Hospitals Enterprise Share Price Today (NSE: APOLLOHOSP): P/E & Financials,Trade Brains Portal,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:37,ASIANPAINT.NS,Asian Paints IEPF Share Transfer Notice December 2026,Kalkine India,neutral,0.7454,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:38,AXISBANK.NS,Axis Bank AXISBANK: AMLI Listing Timeline Extended to 2028,Kalkine India,neutral,0.7289,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:44,BPCL.NS,BPCL Senior Management Change: Key Roles Shift in Jan 2027,Kalkine India,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:44,BPCL.NS,Bharat Petroleum Corporation announces change in senior management,Business Upturn,neutral,0.7431,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:50,COALINDIA.NS,Coal India COALINDIA December 2026 Production Offtake Data,Kalkine India,neutral,0.7432,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:53,DRREDDY.NS,Dr. Reddy's Laboratories GST Demand Order December 2026,Kalkine India,neutral,0.7382,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:53:59,HDFCBANK.NS,HDFC Bank HDFCBANK: Gourab Roy Superannuates from Senior Role,Kalkine India,neutral,0.7444,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:01,HDFCLIFE.NS,HDFC Life GST Order Rs 254.87 Crore: What Investors Should Know,Kalkine India,neutral,0.7405,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:10,INDUSINDBK.NS,IndusInd Bank INDUSINDBK Senior Management Change Dec 2026,Kalkine India,neutral,0.7459,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:14,KOTAKBANK.NS,Kotak Mahindra Bank MD CEO Change: Anup Kumar Saha Takes Charge,Kalkine India,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:14,KOTAKBANK.NS,Kotak Mahindra Bank appoints Anup Kumar Saha as new MD & CEO,Business Upturn,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:17,LT.NS,Circle CFO Jeremy Fox-Geen Departs; Tamara L. Schulz Named Interim CFO,TradingView,neutral,0.7449,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:17,LT.NS,Form 4 Cross Timbers Royalty Trust Unit: Eric L. Oliver (10% Owner) For: 29 December,Investing.com India,neutral,0.771,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:17,LT.NS,Bengal proposes raising Awas Yojana assistance from Rs 1.20L to Rs 2L,MillenniumPost,neutral,0.5594,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2027-01-01 06:54:17,LT.NS,Vijay's Water Supply portfolio shift to Aadhav Arjuna amid drought draws Opposition ire in TN,The New Indian Express,negative,0.6666,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:17,LT.NS,India’s top 8 housing markets clock ₹8.15L cr in sales in ’26: Report,Construction Week India,positive,0.676,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:20,M&M.NS,‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days,Deadline,positive,0.7165,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:20,M&M.NS,M Sai Kumar to be Vice Chairman Tamil Nadu Planning Commission,Whispers in the Corridors,neutral,0.7463,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:20,M&M.NS,Vigilance summons CPI(M) leader P.P. Divya in corruption case,The Hindu,neutral,0.3753,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2027-01-01 06:54:20,M&M.NS,CPI (M) commemorates 33rd death anniversary of Abdul Kabir Wani,Daily Excelsior,neutral,0.737,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:20,M&M.NS,Unigold (UGD) Grants 1.25M Director DSUs and Options for Up to 3.7M Shares,TradingView,positive,0.4313,FLAGGED_FOR_HUMAN_REVIEW,indi-finbert
+2027-01-01 06:54:24,NTPC.NS,NTPC assigned ESG rating of 60 by NSE Sustainability Ratings,Business Upturn,neutral,0.7236,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:28,RELIANCE.NS,Reliance Industries NSE:RELIANCE Trading Window Closure Q3 FY27,Kalkine India,neutral,0.7197,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:30,SBILIFE.NS,SBI Life Insurance Company Share Price Today (NSE: SBILIFE): P/E & Financials,Trade Brains Portal,neutral,0.745,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:42,TECHM.NS,Tech Mahindra TECHM Q3 FY27 Board Meeting Date Set,Kalkine India,neutral,0.7457,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:44,TITAN.NS,Titan Company announces retirement of Chief Sustainability Officer N E Sridhar,Business Upturn,neutral,0.7423,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:44,TITAN.NS,"Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating",NDTV Profit,positive,0.8768,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:45,ULTRACEMCO.NS,UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Movement on 31 December 2026?,Kalkine India,neutral,0.7453,AUTO_ACCEPTED,indi-finbert
+2027-01-01 06:54:48,WIPRO.NS,Wipro NSE:WIPRO US Subsidiary Merger Effective Dec 2026,Kalkine India,neutral,0.7436,AUTO_ACCEPTED,indi-finbert
